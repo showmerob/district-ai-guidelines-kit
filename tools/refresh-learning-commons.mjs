@@ -29,6 +29,19 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, "..");
 const STATES_JSON_PATH = path.join(ROOT, "data", "states.json");
 
+// Satchel Commons moved many CASE records off the bare satchelcommons.com host,
+// so the Knowledge Graph's caseIdentifierURI values often return 404. This map
+// (key "CFDocuments/<uuid>" or "CFItems/<uuid>") holds a verified working link
+// for each record, falling back to the state agency's standards page.
+const CASE_LINK_MAP_PATH = path.join(ROOT, "data", "case-link-map.json");
+const CASE_LINK_MAP = fs.existsSync(CASE_LINK_MAP_PATH)
+  ? JSON.parse(fs.readFileSync(CASE_LINK_MAP_PATH, "utf8"))
+  : {};
+function resolveCaseUrl(url) {
+  const m = /\/ims\/case\/v1p0\/(CFDocuments|CFItems)\/([0-9a-f-]{36})$/i.exec(url || "");
+  return (m && CASE_LINK_MAP[m[1] + "/" + m[2].toLowerCase()]) || url;
+}
+
 const CDN_BASE = "https://cdn.learningcommons.org/knowledge-graph";
 
 const SUPPORTED_SUBJECTS = new Set([
@@ -306,7 +319,7 @@ async function main() {
         stateCode,
         name: props.name || "",
         academicSubject: subject,
-        caseIdentifierURI: props.caseIdentifierURI || "",
+        caseIdentifierURI: resolveCaseUrl(props.caseIdentifierURI || ""),
         caseIdentifierUUID: props.caseIdentifierUUID || "",
         identifier: id,
         adoptionStatus: props.adoptionStatus || "Adopted",
@@ -344,7 +357,7 @@ async function main() {
         code: props.statementCode || props.humanCodingScheme || null,
         levels,
         subject: subject || null,
-        case_uri: props.caseIdentifierURI || "",
+        case_uri: resolveCaseUrl(props.caseIdentifierURI || ""),
         license: props.license || "https://creativecommons.org/licenses/by/4.0/",
         text: text.slice(0, 320),
         frameworkId: props.frameworkIdentifier || props.standardsFrameworkIdentifier || null
