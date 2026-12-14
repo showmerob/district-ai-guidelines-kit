@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generative AI Readiness Self-Assessment Worksheet</title>
+  <style>
+    :root {
+      --c-ai: #6D28D9;
+      --c-ai-bg: #F5F3FF;
+      --c-ai-border: #DDD6FE;
+      --c-devices: #0F766E;
+      --c-devices-bg: #F0FDFA;
+      --c-devices-border: #99F6E4;
+      --c-privacy: #1D4ED8;
+      --c-privacy-bg: #EFF6FF;
+      --c-privacy-border: #BFDBFE;
+      --c-citizen: #C2410C;
+      --c-citizen-bg: #FFF7ED;
+      --c-citizen-border: #FED7AA;
+      --c-integrity: #BE123C;
+      --c-integrity-bg: #FFF1F2;
+      --c-integrity-border: #FECDD3;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --border: #CBD5E1;
+      --rule: #94A3B8;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.26;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 16px;
+      }
+      .sheet-page {
+        width: 8.5in;
+        max-width: 100%;
+        min-height: 11in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .sheet-page {
+        width: 100%;
+        min-height: 10.2in;
+        height: auto;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet-page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+
+    /* Header Band */
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 8px 8px 0 0;
+      padding: 9px 14px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .audience-badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 7.8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .phase-pill {
+      display: inline-block;
+      background: #6D28D9;
+      color: #FFFFFF;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    h1 {
+      font-size: 15.2pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .meta-inline {
+      font-size: 8.2pt;
+      color: #E2E8F0;
+      margin-top: 2px;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 6px;
+      padding: 5px 9px;
+      width: 2.35in;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 9pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .tagline-sub {
+      font-size: 7.8pt;
+      color: #E2E8F0;
+      margin-top: 1px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 4px;
+      border-radius: 0 0 4px 4px;
+      overflow: hidden;
+      margin-bottom: 7px;
+    }
+
+    /* Running Header */
+    .cont-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 4px;
+      margin-bottom: 7px;
+      border-bottom: 2px solid var(--header-bg);
+    }
+
+    .cont-title {
+      font-size: 10pt;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cont-badge {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cont-meta {
+      font-size: 7.8pt;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin-bottom: 7px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .meta-r1 {
+      display: grid;
+      grid-template-columns: 1.2fr 1.15fr 0.85fr;
+      gap: 10px;
+    }
+
+    .meta-r2 {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 10px;
+    }
+
+    .field-group {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field-label {
+      font-size: 7.9pt;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      padding-bottom: 2px;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 0;
+      width: 100%;
+      border: none;
+      border-bottom: 1.25px solid var(--rule);
+      background: transparent;
+      height: 15px;
+      font-family: inherit;
+      font-size: 8.5pt;
+      color: var(--ink);
+      padding: 0 2px;
+    }
+
+    .static-val {
+      font-size: 8pt;
+      font-weight: 700;
+      color: var(--c-privacy);
+      padding-bottom: 2px;
+    }
+
+    /* CoSN Attribution & License Notice */
+    .source-box {
+      background: var(--c-privacy-bg);
+      border: 1.25px solid var(--c-privacy-border);
+      border-left: 5px solid var(--c-privacy);
+      border-radius: 5px;
+      padding: 6px 9px;
+      font-size: 7.9pt;
+      line-height: 1.28;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+
+    .source-box a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    /* Rating Scale Legend */
+    .scale-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .scale-card {
+      border: 1.25px solid var(--s-border);
+      background: var(--s-bg);
+      border-radius: 5px;
+      padding: 4px 7px;
+    }
+
+    .scale-head {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 2px;
+    }
+
+    .scale-code {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 3px;
+      background: var(--s-color);
+      color: #FFFFFF;
+      font-size: 8pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .scale-name {
+      font-size: 8.4pt;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .scale-desc {
+      font-size: 7.4pt;
+      line-height: 1.22;
+      color: var(--ink-muted);
+    }
+
+    .sc-u { --s-color: #334155; --s-bg: #F8FAFC; --s-border: #CBD5E1; }
+    .sc-e { --s-color: var(--c-citizen); --s-bg: var(--c-citizen-bg); --s-border: var(--c-citizen-border); }
+    .sc-d { --s-color: var(--c-privacy); --s-bg: var(--c-privacy-bg); --s-border: var(--c-privacy-border); }
+    .sc-m { --s-color: var(--c-devices); --s-bg: var(--c-devices-bg); --s-border: var(--c-devices-border); }
+
+    /* Main Content */
+    .page-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ws-section {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 21px;
+      height: 19px;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: var(--accent, var(--c-privacy));
+      color: #FFFFFF;
+      font-size: 8.2pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.025em;
+    }
+
+    .section-head::after {
+      content: "";
+      flex: 1;
+      height: 1.25px;
+      background: var(--border);
+    }
+
+    .prompt-text {
+      font-size: 7.9pt;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    /* Tables */
+    table.fill-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1.25px solid var(--border);
+      table-layout: fixed;
+    }
+
+    table.fill-table th {
+      background: #F1F5F9;
+      color: var(--ink);
+      font-size: 7.5pt;
+      font-weight: 800;
+      text-align: left;
+      padding: 4px 5px;
+      border: 1px solid var(--border);
+      vertical-align: bottom;
+    }
+
+    table.fill-table td {
+      border: 1px solid var(--border);
+      padding: 4px 5px;
+      vertical-align: middle;
+      font-size: 7.9pt;
+      line-height: 1.22;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    table.fill-table tr {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .assess-table td {
+      height: 40px;
+    }
+
+    .assess-table td.q-cell {
+      vertical-align: middle;
+    }
+
+    .assess-table td.score-cell {
+      background: var(--surface-alt);
+      vertical-align: middle;
+      padding: 3px 4px;
+    }
+
+    .score-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3px 5px;
+    }
+
+    .cb-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 7.5pt;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .cb-box {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid var(--ink);
+      border-radius: 2px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .prio-table td {
+      height: 31px;
+      vertical-align: top;
+    }
+
+    .row-label-cell {
+      font-weight: 700;
+      background: var(--surface-alt) !important;
+      color: var(--ink);
+      vertical-align: middle !important;
+    }
+
+    .closing-meta {
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-left: 5px solid var(--c-devices);
+      border-radius: 5px;
+      padding: 6px 9px;
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .closing-r1 {
+      display: grid;
+      grid-template-columns: 0.9fr 1.6fr;
+      gap: 12px;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 5px;
+      border-top: 1.25px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 7.4pt;
+      color: var(--ink-muted);
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .page-num {
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .placeholder {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .step-ai { --accent: var(--c-ai); }
+    .step-devices { --accent: var(--c-devices); }
+    .step-privacy { --accent: var(--c-privacy); }
+    .step-citizen { --accent: var(--c-citizen); }
+    .step-integrity { --accent: var(--c-integrity); }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 -->
+  <div class="sheet-page">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="header-top-row">
+          <span class="audience-badge">Self-Assessment Worksheet</span>
+          <span class="phase-pill">7 Readiness Domains</span>
+        </div>
+        <h1>{{DISTRICT_NAME}} Generative AI Readiness Self-Assessment</h1>
+        <div class="meta-inline">District: {{DISTRICT_NAME}} | Target Reassessment Date: {{REVIEW_DATE}}</div>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Cross-functional check-in.</div>
+        <div class="tagline-sub">Rate each prompt U, E, D, or M and pick up to three near-term priorities.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#6D28D9"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#BE123C"></div>
+    </div>
+
+    <div class="meta-bar" role="region" aria-label="Assessment team details">
+      <div class="meta-r1">
+        <div class="field-group">
+          <label class="field-label" for="ra-name">Name:</label>
+          <input class="line-input" id="ra-name" type="text">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ra-school">School / Dept.:</label>
+          <input class="line-input" id="ra-school" type="text">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="ra-date">Date:</label>
+          <input class="line-input" id="ra-date" type="text">
+        </div>
+      </div>
+      <div class="meta-r2">
+        <div class="field-group">
+          <label class="field-label" for="ra-team">Review Team Members (Name and Role):</label>
+          <input class="line-input" id="ra-team" type="text">
+        </div>
+        <div class="field-group">
+          <span class="field-label">Target Reassessment Date:</span>
+          <span class="static-val">{{REVIEW_DATE}}</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="source-box" role="note" aria-label="Source attribution and license notice">
+      <strong>About This Worksheet (Source Credit: CoSN / CGCS):</strong> Organized around the seven readiness domains from the CoSN/CGCS K-12 Generative AI Readiness framework. These reflection prompts are original starter-kit prompts written for internal team discussion and do not reproduce CoSN's copyrighted/CC BY-NC-SA 4.0 checklist questions or maturity rubric. For the official 115-question audit and maturity tool, visit CoSN's AI hub at <a href="https://www.cosn.org/ai/">https://www.cosn.org/ai/</a>. This starter kit is not affiliated with or endorsed by CoSN or CGCS.
+    </div>
+
+    <div class="scale-grid" role="region" aria-label="Rating scale legend">
+      <div class="scale-card sc-u">
+        <div class="scale-head"><span class="scale-code">U</span><span class="scale-name">Unknown</span></div>
+        <div class="scale-desc">We do not yet know our current status or have not checked.</div>
+      </div>
+      <div class="scale-card sc-e">
+        <div class="scale-head"><span class="scale-code">E</span><span class="scale-name">Emerging</span></div>
+        <div class="scale-desc">Early discussions or isolated practices exist, without district-wide consistency.</div>
+      </div>
+      <div class="scale-card sc-d">
+        <div class="scale-head"><span class="scale-code">D</span><span class="scale-name">Developing</span></div>
+        <div class="scale-desc">Standards, workflows, or training are partly in place and actively being built out.</div>
+      </div>
+      <div class="scale-card sc-m">
+        <div class="scale-head"><span class="scale-code">M</span><span class="scale-name">Mature</span></div>
+        <div class="scale-desc">Clear, documented practices run consistently across the district and are reviewed regularly.</div>
+      </div>
+    </div>
+
+    <main class="page-body">
+      <!-- Domain 1 -->
+      <section class="ws-section step-ai" aria-labelledby="d1-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">1</span>
+          <h2 id="d1-heading" class="section-title">Executive Leadership Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d1-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Do we have a named cross-functional team leading district AI planning, with clear alignment to <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> strategic goals?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we have a routine way to monitor new federal, state, and local laws or rules that affect AI in K-12 schools?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Are our board policy and administrative guidelines for staff and student AI use adopted, current, and easy to find?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have we set clear guardrails to ensure equitable student access and to keep human educators responsible for high-stakes decisions?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we have a scheduled review cycle so district leadership reassesses AI readiness at least once each school year?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Domain 2 -->
+      <section class="ws-section step-devices" aria-labelledby="d2-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">2</span>
+          <h2 id="d2-heading" class="section-title">Operational Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d2-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Do our software purchasing and renewal steps check whether a vendor product includes new or hidden generative AI features?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do vendor agreements require notice before AI features are turned on and prohibit combining district data with external datasets without written approval?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have we identified which central office and school roles need updated responsibilities or technical skills to support AI governance?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have we planned realistic budget and time for staff skill development rather than relying on unpaid volunteer effort?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Domains based on CoSN/CGCS framework (<a href="https://www.cosn.org/ai/">cosn.org/ai</a>); original prompts, not affiliated with CoSN or CGCS.</div>
+      <div class="page-num">Page 1 of 3</div>
+    </footer>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="sheet-page">
+    <div class="cont-header">
+      <div class="cont-title">
+        <span class="cont-badge">Self-Assessment</span>
+        <span>{{DISTRICT_NAME}} Generative AI Readiness Self-Assessment (Continued)</span>
+      </div>
+      <div class="cont-meta">Rating Key: U = Unknown | E = Emerging | D = Developing | M = Mature</div>
+    </div>
+
+    <div class="page-body">
+      <!-- Domain 3 -->
+      <section class="ws-section step-privacy" aria-labelledby="d3-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">3</span>
+          <h2 id="d3-heading" class="section-title">Data Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d3-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Have we designated clear data owners and a governance process that documents where district data is stored, how it is classified, and when it is retired?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Are our core student and operational data systems audited regularly for accuracy, clean formatting, and authoritative source records?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Has our student data privacy vetting workflow been updated specifically for generative AI, including age rules and restrictions on model training?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do our vendor contracts include clear privacy protections and audit rights aligned with our district security standards?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do all staff and new hires receive clear onboarding on what data may never be entered into unapproved AI tools?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Domain 4 -->
+      <section class="ws-section step-citizen" aria-labelledby="d4-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">4</span>
+          <h2 id="d4-heading" class="section-title">Technical Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d4-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Are district-approved AI platforms integrated with role-based access controls, single sign-on (SSO), and multi-factor authentication (MFA)?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we maintain an accurate inventory of district apps and platforms that use generative AI, and can we detect or block unapproved tools?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Are technical controls and filtering configured to match our grade-band access rules across school and take-home devices?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do staff and students have a clear way to report inaccurate, biased, or inappropriate AI outputs, and do we verify vendor moderation guardrails?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do staff understand and follow human-review expectations before sharing AI-assisted materials with students or families?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Domain 5 -->
+      <section class="ws-section step-integrity" aria-labelledby="d5-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">5</span>
+          <h2 id="d5-heading" class="section-title">Security Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d5-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Have we designated a cybersecurity lead responsible for reviewing AI-related threats to district systems and accounts?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Does our district cybersecurity framework address generative AI risks, including phishing, impersonation, and malicious use of AI tools?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Has our role-based cybersecurity training been updated to include practical generative AI scenarios for teachers, administrators, and IT staff?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do new employees complete updated security and safe-AI onboarding before receiving access to sensitive district systems?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </div>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Domains based on CoSN/CGCS framework (<a href="https://www.cosn.org/ai/">cosn.org/ai</a>); original prompts, not affiliated with CoSN or CGCS.</div>
+      <div class="page-num">Page 2 of 3</div>
+    </footer>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="sheet-page">
+    <div class="cont-header">
+      <div class="cont-title">
+        <span class="cont-badge">Self-Assessment</span>
+        <span>{{DISTRICT_NAME}} Generative AI Readiness Self-Assessment (Continued)</span>
+      </div>
+      <div class="cont-meta">Rating Key: U = Unknown | E = Emerging | D = Developing | M = Mature</div>
+    </div>
+
+    <div class="page-body" style="gap:7px;">
+      <!-- Domain 6 -->
+      <section class="ws-section step-privacy" aria-labelledby="d6-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">6</span>
+          <h2 id="d6-heading" class="section-title">Legal and Risk Management</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d6-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Do our vendor contracts specify allowed and prohibited AI uses, data ownership, retention limits, and remedies if terms are violated?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have legal counsel and district leadership aligned misuse consequences with existing student and employee conduct policies?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we have clear local guidance on copyright, attribution, and fair use for AI-assisted instructional and district materials?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have we reviewed our district insurance coverage and audit practices to understand how AI-related incidents are covered?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Are our data breach notification procedures, monitoring routines, and staff response training tested and ready for an AI-related data incident?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Domain 7 -->
+      <section class="ws-section step-ai" aria-labelledby="d7-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">7</span>
+          <h2 id="d7-heading" class="section-title">Academic AI Literacy Readiness</h2>
+        </div>
+        <table class="fill-table assess-table" aria-labelledby="d7-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:41%">Reflection Question</th>
+              <th scope="col" style="width:14%">Rating<br>(U / E / D / M)</th>
+              <th scope="col" style="width:18%">Evidence or Notes</th>
+              <th scope="col" style="width:17%">Next Step &amp; Owner</th>
+              <th scope="col" style="width:10%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="q-cell">Is a required K-12 AI and digital literacy scope and sequence taught consistently across grade bands rather than left to individual classrooms?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do teachers receive practical, ongoing professional learning on instructional design, assessment integrity, and critical evaluation of AI outputs?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Are ethical use rules, assignment-level AI expectations, and family communications clear and consistent across schools?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we evaluate whether approved AI tools genuinely improve student learning rather than just increasing convenience?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Do we verify that approved AI tools meet accessibility standards and equitably support students with disabilities and multilingual learners?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+            <tr>
+              <td class="q-cell">Have we set clear guardrails for operational and administrative AI automation so staff save time without compromising privacy or human judgment?</td>
+              <td class="score-cell"><div class="score-grid"><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Unknown">U</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Emerging">E</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Developing">D</label><label class="cb-score"><input type="checkbox" class="cb-box" aria-label="Mature">M</label></div></td>
+              <td></td><td></td><td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Top Three District Priorities -->
+      <section class="ws-section step-devices" aria-labelledby="prio-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">8</span>
+          <h2 id="prio-heading" class="section-title">Top Three District Priorities</h2>
+        </div>
+        <p class="prompt-text">After reviewing all seven domains, choose no more than three near-term priorities so the team can make steady progress before the next review cycle.</p>
+        <table class="fill-table prio-table" aria-labelledby="prio-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:13%">Priority</th>
+              <th scope="col" style="width:21%">Readiness Domain</th>
+              <th scope="col" style="width:36%">Specific Goal or Deliverable</th>
+              <th scope="col" style="width:18%">Lead Owner</th>
+              <th scope="col" style="width:12%">Target Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="row-label-cell">Priority 1</td><td></td><td></td><td></td><td></td></tr>
+            <tr><td class="row-label-cell">Priority 2</td><td></td><td></td><td></td><td></td></tr>
+            <tr><td class="row-label-cell">Priority 3</td><td></td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+
+        <div class="closing-meta">
+          <div class="closing-r1">
+            <div class="field-group">
+              <label class="field-label" for="next-checkin">Next Team Check-In Date:</label>
+              <input class="line-input" id="next-checkin" type="text">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="board-notes">Notes for Superintendent or {{BOARD_NAME}} Update:</label>
+              <input class="line-input" id="board-notes" type="text">
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label" for="board-notes-2" style="visibility:hidden;">Continued:</label>
+            <input class="line-input" id="board-notes-2" type="text" aria-label="Additional notes for Superintendent or Board update">
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Domains based on CoSN/CGCS framework (<a href="https://www.cosn.org/ai/">cosn.org/ai</a>); original prompts, not affiliated with CoSN or CGCS.</div>
+      <div class="page-num">Page 3 of 3</div>
+    </footer>
+  </div>
+</body>
+</html>

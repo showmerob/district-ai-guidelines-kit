@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="roadmap-title roadmap-desc">
+  <title id="roadmap-title">How to Use This Kit: Nine-Step District AI Roadmap</title>
+  <desc id="roadmap-desc">A visual roadmap showing nine numbered steps organized into four phases, supported by two full-width tracks. Phase 1, Frame the problem, covers steps 1 through 5: 1 Problem of practice (Should we? Could we? Then how.), 2 Cross-functional team, 3 AI tool inventory, 4 Prioritize use cases, and 5 Learning agenda. Phase 2, Explore, covers step 6: Explore solutions (due diligence). Phase 3, Learn forward, covers step 7: Pilot and learn forward (scale, pause, or sunset). Phase 4, Guardrails and adoption, covers steps 8 and 9: 8 Guidelines (staff, students, families, scope and sequence) and 9 Adopt (policy, board memo, rollout). Below the steps are two supporting tracks: Readiness track (CoSN K-12 Gen AI readiness self-assessment and crosswalk) tied to steps 2, 3, 6, 7, 8, and 9, and Literacy track (Common Sense Media AI literacy lessons, families, and risk reviews) tied to steps 6, 8, and 9.</desc>
+
+  <defs>
+    <style>
+      .font-base { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .page-title { font-size: 26px; font-weight: 700; fill: #1F2937; }
+      .page-sub { font-size: 14px; font-weight: 400; fill: #475569; }
+      .band-pill { font-size: 13px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.4px; }
+      .step-num { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+      .step-title { font-size: 16px; font-weight: 700; fill: #1F2937; }
+      .step-desc { font-size: 13px; font-weight: 400; fill: #475569; }
+      .track-label { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .track-title { font-size: 15px; font-weight: 700; fill: #1F2937; }
+      .track-sub { font-size: 13px; font-weight: 400; fill: #475569; }
+      .track-tag { font-size: 13px; font-weight: 600; }
+      .legend-text { font-size: 13px; font-weight: 500; fill: #1F2937; }
+    </style>
+
+    <marker id="arrow-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#4338CA"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#166534"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="2" y="2" width="1196" height="756" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="34" y="48" class="font-base page-title">How to Use This Kit</text>
+  <text x="34" y="72" class="font-base page-sub">Move from instructional purpose and local evidence to clear guardrails, board adoption, and ongoing support.</text>
+
+  <!-- ========================================================= -->
+  <!-- ROW 1 BAND: FRAME THE PROBLEM (Steps 1 to 5)              -->
+  <!-- ========================================================= -->
+  <rect x="30" y="92" width="1140" height="210" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="48" y="104" width="256" height="28" rx="14" fill="#4338CA"/>
+  <text x="176" y="123" text-anchor="middle" class="font-base band-pill">FRAME THE PROBLEM (1 TO 5)</text>
+
+  <!-- Step 1 Card -->
+  <rect x="48" y="144" width="200" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="144" width="200" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="72" cy="174" r="14" fill="#4338CA"/>
+  <text x="72" y="179" text-anchor="middle" class="font-base step-num">1</text>
+  <!-- Icon 1: Target / Purpose -->
+  <g transform="translate(208, 160)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="14" cy="14" r="11"/>
+    <circle cx="14" cy="14" r="6"/>
+    <circle cx="14" cy="14" r="2" fill="#4338CA"/>
+  </g>
+  <text x="62" y="210" class="font-base step-title">Problem of</text>
+  <text x="62" y="230" class="font-base step-title">practice</text>
+  <text x="62" y="253" class="font-base step-desc">"Should we? Could we?"</text>
+  <text x="62" y="271" class="font-base step-desc">Then how.</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="248" y1="215" x2="270" y2="215" stroke="#4338CA" stroke-width="2.5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 2 Card -->
+  <rect x="274" y="144" width="200" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="274" y="144" width="200" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="298" cy="174" r="14" fill="#4338CA"/>
+  <text x="298" y="179" text-anchor="middle" class="font-base step-num">2</text>
+  <!-- Icon 2: Cross-functional team -->
+  <g transform="translate(432, 160)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="15" cy="9" r="3.5"/>
+    <path d="M 8 23 C 8 18 11 16 15 16 C 19 16 22 18 22 23"/>
+    <circle cx="6.5" cy="11.5" r="2.5"/>
+    <path d="M 2 22 C 2 18.5 4 17 6.5 17"/>
+    <circle cx="23.5" cy="11.5" r="2.5"/>
+    <path d="M 28 22 C 28 18.5 26 17 23.5 17"/>
+  </g>
+  <text x="288" y="210" class="font-base step-title">Cross-functional</text>
+  <text x="288" y="230" class="font-base step-title">team</text>
+  <text x="288" y="253" class="font-base step-desc">T&amp;L, technology,</text>
+  <text x="288" y="271" class="font-base step-desc">principals, teachers</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="474" y1="215" x2="496" y2="215" stroke="#4338CA" stroke-width="2.5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 3 Card -->
+  <rect x="500" y="144" width="200" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="500" y="144" width="200" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="524" cy="174" r="14" fill="#4338CA"/>
+  <text x="524" y="179" text-anchor="middle" class="font-base step-num">3</text>
+  <!-- Icon 3: Clipboard inventory -->
+  <g transform="translate(660, 159)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="5" width="18" height="21" rx="2.5"/>
+    <rect x="9" y="2" width="8" height="5" rx="1.5" fill="#EEF2FF"/>
+    <line x1="9" y1="12" x2="17" y2="12"/>
+    <line x1="9" y1="17" x2="17" y2="17"/>
+    <line x1="9" y1="22" x2="14" y2="22"/>
+  </g>
+  <text x="514" y="210" class="font-base step-title">AI tool</text>
+  <text x="514" y="230" class="font-base step-title">inventory</text>
+  <text x="514" y="253" class="font-base step-desc">Map active tools,</text>
+  <text x="514" y="271" class="font-base step-desc">gaps, and overlaps</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="700" y1="215" x2="722" y2="215" stroke="#4338CA" stroke-width="2.5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 4 Card -->
+  <rect x="726" y="144" width="200" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="726" y="144" width="200" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="750" cy="174" r="14" fill="#4338CA"/>
+  <text x="750" y="179" text-anchor="middle" class="font-base step-num">4</text>
+  <!-- Icon 4: 2x2 priority matrix -->
+  <g transform="translate(886, 160)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linejoin="round">
+    <rect x="3" y="3" width="9" height="9" rx="1.5"/>
+    <rect x="15" y="3" width="9" height="9" rx="1.5" fill="#4338CA"/>
+    <rect x="3" y="15" width="9" height="9" rx="1.5"/>
+    <rect x="15" y="15" width="9" height="9" rx="1.5"/>
+  </g>
+  <text x="740" y="210" class="font-base step-title">Prioritize</text>
+  <text x="740" y="230" class="font-base step-title">use cases</text>
+  <text x="740" y="253" class="font-base step-desc">Select 2 or 3 high-</text>
+  <text x="740" y="271" class="font-base step-desc">leverage focus areas</text>
+
+  <!-- Arrow 4 -> 5 -->
+  <line x1="926" y1="215" x2="948" y2="215" stroke="#4338CA" stroke-width="2.5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 5 Card -->
+  <rect x="952" y="144" width="200" height="142" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="952" y="144" width="200" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="976" cy="174" r="14" fill="#4338CA"/>
+  <text x="976" y="179" text-anchor="middle" class="font-base step-num">5</text>
+  <!-- Icon 5: Open book / learning agenda -->
+  <g transform="translate(1110, 160)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 3 6 C 7 4 11 5 14 7 C 17 5 21 4 25 6 L 25 22 C 21 20 17 21 14 23 C 11 21 7 20 3 22 Z"/>
+    <line x1="14" y1="7" x2="14" y2="23"/>
+  </g>
+  <text x="966" y="210" class="font-base step-title">Learning</text>
+  <text x="966" y="230" class="font-base step-title">agenda</text>
+  <text x="966" y="253" class="font-base step-desc">Questions, evidence,</text>
+  <text x="966" y="271" class="font-base step-desc">and success criteria</text>
+
+  <!-- ========================================================= -->
+  <!-- ROW 2 BANDS: EXPLORE, LEARN FORWARD, GUARDRAILS & ADOPTION -->
+  <!-- ========================================================= -->
+
+  <!-- Band 2: Explore (Step 6) -->
+  <rect x="30" y="344" width="273" height="206" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="48" y="356" width="126" height="28" rx="14" fill="#4338CA"/>
+  <text x="111" y="375" text-anchor="middle" class="font-base band-pill">EXPLORE (6)</text>
+
+  <!-- Band 3: Learn forward (Step 7) -->
+  <rect x="331" y="344" width="273" height="206" rx="14" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1.5"/>
+  <rect x="349" y="356" width="194" height="28" rx="14" fill="#4338CA"/>
+  <text x="446" y="375" text-anchor="middle" class="font-base band-pill">LEARN FORWARD (7)</text>
+
+  <!-- Band 4: Guardrails and adoption (Steps 8 and 9) -->
+  <rect x="632" y="344" width="538" height="206" rx="14" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.5"/>
+  <rect x="650" y="356" width="312" height="28" rx="14" fill="#166534"/>
+  <text x="806" y="375" text-anchor="middle" class="font-base band-pill">GUARDRAILS AND ADOPTION (8 TO 9)</text>
+
+  <!-- Connector Arrow: Step 5 (bottom) -> gutter -> Step 6 (top right of pill) -->
+  <path d="M 1052 286 L 1052 323 L 222 323 L 222 390" fill="none" stroke="#4338CA" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 6 Card -->
+  <rect x="48" y="396" width="237" height="138" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="48" y="396" width="237" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="72" cy="426" r="14" fill="#4338CA"/>
+  <text x="72" y="431" text-anchor="middle" class="font-base step-num">6</text>
+  <!-- Icon 6: Magnifying glass due diligence -->
+  <g transform="translate(245, 412)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="11" cy="11" r="8"/>
+    <line x1="17" y1="17" x2="24" y2="24"/>
+    <path d="M 8 11 L 10.5 13.5 L 14.5 9"/>
+  </g>
+  <text x="64" y="462" class="font-base step-title">Explore solutions</text>
+  <text x="64" y="487" class="font-base step-desc">Vet candidate tools with</text>
+  <text x="64" y="505" class="font-base step-desc">consistent due diligence</text>
+
+  <!-- Arrow 6 -> 7 -->
+  <line x1="285" y1="465" x2="344" y2="465" stroke="#4338CA" stroke-width="2.5" marker-end="url(#arrow-indigo)"/>
+
+  <!-- Step 7 Card -->
+  <rect x="349" y="396" width="237" height="138" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="349" y="396" width="237" height="6" rx="3" fill="#4338CA"/>
+  <circle cx="373" cy="426" r="14" fill="#4338CA"/>
+  <text x="373" y="431" text-anchor="middle" class="font-base step-num">7</text>
+  <!-- Icon 7: Cycle / learn forward -->
+  <g transform="translate(546, 412)" fill="none" stroke="#4338CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 5 13 A 8.5 8.5 0 0 1 19.5 7"/>
+    <polyline points="17 3.5 20 7.2 16 9"/>
+    <path d="M 22 14 A 8.5 8.5 0 0 1 7.5 20"/>
+    <polyline points="10 23.5 7 19.8 11 18"/>
+  </g>
+  <text x="365" y="462" class="font-base step-title">Pilot and learn forward</text>
+  <text x="365" y="487" class="font-base step-desc">Run structured pilots; decide</text>
+  <text x="365" y="505" class="font-base step-desc">to scale, pause, or sunset</text>
+
+  <!-- Arrow 7 -> 8 -->
+  <line x1="586" y1="465" x2="645" y2="465" stroke="#166534" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+
+  <!-- Step 8 Card -->
+  <rect x="650" y="396" width="237" height="138" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="650" y="396" width="237" height="6" rx="3" fill="#166534"/>
+  <circle cx="674" cy="426" r="14" fill="#166534"/>
+  <text x="674" y="431" text-anchor="middle" class="font-base step-num">8</text>
+  <!-- Icon 8: Shield guidelines -->
+  <g transform="translate(848, 411)" fill="none" stroke="#166534" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 13 3 L 22 6.5 L 22 13.5 C 22 19 18 22.8 13 25 C 8 22.8 4 19 4 13.5 L 4 6.5 Z"/>
+    <path d="M 9 14 L 12 17 L 17.5 11"/>
+  </g>
+  <text x="666" y="462" class="font-base step-title">Guidelines</text>
+  <text x="666" y="487" class="font-base step-desc">Staff, students, families,</text>
+  <text x="666" y="505" class="font-base step-desc">and scope and sequence</text>
+
+  <!-- Arrow 8 -> 9 -->
+  <line x1="887" y1="465" x2="910" y2="465" stroke="#166534" stroke-width="2.5" marker-end="url(#arrow-green)"/>
+
+  <!-- Step 9 Card -->
+  <rect x="915" y="396" width="237" height="138" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="915" y="396" width="237" height="6" rx="3" fill="#166534"/>
+  <circle cx="939" cy="426" r="14" fill="#166534"/>
+  <text x="939" y="431" text-anchor="middle" class="font-base step-num">9</text>
+  <!-- Icon 9: Document & seal (Adopt) -->
+  <g transform="translate(1113, 411)" fill="none" stroke="#166534" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="3" width="16" height="21" rx="2"/>
+    <line x1="8" y1="9" x2="16" y2="9"/>
+    <line x1="8" y1="13" x2="16" y2="13"/>
+    <circle cx="19" cy="20" r="4.5" fill="#F0FDF4"/>
+    <path d="M 17.3 20 L 18.6 21.3 L 21 18.8"/>
+  </g>
+  <text x="931" y="462" class="font-base step-title">Adopt</text>
+  <text x="931" y="487" class="font-base step-desc">Board policy, board memo,</text>
+  <text x="931" y="505" class="font-base step-desc">training, and rollout</text>
+
+  <!-- ========================================================= -->
+  <!-- SUPPORTING TRACK 1: READINESS (CoSN)                      -->
+  <!-- ========================================================= -->
+  <!-- Tick marks tying to steps above -->
+  <g stroke="#92400E" stroke-width="2" stroke-dasharray="3,3">
+    <line x1="166" y1="550" x2="166" y2="574"/>
+    <line x1="468" y1="550" x2="468" y2="574"/>
+    <line x1="768" y1="550" x2="768" y2="574"/>
+    <line x1="1034" y1="550" x2="1034" y2="574"/>
+  </g>
+  <circle cx="166" cy="574" r="3.5" fill="#92400E"/>
+  <circle cx="468" cy="574" r="3.5" fill="#92400E"/>
+  <circle cx="768" cy="574" r="3.5" fill="#92400E"/>
+  <circle cx="1034" cy="574" r="3.5" fill="#92400E"/>
+
+  <rect x="30" y="574" width="1140" height="54" rx="10" fill="#FFFBEB" stroke="#92400E" stroke-width="1.5"/>
+  <path d="M 40 574 L 228 574 L 228 628 L 40 628 A 10 10 0 0 1 30 618 L 30 584 A 10 10 0 0 1 40 574 Z" fill="#92400E"/>
+  <!-- Readiness Icon -->
+  <g transform="translate(46, 589)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 4 17 A 9 9 0 0 1 22 17"/>
+    <line x1="13" y1="17" x2="18" y2="11"/>
+    <circle cx="13" cy="17" r="1.5" fill="#FFFFFF"/>
+  </g>
+  <text x="78" y="606" class="font-base track-label">Readiness track</text>
+  <text x="246" y="597" class="font-base track-title">CoSN K-12 Gen AI readiness (self-assessment, crosswalk)</text>
+  <text x="246" y="617" class="font-base track-sub">Checks operational, procurement, data, security, legal, and academic readiness</text>
+  <rect x="946" y="587" width="208" height="28" rx="14" fill="#FEF3C7" stroke="#92400E" stroke-width="1"/>
+  <text x="1050" y="606" text-anchor="middle" class="font-base track-tag" fill="#92400E">Ties to Steps 2, 3, 6 to 9</text>
+
+  <!-- ========================================================= -->
+  <!-- SUPPORTING TRACK 2: LITERACY (Common Sense)               -->
+  <!-- ========================================================= -->
+  <!-- Tick marks tying to steps 6, 8, 9 -->
+  <g stroke="#0E7490" stroke-width="2" stroke-dasharray="3,3">
+    <line x1="184" y1="628" x2="184" y2="642"/>
+    <line x1="786" y1="628" x2="786" y2="642"/>
+    <line x1="1052" y1="628" x2="1052" y2="642"/>
+  </g>
+  <circle cx="184" cy="642" r="3.5" fill="#0E7490"/>
+  <circle cx="786" cy="642" r="3.5" fill="#0E7490"/>
+  <circle cx="1052" cy="642" r="3.5" fill="#0E7490"/>
+
+  <rect x="30" y="642" width="1140" height="54" rx="10" fill="#ECFEFF" stroke="#0E7490" stroke-width="1.5"/>
+  <path d="M 40 642 L 228 642 L 228 696 L 40 696 A 10 10 0 0 1 30 686 L 30 652 A 10 10 0 0 1 40 642 Z" fill="#0E7490"/>
+  <!-- Literacy Icon -->
+  <g transform="translate(46, 657)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="13 3 24 9 13 15 2 9"/>
+    <path d="M 6 11.5 L 6 18 C 6 19.5 9 21 13 21 C 17 21 20 19.5 20 18 L 20 11.5"/>
+  </g>
+  <text x="78" y="674" class="font-base track-label">Literacy track</text>
+  <text x="246" y="665" class="font-base track-title">Common Sense Media AI literacy (lessons, families, risk reviews)</text>
+  <text x="246" y="685" class="font-base track-sub">Pairs local guidelines with K-12 lessons, educator training, family guides, and safety reviews</text>
+  <rect x="946" y="655" width="208" height="28" rx="14" fill="#CFFAFE" stroke="#0E7490" stroke-width="1"/>
+  <text x="1050" y="674" text-anchor="middle" class="font-base track-tag" fill="#0E7490">Ties to Steps 6, 8, 9</text>
+
+  <!-- ========================================================= -->
+  <!-- LEGEND                                                    -->
+  <!-- ========================================================= -->
+  <g transform="translate(34, 718)">
+    <rect x="0" y="2" width="14" height="14" rx="4" fill="#4338CA"/>
+    <text x="22" y="14" class="font-base legend-text">Problem of practice, explore, and pilot (1 to 7)</text>
+
+    <rect x="386" y="2" width="14" height="14" rx="4" fill="#166534"/>
+    <text x="408" y="14" class="font-base legend-text">Guardrails and adoption (8 to 9)</text>
+
+    <rect x="668" y="2" width="14" height="14" rx="4" fill="#92400E"/>
+    <text x="690" y="14" class="font-base legend-text">Readiness track (CoSN)</text>
+
+    <rect x="892" y="2" width="14" height="14" rx="4" fill="#0E7490"/>
+    <text x="914" y="14" class="font-base legend-text">Literacy track (Common Sense)</text>
+  </g>
+</svg>

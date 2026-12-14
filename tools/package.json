@@ -1,0 +1,11 @@
+{
+  "name": "district-ai-kit-site-tools",
+  "private": true,
+  "description": "Optional maintainer tool that regenerates the static HTML pages from the Markdown files.",
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^12.0.2",
+    "mermaid": "^11.17.2"
+  }
+}

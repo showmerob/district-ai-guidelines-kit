@@ -7,6 +7,20 @@ Before evaluating software demos or writing pilot plans, district leaders need s
 
 This guide covers writing a problem-of-practice statement and the first three steps of Phase 1: assembling a cross-functional team, conducting a current-state AI tool inventory, and defining and prioritizing use cases. The fourth step, building your district AI learning agenda, is covered in [learning-agenda.md](learning-agenda.md).
 
+## At a Glance: Four Steps to Frame the Problem
+
+```mermaid
+flowchart LR
+    S1["1. Cross-functional team"] --> S2["2. AI tool inventory"]
+    S2 --> S3["3. Prioritize use cases"]
+    S3 --> S4["4. Learning agenda"]
+
+    classDef journey fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    class S1,S2,S3,S4 journey
+```
+
+*Diagram description: A left-to-right four-step flowchart showing the Phase 1 sequence: Step 1 builds a cross-functional team, Step 2 maps existing tools in an AI tool inventory, Step 3 defines and prioritizes two or three use cases, and Step 4 synthesizes those outputs into a district AI learning agenda.*
+
 ---
 
 ## Start With a Problem-of-Practice Statement

@@ -1,3 +1,22 @@
+## Guidance for the district (remove before adopting)
+
+Use this sample timeline to plan legal review, community input, board readings, and rollout for {{DISTRICT_NAME}}. Remove this guidance section above the horizontal rule before submitting the final policy text to the {{BOARD_NAME}}.
+
+```mermaid
+timeline
+    title Typical District Policy Adoption Path
+    Months 1 to 2 : Draft and legal review
+    Months 2 to 3 : Stakeholder review
+    Month 4 : Board first reading and public comment
+    Month 5 : Board adoption
+    Months 6 to 8 : Rollout and training
+    Month 12 and annually : Annual review
+```
+
+*Diagram description: A six-stage timeline showing a typical district policy adoption path using relative timeframes: Draft and legal review in Months 1 to 2, Stakeholder review in Months 2 to 3, Board first reading and public comment in Month 4, Board adoption in Month 5, Rollout and training in Months 6 to 8, and Annual review at Month 12 and each year thereafter.*
+
+---
+
 # Model Board Policy Template: Educational Technology and Artificial Intelligence
 
 > **Important Notice (Not Legal Advice):** This document is a district-neutral model policy template provided for informational and drafting purposes only. It is not legal advice. Before adopting any board policy, {{DISTRICT_NAME}} should have legal counsel review and tailor this text to align with applicable federal law, state statutes, state board regulations, local board policy numbering, and collective bargaining agreements.

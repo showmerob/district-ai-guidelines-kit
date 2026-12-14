@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Problem-of-Practice Statement Worksheet</title>
+  <style>
+    :root {
+      --c-ai: #6D28D9;
+      --c-ai-bg: #F5F3FF;
+      --c-ai-border: #DDD6FE;
+      --c-devices: #0F766E;
+      --c-devices-bg: #F0FDFA;
+      --c-devices-border: #99F6E4;
+      --c-privacy: #1D4ED8;
+      --c-privacy-bg: #EFF6FF;
+      --c-privacy-border: #BFDBFE;
+      --c-citizen: #C2410C;
+      --c-citizen-bg: #FFF7ED;
+      --c-citizen-border: #FED7AA;
+      --c-integrity: #BE123C;
+      --c-integrity-bg: #FFF1F2;
+      --c-integrity-border: #FECDD3;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --border: #CBD5E1;
+      --rule: #94A3B8;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 8.8pt;
+      line-height: 1.24;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 16px;
+      }
+      .sheet-page {
+        width: 8.5in;
+        max-width: 100%;
+        min-height: 11in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .sheet-page {
+        width: 100%;
+        min-height: 10.2in;
+        height: auto;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet-page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+
+    /* Header Band */
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 8px 8px 0 0;
+      padding: 8px 13px 7px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .audience-badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .phase-pill {
+      display: inline-block;
+      background: #6D28D9;
+      color: #FFFFFF;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    h1 {
+      font-size: 14.8pt;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+    }
+
+    .meta-inline {
+      font-size: 8.5pt;
+      color: #E2E8F0;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 6px;
+      padding: 6px 10px;
+      width: 2.35in;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .tagline-sub {
+      font-size: 8.2pt;
+      color: #E2E8F0;
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 4px;
+      border-radius: 0 0 4px 4px;
+      overflow: hidden;
+      margin-bottom: 6px;
+    }
+
+    /* Running Header for Page 2 */
+    .cont-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 4px;
+      margin-bottom: 6px;
+      border-bottom: 2px solid var(--header-bg);
+    }
+
+    .cont-title {
+      font-size: 10pt;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cont-badge {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cont-meta {
+      font-size: 8.2pt;
+      font-weight: 600;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    /* Metadata Fill-In Grid */
+    .meta-bar {
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-radius: 6px;
+      padding: 5px 9px;
+      margin-bottom: 6px;
+      display: grid;
+      grid-template-columns: 1.35fr 1.15fr 0.75fr;
+      gap: 4px 10px;
+    }
+
+    .meta-bar-row2 {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: 1.25fr 1.25fr;
+      gap: 4px 10px;
+      padding-top: 1px;
+    }
+
+    .field-group {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field-label {
+      font-size: 7.9pt;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      padding-bottom: 2px;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 0;
+      width: 100%;
+      border: none;
+      border-bottom: 1.25px solid var(--rule);
+      background: transparent;
+      height: 15px;
+      font-family: inherit;
+      font-size: 8.5pt;
+      color: var(--ink);
+      padding: 0 2px;
+    }
+
+    .intro-note {
+      background: var(--c-ai-bg);
+      border: 1px solid var(--c-ai-border);
+      border-left: 4px solid var(--c-ai);
+      border-radius: 5px;
+      padding: 4px 9px;
+      font-size: 8.1pt;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    /* Main Content */
+    .page-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 5.5px;
+    }
+
+    .ws-section {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 20px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: var(--accent, var(--c-privacy));
+      color: #FFFFFF;
+      font-size: 8pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.025em;
+    }
+
+    .section-head::after {
+      content: "";
+      flex: 1;
+      height: 1.25px;
+      background: var(--border);
+    }
+
+    .prompt-text {
+      font-size: 7.9pt;
+      color: var(--ink-muted);
+      margin-bottom: 2.5px;
+    }
+
+    /* Ruled Write-In Boxes */
+    .ruled-box {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: var(--surface);
+      padding: 2px 8px 5px;
+    }
+
+    .rule-line {
+      height: 15px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .rule-line.tall {
+      height: 18px;
+    }
+
+    /* Tables */
+    table.fill-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1.25px solid var(--border);
+      table-layout: fixed;
+    }
+
+    table.fill-table th {
+      background: #F1F5F9;
+      color: var(--ink);
+      font-size: 7.8pt;
+      font-weight: 800;
+      text-align: left;
+      padding: 3.5px 6px;
+      border: 1px solid var(--border);
+      vertical-align: bottom;
+    }
+
+    table.fill-table td {
+      border: 1px solid var(--border);
+      padding: 3.5px 6px;
+      vertical-align: top;
+      font-size: 8pt;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    table.fill-table tr {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .row-tall td {
+      height: 23px;
+    }
+
+    .row-med td {
+      height: 22px;
+    }
+
+    .row-label-cell {
+      font-weight: 700;
+      background: var(--surface-alt) !important;
+      color: var(--ink);
+    }
+
+    /* Structured Prompt Cards (Step 7 & Step 8) */
+    .sub-prompt-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sub-prompt-card {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 3.5px 8px 5px;
+      background: #FFFFFF;
+    }
+
+    .sub-prompt-label {
+      display: block;
+      font-size: 8.1pt;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 1px;
+    }
+
+    .sub-prompt-hint {
+      font-weight: 400;
+      color: var(--ink-muted);
+    }
+
+    .numbered-lines {
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 4px 8px 6px;
+      background: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .num-line-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 6px;
+    }
+
+    .num-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 3px;
+      background: var(--c-devices-bg);
+      border: 1px solid var(--c-devices);
+      color: var(--c-devices);
+      font-size: 7.6pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Gatekeeping Sub-tables */
+    .gate-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .gate-banner {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 8px;
+      font-size: 8.1pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      border-radius: 5px 5px 0 0;
+    }
+
+    .gate-banner svg {
+      width: 13px;
+      height: 13px;
+      flex-shrink: 0;
+    }
+
+    .gate-should {
+      background: var(--c-ai);
+    }
+
+    .gate-could {
+      background: var(--c-privacy);
+    }
+
+    .gate-table {
+      border-top: none;
+    }
+
+    .gate-table td {
+      height: 25px;
+      padding: 3px 6px;
+      vertical-align: middle;
+      font-size: 7.8pt;
+      line-height: 1.2;
+    }
+
+    .ypn-group {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3px;
+    }
+
+    .cb-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5px;
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .cb-box {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid var(--ink);
+      border-radius: 2px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .cb-box.lg {
+      width: 15px;
+      height: 15px;
+      border-width: 1.7px;
+      margin-top: 1px;
+    }
+
+    /* Decision Box */
+    .decision-box {
+      background: var(--surface-alt);
+      border: 1.5px solid var(--ink);
+      border-left: 5px solid var(--c-devices);
+      border-radius: 6px;
+      padding: 6px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .decision-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 8.2pt;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .decision-meta {
+      display: grid;
+      grid-template-columns: 1.8fr 1fr;
+      gap: 10px;
+      padding-top: 4px;
+      border-top: 1px solid var(--border);
+      margin-top: 2px;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 6px;
+      border-top: 1.25px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 7.8pt;
+      color: var(--ink-muted);
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .page-num {
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .placeholder {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .step-ai { --accent: var(--c-ai); }
+    .step-devices { --accent: var(--c-devices); }
+    .step-privacy { --accent: var(--c-privacy); }
+    .step-citizen { --accent: var(--c-citizen); }
+    .step-integrity { --accent: var(--c-integrity); }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 -->
+  <div class="sheet-page">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="header-top-row">
+          <span class="audience-badge">Fill-In Worksheet</span>
+          <span class="phase-pill">Phase 1: Frame the Problem</span>
+        </div>
+        <h1>{{DISTRICT_NAME}} Problem-of-Practice Statement</h1>
+        <div class="meta-inline">{{DISTRICT_SHORT_NAME}} | School Year: {{SCHOOL_YEAR}}</div>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Problem first, tool second.</div>
+        <div class="tagline-sub">Complete one sheet per candidate challenge before considering any AI tool or demo.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#6D28D9"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#BE123C"></div>
+    </div>
+
+    <div class="meta-bar" role="region" aria-label="Worksheet details">
+      <div class="field-group">
+        <label class="field-label" for="p1-name">Name:</label>
+        <input class="line-input" id="p1-name" type="text">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="p1-school">School / Dept.:</label>
+        <input class="line-input" id="p1-school" type="text">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="p1-date">Date:</label>
+        <input class="line-input" id="p1-date" type="text">
+      </div>
+      <div class="meta-bar-row2">
+        <div class="field-group">
+          <label class="field-label" for="p1-prepared">Prepared By (Names and Roles):</label>
+          <input class="line-input" id="p1-prepared" type="text">
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="p1-sponsor">Sponsoring Office / Department:</label>
+          <input class="line-input" id="p1-sponsor" type="text">
+        </div>
+      </div>
+    </div>
+
+    <p class="intro-note">
+      <strong>How to use this sheet:</strong> Use this worksheet before considering any AI tool or vendor demo. Complete one sheet per candidate challenge so your cross-functional team can test whether AI belongs here at all.
+    </p>
+
+    <main class="page-body">
+      <section class="ws-section step-ai" aria-labelledby="s1-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">1</span>
+          <h2 id="s1-heading" class="section-title">Context</h2>
+        </div>
+        <p id="s1-prompt" class="prompt-text">Describe the school level, grade band, subject area, or department where this challenge occurs, along with relevant curriculum materials or instructional routines already in place.</p>
+        <div class="ruled-box" role="textbox" aria-multiline="true" aria-labelledby="s1-heading s1-prompt">
+          <div class="rule-line"></div>
+          <div class="rule-line"></div>
+          <div class="rule-line"></div>
+        </div>
+      </section>
+
+      <section class="ws-section step-ai" aria-labelledby="s2-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">2</span>
+          <h2 id="s2-heading" class="section-title">The Problem as Observed</h2>
+        </div>
+        <p id="s2-prompt" class="prompt-text">Write two to four plain sentences describing the specific gap or bottleneck you observe today. Focus on teaching, learning, or school operations. Do not name a software tool or AI solution here.</p>
+        <div class="ruled-box" role="textbox" aria-multiline="true" aria-labelledby="s2-heading s2-prompt">
+          <div class="rule-line"></div>
+          <div class="rule-line"></div>
+          <div class="rule-line"></div>
+        </div>
+      </section>
+
+      <section class="ws-section step-devices" aria-labelledby="s3-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">3</span>
+          <h2 id="s3-heading" class="section-title">Who Is Affected</h2>
+        </div>
+        <p class="prompt-text">Identify who experiences this problem directly and who is affected downstream.</p>
+        <table class="fill-table" aria-labelledby="s3-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:29%">Group</th>
+              <th scope="col" style="width:30%">Specific Grade Band, Role, or Subgroup</th>
+              <th scope="col" style="width:41%">How They Experience the Problem</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-tall">
+              <td class="row-label-cell">Students</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr class="row-tall">
+              <td class="row-label-cell">Teachers / Instructional Staff</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr class="row-tall">
+              <td class="row-label-cell">School Leaders / Support Staff</td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr class="row-tall">
+              <td class="row-label-cell">Families (if applicable)</td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="ws-section step-privacy" aria-labelledby="s4-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">4</span>
+          <h2 id="s4-heading" class="section-title">Evidence We Have Today</h2>
+        </div>
+        <p class="prompt-text">List the local evidence showing that this problem is real and worth solving (for example, student work samples, assessment trends, observation notes, staff surveys, or workload logs).</p>
+        <table class="fill-table" aria-labelledby="s4-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:30%">Evidence Source</th>
+              <th scope="col" style="width:52%">What It Shows</th>
+              <th scope="col" style="width:18%">Date Collected</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-med"><td></td><td></td><td></td></tr>
+            <tr class="row-med"><td></td><td></td><td></td></tr>
+            <tr class="row-med"><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="ws-section step-citizen" aria-labelledby="s5-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">5</span>
+          <h2 id="s5-heading" class="section-title">Connection to District Goals</h2>
+        </div>
+        <p id="s5-prompt" class="prompt-text">Which <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> strategic priority, school improvement goal, or high-quality instructional material (HQIM) commitment does this problem directly affect?</p>
+        <div class="ruled-box" role="textbox" aria-multiline="true" aria-labelledby="s5-heading s5-prompt">
+          <div class="rule-line"></div>
+          <div class="rule-line"></div>
+        </div>
+      </section>
+
+      <section class="ws-section step-citizen" aria-labelledby="s6-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">6</span>
+          <h2 id="s6-heading" class="section-title">What Has Already Been Tried</h2>
+        </div>
+        <p class="prompt-text">Describe non-AI strategies, coaching routines, schedules, or existing district tools already used to address this problem, and note what worked or fell short.</p>
+        <table class="fill-table" aria-labelledby="s6-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:30%">Approach Already Tried</th>
+              <th scope="col" style="width:32%">What Worked</th>
+              <th scope="col" style="width:38%">What Fell Short or Remained Unresolved</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="row-med"><td></td><td></td><td></td></tr>
+            <tr class="row-med"><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Inspired by Education First's AIxCoherence approach; independent resource.</div>
+      <div class="page-num">Page 1 of 2</div>
+    </footer>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="sheet-page">
+    <div class="cont-header">
+      <div class="cont-title">
+        <span class="cont-badge">Worksheet</span>
+        <span>{{DISTRICT_NAME}} Problem-of-Practice Statement (Continued)</span>
+      </div>
+      <div class="cont-meta">{{DISTRICT_SHORT_NAME}} | {{SCHOOL_YEAR}}</div>
+    </div>
+
+    <div class="page-body">
+      <section class="ws-section step-ai" aria-labelledby="s7-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">7</span>
+          <h2 id="s7-heading" class="section-title">Why AI Might (or Might Not) Help</h2>
+        </div>
+        <p class="prompt-text">Think critically before committing to an AI approach.</p>
+        <div class="sub-prompt-stack">
+          <div class="sub-prompt-card">
+            <span id="s7-a" class="sub-prompt-label">How AI might help:</span>
+            <div role="textbox" aria-multiline="true" aria-labelledby="s7-a">
+              <div class="rule-line"></div>
+              <div class="rule-line"></div>
+            </div>
+          </div>
+          <div class="sub-prompt-card">
+            <span id="s7-b" class="sub-prompt-label">Where AI could fall short or cause unintended harm <span class="sub-prompt-hint">(for example, lowering student cognitive demand, introducing bias, adding teacher review burden, or risking student privacy):</span></span>
+            <div role="textbox" aria-multiline="true" aria-labelledby="s7-b">
+              <div class="rule-line"></div>
+              <div class="rule-line"></div>
+            </div>
+          </div>
+          <div class="sub-prompt-card">
+            <span id="s7-c" class="sub-prompt-label">Strongest non-AI alternative to compare against:</span>
+            <div role="textbox" aria-multiline="true" aria-labelledby="s7-c">
+              <div class="rule-line"></div>
+              <div class="rule-line"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ws-section step-devices" aria-labelledby="s8-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">8</span>
+          <h2 id="s8-heading" class="section-title">Open Questions and Assumptions</h2>
+        </div>
+        <p class="prompt-text">What assumptions are we making right now, and what do we need to learn before deciding whether to pilot a solution?</p>
+        <div class="numbered-lines">
+          <div class="num-line-row">
+            <label class="num-pill" for="q1">1</label>
+            <input class="line-input" id="q1" type="text" aria-label="Open question or assumption 1">
+          </div>
+          <div class="num-line-row">
+            <label class="num-pill" for="q2">2</label>
+            <input class="line-input" id="q2" type="text" aria-label="Open question or assumption 2">
+          </div>
+          <div class="num-line-row">
+            <label class="num-pill" for="q3">3</label>
+            <input class="line-input" id="q3" type="text" aria-label="Open question or assumption 3">
+          </div>
+        </div>
+      </section>
+
+      <section class="ws-section step-privacy" aria-labelledby="s9-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">9</span>
+          <h2 id="s9-heading" class="section-title">Gatekeeping Checks: "Should We" and "Could We"</h2>
+        </div>
+        <p class="prompt-text">Complete these checks before moving on to "How" (use case prioritization and tool exploration). Mark <strong>Y</strong> (Yes), <strong>P</strong> (Partial), or <strong>N</strong> (No).</p>
+
+        <div class="gate-grid">
+          <div>
+            <div class="gate-banner gate-should">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+              <span>"Should We" Check (Purpose, Equity, and Alignment)</span>
+            </div>
+            <table class="fill-table gate-table" aria-label="Should We gatekeeping checks">
+              <thead>
+                <tr>
+                  <th scope="col" style="width:52%">Check Question</th>
+                  <th scope="col" style="width:18%">Yes / Partial / No</th>
+                  <th scope="col" style="width:30%">Brief Explanation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Does this problem connect directly to a core <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> teaching and learning priority?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Would an AI-assisted approach support (rather than replace) student thinking and educator judgment?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Does AI offer a meaningful advantage here over non-AI improvements?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Can we address this problem without widening equity gaps for students with disabilities, multilingual learners, or under-resourced schools?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div>
+            <div class="gate-banner gate-could">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+              <span>"Could We" Check (Readiness, Privacy, and Capacity)</span>
+            </div>
+            <table class="fill-table gate-table" aria-label="Could We gatekeeping checks">
+              <thead>
+                <tr>
+                  <th scope="col" style="width:52%">Check Question</th>
+                  <th scope="col" style="width:18%">Yes / Partial / No</th>
+                  <th scope="col" style="width:30%">Brief Explanation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Can this work be tested safely under federal/state privacy laws and <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> guidelines?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Do participating schools have the devices, network reliability, and curriculum alignment needed to test this?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Do we have protected staff time and coaching capacity to support a structured test without overwhelming educators?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+                <tr>
+                  <td>Do teaching and learning and technology leaders both agree this is ready to evaluate further?</td>
+                  <td>
+                    <div class="ypn-group">
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">Y</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">P</label>
+                      <label class="cb-inline"><input type="checkbox" class="cb-box">N</label>
+                    </div>
+                  </td>
+                  <td></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="ws-section step-devices" aria-labelledby="s10-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">10</span>
+          <h2 id="s10-heading" class="section-title">Team Decision</h2>
+        </div>
+        <div class="decision-box">
+          <label class="decision-option">
+            <input type="checkbox" class="cb-box lg">
+            <span><strong>Advance to Use Case Prioritization:</strong> Include in the Use Case Prioritization Matrix.</span>
+          </label>
+          <label class="decision-option">
+            <input type="checkbox" class="cb-box lg">
+            <span><strong>Address With a Non-AI Solution:</strong> Route to curriculum, coaching, or operations without adding an AI tool.</span>
+          </label>
+          <label class="decision-option">
+            <input type="checkbox" class="cb-box lg">
+            <span><strong>Hold for Now:</strong> Revisit once readiness gaps listed above are resolved.</span>
+          </label>
+          <div class="decision-meta">
+            <div class="field-group">
+              <label class="field-label" for="dec-notes">Decision Notes and Next Owner:</label>
+              <input class="line-input" id="dec-notes" type="text">
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="dec-review">Review Date:</label>
+              <input class="line-input" id="dec-review" type="text">
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Inspired by Education First's AIxCoherence approach (education-first.com); independent resource.</div>
+      <div class="page-num">Page 2 of 2</div>
+    </footer>
+  </div>
+</body>
+</html>

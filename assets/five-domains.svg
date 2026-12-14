@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="five-domains-title five-domains-desc">
+  <title id="five-domains-title">Five Technology Domains in the District AI Guidelines Kit</title>
+  <desc id="five-domains-desc">Five color-coded cards in a row showing the five separate technology domains and their core guiding questions: 1 Generative AI (purple), Does this AI tool support learning without replacing student thinking?; 2 Devices and Screen Time (teal), Is screen use intentional, balanced, and healthy?; 3 Data Privacy and Security (blue), Is student and staff information protected?; 4 Digital Citizenship (orange), Are we acting respectfully, safely, and responsibly online?; 5 Assessment Integrity (rose), Does submitted work accurately show what the student knows and can do?</desc>
+
+  <defs>
+    <style>
+      .font-base { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .header-title { font-size: 20px; font-weight: 700; fill: #1F2937; }
+      .header-sub { font-size: 13px; font-weight: 400; fill: #475569; }
+      .domain-num { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .domain-title { font-size: 16px; font-weight: 700; fill: #1F2937; }
+      .domain-q { font-size: 13px; font-weight: 400; fill: #334155; }
+    </style>
+  </defs>
+
+  <!-- Canvas background -->
+  <rect x="2" y="2" width="996" height="356" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="38" class="font-base header-title">The Five Technology Domains</text>
+  <text x="26" y="60" class="font-base header-sub">Separating each domain keeps expectations clear so no single topic crowds out the others.</text>
+
+  <!-- ========================================================= -->
+  <!-- CARD 1: GENERATIVE AI (#6D28D9)                           -->
+  <!-- ========================================================= -->
+  <rect x="25" y="80" width="178" height="256" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 37 80 L 191 80 A 12 12 0 0 1 203 92 L 203 166 L 25 166 L 25 92 A 12 12 0 0 1 37 80 Z" fill="#6D28D9"/>
+  <text x="40" y="102" class="font-base domain-num">01</text>
+  <!-- Icon 1: Sparkle / AI -->
+  <g transform="translate(88, 98)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="24" fill="rgba(255,255,255,0.14)" stroke="none"/>
+    <path d="M 26 11 L 29.5 21.5 L 40 25 L 29.5 28.5 L 26 39 L 22.5 28.5 L 12 25 L 22.5 21.5 Z"/>
+    <line x1="38" y1="13" x2="38" y2="17"/>
+    <line x1="36" y1="15" x2="40" y2="15"/>
+  </g>
+  <text x="114" y="196" text-anchor="middle" class="font-base domain-title">Generative</text>
+  <text x="114" y="216" text-anchor="middle" class="font-base domain-title">AI</text>
+  <line x1="90" y1="230" x2="138" y2="230" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="114" y="254" text-anchor="middle" class="font-base domain-q">Does this AI tool</text>
+  <text x="114" y="272" text-anchor="middle" class="font-base domain-q">support learning</text>
+  <text x="114" y="290" text-anchor="middle" class="font-base domain-q">without replacing</text>
+  <text x="114" y="308" text-anchor="middle" class="font-base domain-q">student thinking?</text>
+
+  <!-- ========================================================= -->
+  <!-- CARD 2: DEVICES AND SCREEN TIME (#0F766E)                 -->
+  <!-- ========================================================= -->
+  <rect x="218" y="80" width="178" height="256" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 230 80 L 384 80 A 12 12 0 0 1 396 92 L 396 166 L 218 166 L 218 92 A 12 12 0 0 1 230 80 Z" fill="#0F766E"/>
+  <text x="233" y="102" class="font-base domain-num">02</text>
+  <!-- Icon 2: Device & clock -->
+  <g transform="translate(281, 98)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="24" fill="rgba(255,255,255,0.14)" stroke="none"/>
+    <rect x="13" y="15" width="26" height="18" rx="2.5"/>
+    <line x1="10" y1="36" x2="42" y2="36"/>
+    <circle cx="26" cy="24" r="5"/>
+    <polyline points="26 21.5 26 24 28 25.5"/>
+  </g>
+  <text x="307" y="196" text-anchor="middle" class="font-base domain-title">Devices and</text>
+  <text x="307" y="216" text-anchor="middle" class="font-base domain-title">Screen Time</text>
+  <line x1="283" y1="230" x2="331" y2="230" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="307" y="254" text-anchor="middle" class="font-base domain-q">Is screen use</text>
+  <text x="307" y="272" text-anchor="middle" class="font-base domain-q">intentional,</text>
+  <text x="307" y="290" text-anchor="middle" class="font-base domain-q">balanced, and</text>
+  <text x="307" y="308" text-anchor="middle" class="font-base domain-q">healthy?</text>
+
+  <!-- ========================================================= -->
+  <!-- CARD 3: DATA PRIVACY AND SECURITY (#1D4ED8)               -->
+  <!-- ========================================================= -->
+  <rect x="411" y="80" width="178" height="256" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 423 80 L 577 80 A 12 12 0 0 1 589 92 L 589 166 L 411 166 L 411 92 A 12 12 0 0 1 423 80 Z" fill="#1D4ED8"/>
+  <text x="426" y="102" class="font-base domain-num">03</text>
+  <!-- Icon 3: Shield with lock -->
+  <g transform="translate(474, 98)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="24" fill="rgba(255,255,255,0.14)" stroke="none"/>
+    <path d="M 26 11 L 38 15.5 L 38 25 C 38 32 32.8 36.8 26 39.5 C 19.2 36.8 14 32 14 25 L 14 15.5 Z"/>
+    <rect x="21.5" y="23.5" width="9" height="7" rx="1.5"/>
+    <path d="M 23.5 23.5 L 23.5 21 A 2.5 2.5 0 0 1 28.5 21 L 28.5 23.5"/>
+  </g>
+  <text x="500" y="196" text-anchor="middle" class="font-base domain-title">Data Privacy</text>
+  <text x="500" y="216" text-anchor="middle" class="font-base domain-title">and Security</text>
+  <line x1="476" y1="230" x2="524" y2="230" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="500" y="263" text-anchor="middle" class="font-base domain-q">Is student and</text>
+  <text x="500" y="281" text-anchor="middle" class="font-base domain-q">staff information</text>
+  <text x="500" y="299" text-anchor="middle" class="font-base domain-q">protected?</text>
+
+  <!-- ========================================================= -->
+  <!-- CARD 4: DIGITAL CITIZENSHIP (#C2410C)                     -->
+  <!-- ========================================================= -->
+  <rect x="604" y="80" width="178" height="256" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 616 80 L 770 80 A 12 12 0 0 1 782 92 L 782 166 L 604 166 L 604 92 A 12 12 0 0 1 616 80 Z" fill="#C2410C"/>
+  <text x="619" y="102" class="font-base domain-num">04</text>
+  <!-- Icon 4: Globe / community -->
+  <g transform="translate(667, 98)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="24" fill="rgba(255,255,255,0.14)" stroke="none"/>
+    <circle cx="26" cy="26" r="13"/>
+    <ellipse cx="26" cy="26" rx="6.5" ry="13"/>
+    <line x1="13" y1="26" x2="39" y2="26"/>
+    <path d="M 15.5 19.5 Q 26 22 36.5 19.5"/>
+    <path d="M 15.5 32.5 Q 26 30 36.5 32.5"/>
+  </g>
+  <text x="693" y="196" text-anchor="middle" class="font-base domain-title">Digital</text>
+  <text x="693" y="216" text-anchor="middle" class="font-base domain-title">Citizenship</text>
+  <line x1="669" y1="230" x2="717" y2="230" stroke="#C2410C" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="693" y="254" text-anchor="middle" class="font-base domain-q">Are we acting</text>
+  <text x="693" y="272" text-anchor="middle" class="font-base domain-q">respectfully,</text>
+  <text x="693" y="290" text-anchor="middle" class="font-base domain-q">safely, and</text>
+  <text x="693" y="308" text-anchor="middle" class="font-base domain-q">responsibly online?</text>
+
+  <!-- ========================================================= -->
+  <!-- CARD 5: ASSESSMENT INTEGRITY (#BE123C)                    -->
+  <!-- ========================================================= -->
+  <rect x="797" y="80" width="178" height="256" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <path d="M 809 80 L 963 80 A 12 12 0 0 1 975 92 L 975 166 L 797 166 L 797 92 A 12 12 0 0 1 809 80 Z" fill="#BE123C"/>
+  <text x="812" y="102" class="font-base domain-num">05</text>
+  <!-- Icon 5: Verified document / integrity -->
+  <g transform="translate(860, 98)" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="26" cy="26" r="24" fill="rgba(255,255,255,0.14)" stroke="none"/>
+    <rect x="15" y="13" width="22" height="26" rx="2.5"/>
+    <line x1="20" y1="19" x2="32" y2="19"/>
+    <line x1="20" y1="24" x2="27" y2="24"/>
+    <path d="M 21 31.5 L 24.5 35 L 32 27.5"/>
+  </g>
+  <text x="886" y="196" text-anchor="middle" class="font-base domain-title">Assessment</text>
+  <text x="886" y="216" text-anchor="middle" class="font-base domain-title">Integrity</text>
+  <line x1="862" y1="230" x2="910" y2="230" stroke="#BE123C" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="886" y="254" text-anchor="middle" class="font-base domain-q">Does submitted work</text>
+  <text x="886" y="272" text-anchor="middle" class="font-base domain-q">accurately show</text>
+  <text x="886" y="290" text-anchor="middle" class="font-base domain-q">what the student</text>
+  <text x="886" y="308" text-anchor="middle" class="font-base domain-q">knows and can do?</text>
+</svg>

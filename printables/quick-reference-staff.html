@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Staff Quick Reference: Technology and AI</title>
+  <style>
+    :root {
+      --c-ai: #6D28D9;
+      --c-ai-bg: #F5F3FF;
+      --c-ai-border: #DDD6FE;
+      --c-devices: #0F766E;
+      --c-devices-bg: #F0FDFA;
+      --c-devices-border: #99F6E4;
+      --c-privacy: #1D4ED8;
+      --c-privacy-bg: #EFF6FF;
+      --c-privacy-border: #BFDBFE;
+      --c-citizen: #C2410C;
+      --c-citizen-bg: #FFF7ED;
+      --c-citizen-border: #FED7AA;
+      --c-integrity: #BE123C;
+      --c-integrity-bg: #FFF1F2;
+      --c-integrity-border: #FECDD3;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --border: #CBD5E1;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 11.5pt;
+      line-height: 1.25;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 0;
+      }
+      .page {
+        width: 8.5in;
+        min-height: 11in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    @media screen and (min-width: 860px) {
+      body {
+        padding: 24px 16px;
+      }
+      .page {
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .page {
+        width: 100%;
+        min-height: 10.2in;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    /* Header Band */
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 8px 8px 0 0;
+      padding: 10px 14px 9px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 3px;
+    }
+
+    .audience-badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 8.5pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    .meta-inline {
+      font-size: 8.5pt;
+      color: #E2E8F0;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    h1 {
+      font-size: 17.5pt;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 6px;
+      padding: 6px 10px;
+      width: 2.35in;
+      text-align: left;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 10.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .tagline-sub {
+      font-size: 8.8pt;
+      color: #E2E8F0;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 5px;
+      border-radius: 0 0 4px 4px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    /* Sections */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .section-title {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1.5px;
+      background: #CBD5E1;
+    }
+
+    /* Five Domain Tiles */
+    .domain-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .domain-tile {
+      display: grid;
+      grid-template-columns: 1.5in 1fr 1fr;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1.25px solid var(--tile-border);
+      background: var(--tile-bg);
+    }
+
+    .domain-label {
+      background: var(--tile-color);
+      color: #FFFFFF;
+      padding: 6px 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 800;
+      font-size: 10.5pt;
+      line-height: 1.15;
+    }
+
+    .domain-label svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    .domain-col {
+      padding: 5px 8px;
+      font-size: 11.5pt;
+      line-height: 1.2;
+    }
+
+    .domain-col + .domain-col {
+      border-left: 1px solid var(--tile-border);
+      background: #FFFFFF;
+    }
+
+    .col-tag {
+      display: inline-block;
+      font-size: 8.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 4px;
+      padding: 1px 5px;
+      border-radius: 3px;
+      vertical-align: 1px;
+    }
+
+    .tag-do {
+      background: #0F766E;
+      color: #FFFFFF;
+    }
+
+    .tag-avoid {
+      background: #BE123C;
+      color: #FFFFFF;
+    }
+
+    .tile-ai { --tile-color: var(--c-ai); --tile-bg: var(--c-ai-bg); --tile-border: var(--c-ai-border); }
+    .tile-devices { --tile-color: var(--c-devices); --tile-bg: var(--c-devices-bg); --tile-border: var(--c-devices-border); }
+    .tile-privacy { --tile-color: var(--c-privacy); --tile-bg: var(--c-privacy-bg); --tile-border: var(--c-privacy-border); }
+    .tile-citizen { --tile-color: var(--c-citizen); --tile-bg: var(--c-citizen-bg); --tile-border: var(--c-citizen-border); }
+    .tile-integrity { --tile-color: var(--c-integrity); --tile-bg: var(--c-integrity-bg); --tile-border: var(--c-integrity-border); }
+
+    /* Permission Levels Step Bar */
+    .levels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    .level-card {
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1.25px solid var(--lvl-border);
+      background: var(--lvl-bg);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .level-head {
+      background: var(--lvl-color);
+      color: #FFFFFF;
+      padding: 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 3px;
+      min-height: 54px;
+    }
+
+    .level-num {
+      font-size: 8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background: #FFFFFF;
+      color: var(--lvl-color);
+      padding: 1px 6px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .level-name {
+      font-size: 10pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFFFF;
+    }
+
+    .level-body {
+      padding: 6px 8px;
+      font-size: 11.5pt;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+
+    .lvl-0 { --lvl-color: #BE123C; --lvl-bg: #FFF1F2; --lvl-border: #FECDD3; }
+    .lvl-1 { --lvl-color: #C2410C; --lvl-bg: #FFF7ED; --lvl-border: #FED7AA; }
+    .lvl-2 { --lvl-color: #1D4ED8; --lvl-bg: #EFF6FF; --lvl-border: #BFDBFE; }
+    .lvl-3 { --lvl-color: #0F766E; --lvl-bg: #F0FDFA; --lvl-border: #99F6E4; }
+
+    /* 30-Second Tool Check */
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px;
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-radius: 6px;
+      padding: 7px 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-size: 11.5pt;
+      line-height: 1.2;
+    }
+
+    .check-box {
+      width: 22px;
+      height: 22px;
+      border: 2px solid var(--c-privacy);
+      border-radius: 4px;
+      background: #FFFFFF;
+      color: var(--c-privacy);
+      font-size: 10pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .placeholder {
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* If Something Goes Wrong Strip */
+    .alert-strip {
+      background: #FFF1F2;
+      border: 1.5px solid #BE123C;
+      border-left-width: 6px;
+      border-radius: 6px;
+      padding: 7px 11px;
+    }
+
+    .alert-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #9F1239;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+
+    .alert-head svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .alert-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .alert-list li {
+      font-size: 11.5pt;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .alert-list strong {
+      color: #881337;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 7px;
+      border-top: 1.5px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      font-size: 8.8pt;
+      color: var(--ink-muted);
+      line-height: 1.25;
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+      white-space: nowrap;
+    }
+
+    .footer-left {
+      white-space: nowrap;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="header-top-row">
+          <span class="audience-badge">Staff Quick Reference</span>
+        </div>
+        <h1>Technology and AI Guidelines</h1>
+        <div class="meta-inline">{{DISTRICT_SHORT_NAME}} | {{SCHOOL_YEAR}} | Effective: {{EFFECTIVE_DATE}}</div>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Purpose first, tool second.</div>
+        <div class="tagline-sub">Educators stay responsible for every lesson, grade, and message.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#6D28D9"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#BE123C"></div>
+    </div>
+
+    <main>
+      <section aria-labelledby="domains-heading">
+        <h2 id="domains-heading" class="section-title">The Five Domains at a Glance</h2>
+        <div class="domain-list">
+          <div class="domain-tile tile-ai">
+            <div class="domain-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg>
+              <span>Generative AI</span>
+            </div>
+            <div class="domain-col"><span class="col-tag tag-do">Do</span>Use only approved tools. Fact-check and edit every output before use.</div>
+            <div class="domain-col"><span class="col-tag tag-avoid">Avoid</span>Unverified AI content with students or automated final grades.</div>
+          </div>
+
+          <div class="domain-tile tile-devices">
+            <div class="domain-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+              <span>Devices &amp; Screen Time</span>
+            </div>
+            <div class="domain-col"><span class="col-tag tag-do">Do</span>Tie screens to learning goals. Plan offline work and "lids down" time.</div>
+            <div class="domain-col"><span class="col-tag tag-avoid">Avoid</span>Default screen filler or inconsistent personal device rules.</div>
+          </div>
+
+          <div class="domain-tile tile-privacy">
+            <div class="domain-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 4v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+              <span>Data Privacy &amp; Security</span>
+            </div>
+            <div class="domain-col"><span class="col-tag tag-do">Do</span>Keep student PII out of unapproved tools. Use district logins and MFA.</div>
+            <div class="domain-col"><span class="col-tag tag-avoid">Avoid</span>Uploading rosters, IEPs, grades, or names to consumer AI sites.</div>
+          </div>
+
+          <div class="domain-tile tile-citizen">
+            <div class="domain-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>
+              <span>Digital Citizenship</span>
+            </div>
+            <div class="domain-col"><span class="col-tag tag-do">Do</span>Credit sources and AI use. Model respectful, accessible digital habits.</div>
+            <div class="domain-col"><span class="col-tag tag-avoid">Avoid</span>Sharing student work or photos publicly without verified consent.</div>
+          </div>
+
+          <div class="domain-tile tile-integrity">
+            <div class="domain-label">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
+              <span>Assessment Integrity</span>
+            </div>
+            <div class="domain-col"><span class="col-tag tag-do">Do</span>State the AI rule on every task. Check learning via process and talk.</div>
+            <div class="domain-col"><span class="col-tag tag-avoid">Avoid</span>Treating AI detector scores as standalone proof of cheating.</div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="levels-heading">
+        <h2 id="levels-heading" class="section-title">Classroom AI Permission Levels (Label Every Assignment)</h2>
+        <div class="levels-grid">
+          <div class="level-card lvl-0">
+            <div class="level-head">
+              <span class="level-num">Level 0</span>
+              <span class="level-name">No AI</span>
+            </div>
+            <div class="level-body">All thinking, drafting, and editing are the student's own.</div>
+          </div>
+
+          <div class="level-card lvl-1">
+            <div class="level-head">
+              <span class="level-num">Level 1</span>
+              <span class="level-name">Planning Only</span>
+            </div>
+            <div class="level-body">Approved AI for brainstorming or outlines; student writes final work and discloses use.</div>
+          </div>
+
+          <div class="level-card lvl-2">
+            <div class="level-head">
+              <span class="level-num">Level 2</span>
+              <span class="level-name">Editing and Feedback</span>
+            </div>
+            <div class="level-body">Student drafts first; approved AI gives grammar or clarity tips. Keep history and disclose.</div>
+          </div>
+
+          <div class="level-card lvl-3">
+            <div class="level-head">
+              <span class="level-num">Level 3</span>
+              <span class="level-name">Guided AI Collaboration</span>
+            </div>
+            <div class="level-body">Approved AI is part of the lesson as directed. Cite and review AI outputs.</div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="toolcheck-heading">
+        <h2 id="toolcheck-heading" class="section-title">30-Second Tool Check (Confirm All Four Before Use)</h2>
+        <div class="check-grid">
+          <div class="check-item">
+            <div class="check-box" aria-hidden="true">1</div>
+            <div>Listed on <span class="placeholder">{{APPROVED_TOOLS_URL}}</span> for my students' grade level?</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box" aria-hidden="true">2</div>
+            <div>Supports today's learning goal better than an offline option?</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box" aria-hidden="true">3</div>
+            <div>Protects students from sharing personal data or making personal accounts?</div>
+          </div>
+          <div class="check-item">
+            <div class="check-box" aria-hidden="true">4</div>
+            <div>Accessible for all learners, including multilingual and IEP/504 learners?</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="alert-strip" aria-labelledby="wrong-heading">
+        <h2 id="wrong-heading" class="alert-head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>If Something Goes Wrong</span>
+        </h2>
+        <ul class="alert-list">
+          <li><strong>Accidental data exposure or security issue:</strong> Stop using the tool and notify <span class="placeholder">{{PRIVACY_CONTACT_EMAIL}}</span> right away.</li>
+          <li><strong>Suspected student AI misuse:</strong> Check draft history and talk with the student first. Never rely on detector scores alone. Follow <span class="placeholder">{{STUDENT_HANDBOOK_POLICY}}</span>.</li>
+          <li><strong>New tool request:</strong> Submit to <span class="placeholder">{{PRIVACY_CONTACT_EMAIL}}</span> before classroom use.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="card-footer">
+      <div class="footer-left">Adapted from the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div class="footer-right">Support: {{CONTACT_EMAIL}} | Privacy: {{PRIVACY_CONTACT_EMAIL}} | Policy: {{BOARD_POLICY_NUMBER}}</div>
+    </footer>
+  </div>
+</body>
+</html>

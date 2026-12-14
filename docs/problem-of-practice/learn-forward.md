@@ -7,6 +7,34 @@ There is no single blueprint for testing AI in K-12 schools. What separates prod
 
 Once a priority use case has a clear learning question and a candidate tool has passed [Explore Solutions due diligence](explore-solutions.md), choose a pilot structure that fits your district's size, staffing, and culture.
 
+## At a Glance: The Pilot Learning Cycle
+
+```mermaid
+flowchart TD
+    A["1. Plan the pilot"] --> B["2. Launch with guardrails"]
+    B --> C["3. Collect evidence"]
+    C --> D["4. Peer learning"]
+    D --> E["5. Synthesize findings"]
+    E --> F{"6. Decide"}
+    F -->|"Scale"| G["Scale with guidelines and training"]
+    F -->|"Pause"| H["Pause and close remaining gaps"]
+    F -->|"Sunset"| I["Sunset tool and confirm data deletion"]
+    G -->|"Next cycle"| A
+    H -->|"Next cycle"| A
+
+    classDef journey fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef adopt fill:#166534,stroke:#14532D,color:#FFFFFF
+    classDef readiness fill:#92400E,stroke:#78350F,color:#FFFFFF
+    classDef sunset fill:#BE123C,stroke:#881337,color:#FFFFFF
+
+    class A,B,C,D,E,F journey
+    class G adopt
+    class H readiness
+    class I sunset
+```
+
+*Diagram description: A vertical cyclical flowchart showing the six stages of a structured pilot: Plan the pilot, Launch with guardrails, Collect evidence, Peer learning, Synthesize findings, and Decide. From Decide, three branches lead to Scale (with guidelines and training), Pause (close remaining gaps), or Sunset (end use and confirm data deletion). Scale and Pause loop back to Plan the pilot for the next learning cycle.*
+
 ---
 
 ## Three Proven Ways to Structure Pilots

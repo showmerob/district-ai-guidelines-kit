@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Quick Reference: Technology and AI</title>
+  <style>
+    :root {
+      --c-ai: #6D28D9;
+      --c-ai-bg: #F5F3FF;
+      --c-ai-border: #DDD6FE;
+      --c-devices: #0F766E;
+      --c-devices-bg: #F0FDFA;
+      --c-devices-border: #99F6E4;
+      --c-privacy: #1D4ED8;
+      --c-privacy-bg: #EFF6FF;
+      --c-privacy-border: #BFDBFE;
+      --c-citizen: #C2410C;
+      --c-citizen-bg: #FFF7ED;
+      --c-citizen-border: #FED7AA;
+      --c-integrity: #BE123C;
+      --c-integrity-bg: #FFF1F2;
+      --c-integrity-border: #FECDD3;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --border: #CBD5E1;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 13pt;
+      line-height: 1.25;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 0;
+      }
+      .page {
+        width: 8.5in;
+        min-height: 11in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    @media screen and (min-width: 860px) {
+      body {
+        padding: 24px 16px;
+      }
+      .page {
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .page {
+        width: 100%;
+        min-height: 10.2in;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    /* Header Band */
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 10px 10px 0 0;
+      padding: 11px 15px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+
+    .audience-badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 9pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .meta-inline {
+      font-size: 9.5pt;
+      color: #E2E8F0;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 8px;
+      padding: 8px 11px;
+      max-width: 2.55in;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .tagline-sub {
+      font-size: 9.5pt;
+      color: #E2E8F0;
+      line-height: 1.2;
+      margin-top: 2px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 6px;
+      border-radius: 0 0 5px 5px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .section-title {
+      font-size: 13.5pt;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background: #CBD5E1;
+      border-radius: 2px;
+    }
+
+    /* Five Habits */
+    .habits-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .habit-card {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      background: var(--h-bg);
+      border: 1.5px solid var(--h-border);
+      border-radius: 10px;
+      padding: 8px 12px 8px 9px;
+    }
+
+    .habit-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 9px;
+      background: var(--h-color);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .habit-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .habit-text {
+      font-size: 13pt;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .habit-name {
+      font-weight: 800;
+      color: var(--h-color);
+    }
+
+    .h-ai { --h-color: var(--c-ai); --h-bg: var(--c-ai-bg); --h-border: var(--c-ai-border); }
+    .h-devices { --h-color: var(--c-devices); --h-bg: var(--c-devices-bg); --h-border: var(--c-devices-border); }
+    .h-privacy { --h-color: var(--c-privacy); --h-bg: var(--c-privacy-bg); --h-border: var(--c-privacy-border); }
+    .h-citizen { --h-color: var(--c-citizen); --h-bg: var(--c-citizen-bg); --h-border: var(--c-citizen-border); }
+    .h-integrity { --h-color: var(--c-integrity); --h-bg: var(--c-integrity-bg); --h-border: var(--c-integrity-border); }
+
+    /* Four Questions */
+    .questions-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    .q-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #F8FAFC;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 13pt;
+      line-height: 1.2;
+    }
+
+    .q-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--c-ai);
+      color: #FFFFFF;
+      font-size: 12.5pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Bottom Two-Column Row */
+    .bottom-row {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .disclose-box {
+      background: var(--c-ai-bg);
+      border: 2px dashed var(--c-ai);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+    }
+
+    .box-heading {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13.5pt;
+      font-weight: 800;
+    }
+
+    .box-heading svg {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+    }
+
+    .disclose-box .box-heading {
+      color: var(--c-ai);
+    }
+
+    .disclose-intro {
+      font-size: 13pt;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .sample-note {
+      background: #FFFFFF;
+      border-left: 4px solid var(--c-ai);
+      border-radius: 5px;
+      padding: 8px 10px;
+      font-size: 13pt;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .help-box {
+      background: var(--c-devices-bg);
+      border: 1.5px solid var(--c-devices);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .help-box .box-heading {
+      color: var(--c-devices);
+    }
+
+    .help-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13pt;
+      line-height: 1.2;
+    }
+
+    .help-list li {
+      padding-left: 15px;
+      position: relative;
+    }
+
+    .help-list li::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--c-devices);
+      position: absolute;
+      left: 0;
+      top: 7px;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1.5px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 9.5pt;
+      color: var(--ink-muted);
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="header-top">
+          <span class="audience-badge">Student Quick Reference</span>
+          <span class="meta-inline">{{DISTRICT_SHORT_NAME}} | {{SCHOOL_YEAR}}</span>
+        </div>
+        <h1>Smart Tech and AI Habits</h1>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Purpose first, tool second.</div>
+        <div class="tagline-sub">Tech helps you learn, not do the work for you.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#6D28D9"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#BE123C"></div>
+    </div>
+
+    <main>
+      <section aria-labelledby="habits-heading">
+        <h2 id="habits-heading" class="section-title">Five Habits for Every Student</h2>
+        <div class="habits-list">
+          <div class="habit-card h-ai">
+            <div class="habit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg>
+            </div>
+            <div class="habit-text"><span class="habit-name">1. Generative AI:</span> Use approved AI only when your teacher says yes. Always fact-check answers because AI makes mistakes.</div>
+          </div>
+
+          <div class="habit-card h-devices">
+            <div class="habit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+            </div>
+            <div class="habit-text"><span class="habit-name">2. Devices &amp; Screen Time:</span> Keep devices charged and cared for. Close screens when asked and follow phone and earbud rules.</div>
+          </div>
+
+          <div class="habit-card h-privacy">
+            <div class="habit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v6c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div class="habit-text"><span class="habit-name">3. Data Privacy &amp; Security:</span> Keep passwords secret. Never type your full name, address, student ID, phone, or private info into AI.</div>
+          </div>
+
+          <div class="habit-card h-citizen">
+            <div class="habit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/></svg>
+            </div>
+            <div class="habit-text"><span class="habit-name">4. Digital Citizenship:</span> Be kind online. Check if posts or images are real before sharing. Credit work and report bullying or fakes.</div>
+          </div>
+
+          <div class="habit-card h-integrity">
+            <div class="habit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14l2 2 4-4"/></svg>
+            </div>
+            <div class="habit-text"><span class="habit-name">5. Assessment Integrity:</span> Turn in your own thinking. Follow the assignment AI rule, keep your drafts, and be honest about AI help.</div>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="questions-heading">
+        <h2 id="questions-heading" class="section-title">Ask Four Questions Before Using AI</h2>
+        <div class="questions-grid">
+          <div class="q-card">
+            <div class="q-num" aria-hidden="true">1</div>
+            <div><strong>Is it allowed?</strong> Check directions or ask your teacher before starting.</div>
+          </div>
+          <div class="q-card">
+            <div class="q-num" aria-hidden="true">2</div>
+            <div><strong>Is it approved?</strong> Use only school-approved tools for classwork.</div>
+          </div>
+          <div class="q-card">
+            <div class="q-num" aria-hidden="true">3</div>
+            <div><strong>Is my info safe?</strong> Zero private details about you or others in prompts.</div>
+          </div>
+          <div class="q-card">
+            <div class="q-num" aria-hidden="true">4</div>
+            <div><strong>Am I learning?</strong> If AI writes the answer, you miss building the skill.</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="bottom-row">
+        <section class="disclose-box" aria-labelledby="disclose-heading">
+          <h2 id="disclose-heading" class="box-heading">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+            <span>How to Disclose AI Use</span>
+          </h2>
+          <p class="disclose-intro">When AI is allowed, add a short note at the end:</p>
+          <div class="sample-note">
+            <strong>AI Note:</strong> I used [Tool Name] to [brainstorm ideas / check grammar / practice quiz questions]. I wrote and checked the final work myself.
+          </div>
+        </section>
+
+        <section class="help-box" aria-labelledby="help-heading">
+          <h2 id="help-heading" class="box-heading">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Who to Ask for Help</span>
+          </h2>
+          <ul class="help-list">
+            <li><strong>Unsure about a tool?</strong> Ask your teacher or school librarian first.</li>
+            <li><strong>Saw something unsafe or fake?</strong> Tell a trusted adult right away.</li>
+            <li><strong>Made an honest mistake?</strong> Talk to your teacher early to fix it and learn.</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <div>Adapted from the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</div>
+      <div>Questions: {{CONTACT_EMAIL}}</div>
+    </footer>
+  </div>
+</body>
+</html>

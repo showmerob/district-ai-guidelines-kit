@@ -6,6 +6,42 @@
 
 This guide introduces the {{DISTRICT_SHORT_NAME}} technology and AI guidelines kit, explains the principles behind it, and shows how each document fits together.
 
+## At a Glance: The Five Technology Domains
+
+<img src="../assets/five-domains.svg" alt="Five color-coded technology domains and their core guiding questions: 1 Generative AI (purple), Does this AI tool support learning without replacing student thinking?; 2 Devices and Screen Time (teal), Is screen use intentional, balanced, and healthy?; 3 Data Privacy and Security (blue), Is student and staff information protected?; 4 Digital Citizenship (orange), Are we acting respectfully, safely, and responsibly online?; 5 Assessment Integrity (rose), Does submitted work accurately show what the student knows and can do?">
+
+```mermaid
+flowchart TD
+    Root["Five Technology Domains"]
+    D1["1. Generative AI<br/>Does this AI tool support learning without replacing student thinking?"]
+    D2["2. Devices and Screen Time<br/>Is screen use intentional, balanced, and healthy?"]
+    D3["3. Data Privacy and Security<br/>Is student and staff information protected?"]
+    D4["4. Digital Citizenship<br/>Are we acting respectfully, safely, and responsibly online?"]
+    D5["5. Assessment Integrity<br/>Does submitted work accurately show what the student knows and can do?"]
+
+    Root --> D1
+    Root --> D2
+    Root --> D3
+    Root --> D4
+    Root --> D5
+
+    classDef root fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef genai fill:#6D28D9,stroke:#4C1D95,color:#FFFFFF
+    classDef devices fill:#0F766E,stroke:#115E59,color:#FFFFFF
+    classDef privacy fill:#1D4ED8,stroke:#1E3A8A,color:#FFFFFF
+    classDef citizen fill:#C2410C,stroke:#7C2D12,color:#FFFFFF
+    classDef integrity fill:#BE123C,stroke:#881337,color:#FFFFFF
+
+    class Root root
+    class D1 genai
+    class D2 devices
+    class D3 privacy
+    class D4 citizen
+    class D5 integrity
+```
+
+*Diagram description: A vertical branching diagram connecting Five Technology Domains to each separate domain and its core question: Generative AI asks whether an AI tool supports learning without replacing student thinking; Devices and Screen Time asks whether screen use is intentional, balanced, and healthy; Data Privacy and Security asks whether student and staff information is protected; Digital Citizenship asks whether students and staff act respectfully, safely, and responsibly online; and Assessment Integrity asks whether submitted work accurately shows what the student knows and can do.*
+
 ## Why These Guidelines Exist
 
 Digital tools and generative AI are part of daily work and learning in K-12 schools. Clear, practical guidelines help staff make sound instructional choices, help students build responsible habits, and give families a transparent view of what happens in classrooms.

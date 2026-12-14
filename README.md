@@ -4,6 +4,96 @@ An open-source, district-neutral set of K-12 technology and AI guidelines, quick
 
 Any K-12 school district can copy, adapt, and publish these files without starting from a blank page. All documents are plain Markdown with no build step and no external dependencies.
 
+## How to Use This Kit
+
+<img src="assets/roadmap.svg" alt="Nine-step roadmap for using the District AI Guidelines Starter Kit. Phase 1, Frame the problem, covers steps 1 through 5: Problem of practice (Should we? Could we? Then how.), Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2, Explore, covers step 6: Explore solutions with consistent vendor due diligence. Phase 3, Learn forward, covers step 7: Pilot and learn forward to decide whether to scale, pause, or sunset. Phase 4, Guardrails and adoption, covers steps 8 and 9: Guidelines (staff, students, families, and scope and sequence) and Adopt (board policy, board memo, training, and rollout). Two supporting tracks run beneath the steps: a Readiness track using CoSN K-12 Gen AI readiness tools tied to steps 2, 3, and 6 through 9, and a Literacy track using Common Sense Media AI literacy lessons, family guides, and risk reviews tied to steps 6, 8, and 9.">
+
+Follow the nine steps in order, using the readiness and literacy tracks whenever your team needs deeper operational checks or classroom and family materials:
+
+1. **Problem of practice ([docs/problem-of-practice/index.md](docs/problem-of-practice/index.md)):** Start with a real teaching and learning challenge and ask "Should we? Could we? Then how." Use the [Problem-of-Practice Statement Template](docs/problem-of-practice/template-problem-of-practice.md).
+2. **Cross-functional team ([docs/problem-of-practice/frame-the-problem.md](docs/problem-of-practice/frame-the-problem.md)):** Bring teaching and learning, technology, school leaders, and teachers to the same table with shared ownership.
+3. **AI tool inventory ([docs/problem-of-practice/frame-the-problem.md](docs/problem-of-practice/frame-the-problem.md)):** Map tools already active across the district to spot overlaps, gaps, and privacy risks before adding anything new.
+4. **Prioritize use cases ([docs/problem-of-practice/template-use-case-prioritization.md](docs/problem-of-practice/template-use-case-prioritization.md)):** Narrow candidate ideas down to two or three high-leverage focus areas.
+5. **Learning agenda ([docs/problem-of-practice/learning-agenda.md](docs/problem-of-practice/learning-agenda.md)):** Define learning questions, evidence categories, and pre-agreed success criteria with the [Learning Agenda Template](docs/problem-of-practice/template-learning-agenda.md).
+6. **Explore solutions ([docs/problem-of-practice/explore-solutions.md](docs/problem-of-practice/explore-solutions.md)):** Vet candidate tools against a consistent instructional, accessibility, privacy, and compliance due diligence checklist.
+7. **Pilot and learn forward ([docs/problem-of-practice/learn-forward.md](docs/problem-of-practice/learn-forward.md)):** Run structured, time-bound pilots using the [Structured Pilot Plan Template](docs/problem-of-practice/template-pilot-plan.md) and make explicit scale, pause, or sunset decisions.
+8. **Guidelines ([docs/index.md](docs/index.md)):** Customize [Staff Guidelines](docs/staff-guidelines.md), [Student Guidelines](docs/student-guidelines.md), [Family FAQ](docs/family-faq.md), one-page quick references, and the [K-12 Scope and Sequence](docs/scope-and-sequence.md).
+9. **Adopt ([docs/policy-adoption-template.md](docs/policy-adoption-template.md)):** Prepare board action with the [Policy Adoption Template](docs/policy-adoption-template.md) and [Board Memo Template](docs/board-memo-template.md), then follow [CUSTOMIZE.md](CUSTOMIZE.md) for stakeholder review and rollout.
+
+- **Readiness track ([docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md)):** Use the CoSN K-12 Gen AI readiness self-assessment and crosswalk across team setup, inventory, vetting, pilots, and adoption.
+- **Literacy track ([docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md)):** Pair tool vetting, K-12 instruction, and family outreach with Common Sense Media AI literacy lessons, family guides, and independent risk reviews.
+
+<details>
+<summary>Text-friendly version of the roadmap</summary>
+
+```mermaid
+flowchart TD
+    subgraph P1["Phase 1: Frame the problem"]
+        S1["1. Problem of practice - Should we, could we, then how"]
+        S2["2. Cross-functional team"]
+        S3["3. AI tool inventory"]
+        S4["4. Prioritize use cases"]
+        S5["5. Learning agenda"]
+        S1 --> S2 --> S3 --> S4 --> S5
+    end
+
+    subgraph P2["Phase 2: Explore"]
+        S6["6. Explore solutions - Vendor due diligence"]
+    end
+
+    subgraph P3["Phase 3: Learn forward"]
+        S7["7. Pilot and learn forward - Scale, pause, or sunset"]
+    end
+
+    subgraph P4["Guardrails and adoption"]
+        S8["8. Guidelines - Staff, students, families, scope and sequence"]
+        S9["9. Adopt - Policy, board memo, rollout"]
+        S8 --> S9
+    end
+
+    S5 --> S6 --> S7 --> S8
+
+    R["Readiness track - CoSN K-12 Gen AI self-assessment and crosswalk"]
+    L["Literacy track - Common Sense Media lessons, families, risk reviews"]
+
+    R -.-> S2
+    R -.-> S3
+    R -.-> S6
+    R -.-> S7
+    R -.-> S8
+    R -.-> S9
+
+    L -.-> S6
+    L -.-> S8
+    L -.-> S9
+
+    classDef journey fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef adopt fill:#166534,stroke:#14532D,color:#FFFFFF
+    classDef readiness fill:#92400E,stroke:#78350F,color:#FFFFFF
+    classDef literacy fill:#0E7490,stroke:#155E75,color:#FFFFFF
+
+    class S1,S2,S3,S4,S5,S6,S7 journey
+    class S8,S9 adopt
+    class R readiness
+    class L literacy
+```
+
+*Diagram description: A vertical flowchart showing the nine district roadmap steps grouped into four stages. Phase 1 (Frame the problem) connects steps 1 through 5 in order: Problem of practice, Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2 (Explore) covers step 6, Explore solutions. Phase 3 (Learn forward) covers step 7, Pilot and learn forward. Guardrails and adoption connects step 8 (Guidelines) to step 9 (Adopt). Below and alongside the flow, the CoSN Readiness track links by dashed lines to steps 2, 3, 6, 7, 8, and 9, and the Common Sense Media Literacy track links by dashed lines to steps 6, 8, and 9.*
+
+</details>
+
+## Print-Ready Cards and Worksheets
+
+Everything below is a one-file HTML page with a matching PDF and PNG preview in the [printables](printables/) folder.
+
+| Quick-reference cards (one page each) | Worksheets (fill in by hand or on screen) |
+| :--- | :--- |
+| [Staff card](printables/quick-reference-staff.pdf) | [Problem of practice](printables/worksheet-problem-of-practice.pdf) |
+| [Student card](printables/quick-reference-students.pdf) | [Use case prioritization](printables/worksheet-use-case-prioritization.pdf) |
+| [Family card](printables/quick-reference-families.pdf) | [Learning agenda](printables/worksheet-learning-agenda.pdf) |
+| | [Pilot plan](printables/worksheet-pilot-plan.pdf) |
+| | [Readiness self-assessment](printables/worksheet-readiness-self-assessment.pdf) |
+
 ## Who This Is For
 
 - District leaders, superintendents, and instructional technology directors drafting local guidelines.

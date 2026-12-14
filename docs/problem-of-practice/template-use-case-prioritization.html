@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{DISTRICT_NAME}} Use Case Prioritization Matrix | District AI Guidelines Starter Kit</title>
+  <meta name="description" content="{{DISTRICT_NAME}} Use Case Prioritization Matrix - District AI Guidelines Starter Kit">
+  <link rel="icon" href="../../assets/kit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="worksheet">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../../index.html">
+        <img class="site-brand-icon" src="../../assets/kit-icon.svg" alt="District AI Guidelines Starter Kit emblem" width="34" height="34">
+        <span>District AI Guidelines Starter Kit</span>
+      </a>
+      <div class="header-nav">
+        <a class="header-link" href="../../index.html">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-wrap">
+    <details class="mobile-nav-details">
+      <summary class="mobile-nav-summary">Browse kit navigation</summary>
+      <div class="mobile-nav-body">
+        <nav aria-label="Site navigation (mobile)">
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">Start here</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../index.html">Home</a></li>
+<li><a class="nav-link" href="../../README.html">About this kit</a></li>
+<li><a class="nav-link" href="../../CUSTOMIZE.html">Customize</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">1 to 5: Frame the problem</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="index.html">Problem-of-practice front door</a></li>
+<li><a class="nav-link" href="frame-the-problem.html">Frame the problem</a></li>
+<li><a class="nav-link" href="learning-agenda.html">Learning agenda</a></li>
+<li>
+<span class="nav-sublabel">Templates</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="template-problem-of-practice.html">Problem statement</a></li>
+<li><a class="nav-link" href="template-use-case-prioritization.html" aria-current="page">Use case matrix</a></li>
+<li><a class="nav-link" href="template-learning-agenda.html">Learning agenda worksheet</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">6: Explore solutions</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="explore-solutions.html">Explore AI solutions</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">7: Learn forward</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="learn-forward.html">Learn forward</a></li>
+<li><a class="nav-link" href="template-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">8: Guidelines</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../index.html">Kit overview</a></li>
+<li><a class="nav-link" href="../staff-guidelines.html">Staff guidelines</a></li>
+<li><a class="nav-link" href="../student-guidelines.html">Student guidelines</a></li>
+<li><a class="nav-link" href="../scope-and-sequence.html">Scope and sequence</a></li>
+<li><a class="nav-link" href="../teacher-classroom-checklist.html">Teacher checklist</a></li>
+<li><a class="nav-link" href="../family-faq.html">Family FAQ</a></li>
+<li>
+<span class="nav-sublabel">Quick reference cards</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="../quick-reference-staff.html">Staff quick reference</a></li>
+<li><a class="nav-link" href="../quick-reference-students.html">Student quick reference</a></li>
+<li><a class="nav-link" href="../quick-reference-families.html">Family quick reference</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">9: Adopt</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../policy-adoption-template.html">Policy template</a></li>
+<li><a class="nav-link" href="../board-memo-template.html">Board memo</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--readiness">
+<h2 class="nav-group-title">Readiness track (CoSN)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../cosn-ai-readiness/index.html">Readiness overview</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/readiness-domains.html">Readiness domains</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/self-assessment.html">Self-assessment worksheet</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--literacy">
+<h2 class="nav-group-title">Literacy track (Common Sense Media)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../common-sense-media-ai/index.html">Literacy overview</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/summary.html">Summary by audience</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Printables</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../printables/quick-reference-staff.html">Staff quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/quick-reference-students.html">Student quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/quick-reference-families.html">Family quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-problem-of-practice.html">Problem statement worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-use-case-prioritization.html">Use case matrix worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-learning-agenda.html">Learning agenda worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-readiness-self-assessment.html">Worksheet Readiness Self Assessment</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Project</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../CONTRIBUTING.html">Contributing</a></li>
+<li><a class="nav-link" href="../../LICENSE-CONTENT.html">Content license</a></li>
+</ul>
+</div>
+        </nav>
+      </div>
+    </details>
+  </div>
+
+  <div class="site-shell">
+    <aside class="sidebar-desktop" aria-label="Kit sections">
+      <nav aria-label="Site navigation">
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">Start here</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../index.html">Home</a></li>
+<li><a class="nav-link" href="../../README.html">About this kit</a></li>
+<li><a class="nav-link" href="../../CUSTOMIZE.html">Customize</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">1 to 5: Frame the problem</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="index.html">Problem-of-practice front door</a></li>
+<li><a class="nav-link" href="frame-the-problem.html">Frame the problem</a></li>
+<li><a class="nav-link" href="learning-agenda.html">Learning agenda</a></li>
+<li>
+<span class="nav-sublabel">Templates</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="template-problem-of-practice.html">Problem statement</a></li>
+<li><a class="nav-link" href="template-use-case-prioritization.html" aria-current="page">Use case matrix</a></li>
+<li><a class="nav-link" href="template-learning-agenda.html">Learning agenda worksheet</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">6: Explore solutions</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="explore-solutions.html">Explore AI solutions</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">7: Learn forward</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="learn-forward.html">Learn forward</a></li>
+<li><a class="nav-link" href="template-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">8: Guidelines</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../index.html">Kit overview</a></li>
+<li><a class="nav-link" href="../staff-guidelines.html">Staff guidelines</a></li>
+<li><a class="nav-link" href="../student-guidelines.html">Student guidelines</a></li>
+<li><a class="nav-link" href="../scope-and-sequence.html">Scope and sequence</a></li>
+<li><a class="nav-link" href="../teacher-classroom-checklist.html">Teacher checklist</a></li>
+<li><a class="nav-link" href="../family-faq.html">Family FAQ</a></li>
+<li>
+<span class="nav-sublabel">Quick reference cards</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="../quick-reference-staff.html">Staff quick reference</a></li>
+<li><a class="nav-link" href="../quick-reference-students.html">Student quick reference</a></li>
+<li><a class="nav-link" href="../quick-reference-families.html">Family quick reference</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">9: Adopt</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../policy-adoption-template.html">Policy template</a></li>
+<li><a class="nav-link" href="../board-memo-template.html">Board memo</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--readiness">
+<h2 class="nav-group-title">Readiness track (CoSN)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../cosn-ai-readiness/index.html">Readiness overview</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/readiness-domains.html">Readiness domains</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/self-assessment.html">Self-assessment worksheet</a></li>
+<li><a class="nav-link" href="../cosn-ai-readiness/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--literacy">
+<h2 class="nav-group-title">Literacy track (Common Sense Media)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../common-sense-media-ai/index.html">Literacy overview</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/summary.html">Summary by audience</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="../common-sense-media-ai/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Printables</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../printables/quick-reference-staff.html">Staff quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/quick-reference-students.html">Student quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/quick-reference-families.html">Family quick reference card</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-problem-of-practice.html">Problem statement worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-use-case-prioritization.html">Use case matrix worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-learning-agenda.html">Learning agenda worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="../../printables/worksheet-readiness-self-assessment.html">Worksheet Readiness Self Assessment</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Project</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../../CONTRIBUTING.html">Contributing</a></li>
+<li><a class="nav-link" href="../../LICENSE-CONTENT.html">Content license</a></li>
+</ul>
+</div>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="main-column">
+      <article class="doc-card">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Home</a></li><li><span>1 to 5: Frame the problem</span></li><li aria-current="page"><span>Use case matrix</span></li></ol></nav>
+        <div class="page-header">
+          <div class="journey-header">
+  <div class="journey-meta">
+    <span class="step-pill">Step 4 of 9</span>
+    <span class="journey-step-label">Prioritize use cases</span>
+  </div>
+  <div class="journey-bar" role="img" aria-label="Step 4 of 9: Prioritize use cases"><span class="journey-seg is-done" title="Step 1: Problem of practice"></span><span class="journey-seg is-done" title="Step 2: Cross-functional team"></span><span class="journey-seg is-done" title="Step 3: AI tool inventory"></span><span class="journey-seg is-current" title="Step 4: Prioritize use cases"></span><span class="journey-seg" title="Step 5: Learning agenda"></span><span class="journey-seg" title="Step 6: Explore solutions"></span><span class="journey-seg" title="Step 7: Pilot and learn forward"></span><span class="journey-seg" title="Step 8: Guidelines"></span><span class="journey-seg" title="Step 9: Adopt"></span></div>
+</div>
+          <h1 class="page-title"><mark class="ph">{{DISTRICT_NAME}}</mark> Use Case Prioritization Matrix</h1>
+        </div>
+        <div class="worksheet-actions">
+  <button type="button" class="btn btn-primary" data-print>Print this worksheet</button>
+  <a class="btn btn-secondary" href="../../printables/worksheet-use-case-prioritization.pdf">Download printable PDF</a>
+  <a class="btn btn-secondary" href="../../printables/worksheet-use-case-prioritization.html">Open print-ready layout</a>
+  <noscript><p class="worksheet-actions-note">Use your browser Print menu to print this worksheet.</p></noscript>
+</div>
+        
+        
+        <div class="doc-content">
+<p><strong>School Year:</strong> <mark class="ph">{{SCHOOL_YEAR}}</mark><br><strong>Date:</strong> <span class="fill-line fill-line--short" aria-label="Blank line for written response"></span><br><strong>Cross-Functional Review Team:</strong> <span class="fill-line" aria-label="Blank line for written response"></span></p>
+<p>Use this matrix after drafting <a href="template-problem-of-practice.html">problem-of-practice statements</a> and running your team&#39;s prioritization workshop (<a href="frame-the-problem.html">frame-the-problem.md</a>). The goal is to narrow a long list of ideas down to <strong>two or three high-leverage use cases</strong> for your <a href="template-learning-agenda.html">District AI Learning Agenda</a>.</p>
+<h2 id="at-a-glance-impact-vs-feasibility-map">At a Glance: Impact vs. Feasibility Map<a class="heading-anchor" href="#at-a-glance-impact-vs-feasibility-map" aria-label="Link to section: At a Glance: Impact vs. Feasibility Map">#</a></h2>
+<p>Plot your candidate use cases by expected impact and feasibility to see where to focus first. The examples below are illustrative only and should be replaced with <mark class="ph">{{DISTRICT_SHORT_NAME}}</mark>&#39;s local priorities.</p>
+<figure class="diagram">
+<div class="diagram-canvas">
+<pre class="mermaid">quadrantChart
+    title Prioritizing AI Use Cases
+    x-axis Lower feasibility --&gt; Higher feasibility
+    y-axis Lower impact --&gt; Higher impact
+    quadrant-1 Start here
+    quadrant-2 Plan and prepare
+    quadrant-3 Park for now
+    quadrant-4 Quick wins
+    Lesson planning support: [0.80, 0.78]
+    Reading level adaptation: [0.70, 0.85]
+    Early draft feedback: [0.38, 0.80]
+    Routine meeting summaries: [0.76, 0.36]
+    Complex data forecasting: [0.24, 0.32]</pre>
+<noscript><p class="diagram-noscript">Interactive diagram requires JavaScript. See the diagram description below for a text version.</p></noscript>
+</div>
+<figcaption class="diagram-caption"><strong>Diagram description:</strong> A four-quadrant chart plotting feasibility along the horizontal axis (from lower feasibility on the left to higher feasibility on the right) and expected impact along the vertical axis (from lower impact at the bottom to higher impact at the top). The top-right quadrant is labeled &quot;Start here&quot; (with illustrative examples Lesson planning support and Reading level adaptation), the top-left is &quot;Plan and prepare&quot; (Early draft feedback), the bottom-right is &quot;Quick wins&quot; (Routine meeting summaries), and the bottom-left is &quot;Park for now&quot; (Complex data forecasting).</figcaption>
+</figure>
+<blockquote>
+<p><strong>Safety Gate:</strong> Equity and privacy risks must be resolved before any pilot moves forward, regardless of where a use case lands on this chart. A high-impact, high-feasibility idea with unresolved privacy or equity risk cannot be piloted until safeguards are in place.</p>
+</blockquote>
+<hr>
+<h2 id="how-to-write-each-use-case-statement">How to Write Each Use Case Statement<a class="heading-anchor" href="#how-to-write-each-use-case-statement" aria-label="Link to section: How to Write Each Use Case Statement">#</a></h2>
+<p>Write every candidate use case from the user&#39;s perspective:</p>
+<blockquote>
+<p><strong>&quot;As a [target user], I want AI to [goal] so that [rationale tied to district learning goals].&quot;</strong></p>
+</blockquote>
+<hr>
+<h2 id="scoring-guide-1-to-3-scale">Scoring Guide (1 to 3 Scale)<a class="heading-anchor" href="#scoring-guide-1-to-3-scale" aria-label="Link to section: Scoring Guide (1 to 3 Scale)">#</a></h2>
+<p>Score each candidate consistently across four criteria. Higher total scores indicate stronger near-term candidates for your learning agenda.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+<table>
+<thead>
+<tr>
+<th scope="col" style="text-align:left">Criterion</th>
+<th scope="col" style="text-align:left">Score 1 (Low)</th>
+<th scope="col" style="text-align:left">Score 2 (Moderate)</th>
+<th scope="col" style="text-align:left">Score 3 (High)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Alignment to District Goals</strong></td>
+<td style="text-align:left">Weak or indirect tie to <mark class="ph">{{DISTRICT_SHORT_NAME}}</mark> academic priorities or HQIM.</td>
+<td style="text-align:left">Supports a secondary priority or one department.</td>
+<td style="text-align:left">Directly advances a core district teaching and learning priority and aligns with HQIM.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Expected Impact</strong></td>
+<td style="text-align:left">Minor convenience gain or affects very few classrooms.</td>
+<td style="text-align:left">Meaningful benefit for a specific grade band, subject, or workflow.</td>
+<td style="text-align:left">Strong potential to improve student learning, access, or educator capacity across multiple schools.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Feasibility</strong></td>
+<td style="text-align:left">Requires major new infrastructure, heavy training, or major workflow changes we cannot support this year.</td>
+<td style="text-align:left">Achievable with focused coaching, minor technical setup, and modest budget.</td>
+<td style="text-align:left">Practical to pilot this year with existing devices, systems, and staff capacity.</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Equity and Privacy Risk (Safety Score)</strong></td>
+<td style="text-align:left">High risk: involves sensitive student data, younger students using open AI directly, or strong bias/access concerns.</td>
+<td style="text-align:left">Moderate risk: manageable with signed DPA, clear classroom guardrails, and human review.</td>
+<td style="text-align:left">Low risk: minimal or no student PII, strong equity fit, and straightforward compliance with district guidelines.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Total Score (4 to 12):</strong> Add the four scores above (<code>Alignment + Impact + Feasibility + Risk/Safety Score</code>). Any candidate with a <strong>1</strong> on Equity and Privacy Risk should not move to a pilot until those risks are resolved, regardless of its total score.</p>
+<hr>
+<h2 id="prioritization-matrix">Prioritization Matrix<a class="heading-anchor" href="#prioritization-matrix" aria-label="Link to section: Prioritization Matrix">#</a></h2>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+<table>
+<thead>
+<tr>
+<th scope="col" style="text-align:left">ID</th>
+<th scope="col" style="text-align:left">Problem of Practice (Short Summary)</th>
+<th scope="col" style="text-align:left">Use Case Statement (&quot;As a..., I want AI to..., so that...&quot;)</th>
+<th scope="col" style="text-align:left">Alignment to District Goals (1 to 3)</th>
+<th scope="col" style="text-align:left">Expected Impact (1 to 3)</th>
+<th scope="col" style="text-align:left">Feasibility (1 to 3)</th>
+<th scope="col" style="text-align:left">Equity and Privacy Risk / Safety (1 to 3)</th>
+<th scope="col" style="text-align:left">Key Evidence Needed</th>
+<th scope="col" style="text-align:left">Total Score (4 to 12)</th>
+<th scope="col" style="text-align:left">Priority Rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">UC-1</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left">UC-2</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left">UC-3</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left">UC-4</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left">UC-5</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left">UC-6</td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="top-selected-focus-areas-for-school-year">Top Selected Focus Areas for <mark class="ph">{{SCHOOL_YEAR}}</mark><a class="heading-anchor" href="#top-selected-focus-areas-for-school-year" aria-label="Link to section: Top Selected Focus Areas for {{SCHOOL_YEAR}}">#</a></h2>
+<p>Select <strong>two or three</strong> top-ranked use cases to carry into the <a href="template-learning-agenda.html">District AI Learning Agenda Template</a>. Park remaining items so the district stays focused rather than chasing tools.</p>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+<table>
+<thead>
+<tr>
+<th scope="col" style="text-align:left">Priority</th>
+<th scope="col" style="text-align:left">Use Case ID</th>
+<th scope="col" style="text-align:left">Why We Selected It Now</th>
+<th scope="col" style="text-align:left">Co-Leads (Teaching &amp; Learning + Technology)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Priority 1</strong></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Priority 2</strong></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Priority 3 (Optional)</strong></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="parked-or-deferred-use-cases">Parked or Deferred Use Cases<a class="heading-anchor" href="#parked-or-deferred-use-cases" aria-label="Link to section: Parked or Deferred Use Cases">#</a></h2>
+<div class="table-wrap" role="region" aria-label="Scrollable table" tabindex="0">
+<table>
+<thead>
+<tr>
+<th scope="col" style="text-align:left">Use Case ID</th>
+<th scope="col" style="text-align:left">Reason Deferred (Low Alignment, Privacy Risk, Feasibility, or Capacity)</th>
+<th scope="col" style="text-align:left">Conditions to Revisit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+<tr>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+<td class="fill-cell" style="text-align:left"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Next Step:</strong> Transfer your selected priorities into the <a href="template-learning-agenda.html">District AI Learning Agenda Template</a> before inviting vendor demos.</p>
+
+        </div>
+        <nav class="pager" aria-label="Page pagination">
+<a class="pager-link pager-link--prev" href="template-problem-of-practice.html"><span class="pager-dir">Previous</span><span class="pager-title">Problem statement worksheet</span></a>
+<a class="pager-link pager-link--next" href="learning-agenda.html"><span class="pager-dir">Next</span><span class="pager-title">Learning agenda</span></a>
+</nav>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Content: CC BY 4.0. Code: MIT.</p>
+      <div class="footer-links">
+        <a href="../../LICENSE">Code License (MIT)</a>
+        <a href="../../LICENSE-CONTENT.html">Content License (CC BY 4.0)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js" defer></script>
+  <script src="../../assets/vendor/mermaid.min.js"></script>
+<script>
+if (window.mermaid) {
+  window.mermaid.initialize({
+    startOnLoad: true,
+    securityLevel: "strict",
+    theme: "base",
+    themeVariables: {
+      fontFamily: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
+      fontSize: "15px",
+      primaryColor: "#EEF2FF",
+      primaryTextColor: "#1F2937",
+      primaryBorderColor: "#4338CA",
+      secondaryColor: "#F0FDF4",
+      secondaryTextColor: "#1F2937",
+      secondaryBorderColor: "#166534",
+      tertiaryColor: "#FFFBEB",
+      tertiaryTextColor: "#1F2937",
+      tertiaryBorderColor: "#92400E",
+      lineColor: "#4B5563",
+      textColor: "#1F2937",
+      mainBkg: "#FFFFFF",
+      nodeBorder: "#4338CA",
+      clusterBkg: "#F8FAFC",
+      clusterBorder: "#CBD5E1",
+      edgeLabelBackground: "#FFFFFF"
+    },
+    flowchart: {
+      useMaxWidth: true
+    }
+  });
+}
+</script>
+</body>
+</html>

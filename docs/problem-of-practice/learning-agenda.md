@@ -7,6 +7,24 @@ A district AI learning agenda is the bridge between framing your problems and te
 
 Rather than promising that AI will solve every challenge at once, a learning agenda treats the school year as a structured inquiry. Its job is to answer practical questions about a small set of high-leverage use cases so {{DISTRICT_SHORT_NAME}} leaders can decide with confidence what to **scale**, **pause**, or **sunset**.
 
+## At a Glance: From Framing to Evidence-Based Decisions
+
+```mermaid
+flowchart LR
+    A["AI tool inventory"] --> C["District AI learning agenda"]
+    B["Prioritized use cases"] --> C
+    C --> D["Structured evidence cycles"]
+    D --> E["Scale, pause, or sunset decisions"]
+
+    classDef journey fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef adopt fill:#166534,stroke:#14532D,color:#FFFFFF
+
+    class A,B,C,D journey
+    class E adopt
+```
+
+*Diagram description: A left-to-right flowchart showing how two Phase 1 outputs, the AI tool inventory and prioritized use cases, feed into the district AI learning agenda. The learning agenda guides structured evidence cycles, which lead to formal scale, pause, or sunset decisions.*
+
 ---
 
 ## Why Define the Learning Agenda Before Choosing Tools

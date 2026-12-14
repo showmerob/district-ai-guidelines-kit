@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Use Case Prioritization Matrix Worksheet</title>
+  <style>
+    :root {
+      --c-ai: #6D28D9;
+      --c-ai-bg: #F5F3FF;
+      --c-ai-border: #DDD6FE;
+      --c-devices: #0F766E;
+      --c-devices-bg: #F0FDFA;
+      --c-devices-border: #99F6E4;
+      --c-privacy: #1D4ED8;
+      --c-privacy-bg: #EFF6FF;
+      --c-privacy-border: #BFDBFE;
+      --c-citizen: #C2410C;
+      --c-citizen-bg: #FFF7ED;
+      --c-citizen-border: #FED7AA;
+      --c-integrity: #BE123C;
+      --c-integrity-bg: #FFF1F2;
+      --c-integrity-border: #FECDD3;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --border: #CBD5E1;
+      --rule: #94A3B8;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter landscape;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9pt;
+      line-height: 1.28;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 16px;
+      }
+      .sheet-page {
+        width: 11in;
+        max-width: 100%;
+        min-height: 8.5in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+      }
+      .sheet-page {
+        width: 100%;
+        min-height: 7.7in;
+        height: auto;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        page-break-after: always;
+        break-after: page;
+      }
+      .sheet-page:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+    }
+
+    /* Header Band */
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 8px 8px 0 0;
+      padding: 9px 14px 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-top-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .audience-badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 7.8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    .phase-pill {
+      display: inline-block;
+      background: #0F766E;
+      color: #FFFFFF;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+
+    h1 {
+      font-size: 15.5pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .meta-inline {
+      font-size: 8.2pt;
+      color: #E2E8F0;
+      margin-top: 1px;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 6px;
+      padding: 5px 10px;
+      width: 3in;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 9.2pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .tagline-sub {
+      font-size: 8pt;
+      color: #E2E8F0;
+      margin-top: 1px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 4px;
+      border-radius: 0 0 4px 4px;
+      overflow: hidden;
+      margin-bottom: 7px;
+    }
+
+    /* Running Header */
+    .cont-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 5px;
+      margin-bottom: 7px;
+      border-bottom: 2px solid var(--header-bg);
+    }
+
+    .cont-title {
+      font-size: 10.5pt;
+      font-weight: 800;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .cont-badge {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      font-size: 7.5pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 6px;
+      border-radius: 3px;
+    }
+
+    .cont-meta {
+      font-size: 8.3pt;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    /* Meta Bar */
+    .meta-bar {
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 10px;
+      margin-bottom: 8px;
+      display: grid;
+      grid-template-columns: 1.1fr 1.1fr 0.7fr 1.6fr;
+      gap: 6px 12px;
+    }
+
+    .field-group {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      min-width: 0;
+    }
+
+    .field-label {
+      font-size: 8pt;
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+      padding-bottom: 2px;
+    }
+
+    .line-input {
+      flex: 1;
+      min-width: 0;
+      width: 100%;
+      border: none;
+      border-bottom: 1.25px solid var(--rule);
+      background: transparent;
+      height: 16px;
+      font-family: inherit;
+      font-size: 8.8pt;
+      color: var(--ink);
+      padding: 0 2px;
+    }
+
+    /* Page 1 Two-Column Layout */
+    .p1-grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 4.05in 1fr;
+      gap: 13px;
+      align-items: stretch;
+    }
+
+    .col-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ws-section {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 21px;
+      height: 19px;
+      padding: 0 5px;
+      border-radius: 4px;
+      background: var(--accent, var(--c-privacy));
+      color: #FFFFFF;
+      font-size: 8.2pt;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 9.8pt;
+      font-weight: 800;
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.025em;
+    }
+
+    .section-head::after {
+      content: "";
+      flex: 1;
+      height: 1.25px;
+      background: var(--border);
+    }
+
+    .prompt-text {
+      font-size: 8.2pt;
+      color: var(--ink-muted);
+      margin-bottom: 5px;
+    }
+
+    /* Blank 2x2 Quadrant Plot */
+    .plot-shell {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      grid-template-rows: 1fr 22px;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .y-axis-wrap {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      padding: 6px 0;
+      font-size: 7.4pt;
+      font-weight: 800;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .y-axis-label {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      white-space: nowrap;
+      color: var(--ink);
+      font-size: 8pt;
+    }
+
+    .quadrant-board {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      border: 2px solid var(--ink);
+      border-radius: 5px;
+      overflow: hidden;
+      min-height: 3.65in;
+      background: #FFFFFF;
+      position: relative;
+    }
+
+    .quad-cell {
+      padding: 7px 8px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    .q-tl {
+      border-right: 1.75px solid var(--ink);
+      border-bottom: 1.75px solid var(--ink);
+      background-color: var(--c-ai-bg);
+    }
+
+    .q-tr {
+      border-bottom: 1.75px solid var(--ink);
+      background-color: var(--c-devices-bg);
+    }
+
+    .q-bl {
+      border-right: 1.75px solid var(--ink);
+      background-color: var(--surface-alt);
+    }
+
+    .q-br {
+      background-color: var(--c-privacy-bg);
+    }
+
+    .quad-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 7.8pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 2px 6px;
+      border-radius: 3px;
+      color: #FFFFFF;
+    }
+
+    .qt-tl { background: var(--c-ai); }
+    .qt-tr { background: var(--c-devices); }
+    .qt-bl { background: #334155; }
+    .qt-br { background: var(--c-privacy); }
+
+    .quad-hint {
+      font-size: 7.3pt;
+      color: var(--ink-muted);
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 1px 4px;
+      border-radius: 2px;
+      align-self: flex-start;
+    }
+
+    .x-axis-wrap {
+      grid-column: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.6pt;
+      font-weight: 800;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      padding: 0 2px;
+    }
+
+    .x-axis-mid {
+      color: var(--ink);
+      font-size: 8pt;
+    }
+
+    /* Callout Boxes */
+    .safety-gate {
+      background: var(--c-integrity-bg);
+      border: 1.5px solid var(--c-integrity);
+      border-left-width: 5px;
+      border-radius: 5px;
+      padding: 6px 9px;
+      font-size: 8pt;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+
+    .safety-head {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 8.4pt;
+      font-weight: 800;
+      color: #9F1239;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 2px;
+    }
+
+    .safety-head svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    .formula-box {
+      background: var(--c-privacy-bg);
+      border: 1.25px solid var(--c-privacy-border);
+      border-left: 5px solid var(--c-privacy);
+      border-radius: 5px;
+      padding: 7px 10px;
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .formula-blank {
+      display: inline-block;
+      background: #FFFFFF;
+      border: 1px solid var(--c-privacy);
+      color: #1E3A8A;
+      border-radius: 3px;
+      padding: 0 4px;
+      font-weight: 800;
+    }
+
+    /* Tables */
+    table.fill-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1.25px solid var(--border);
+      table-layout: fixed;
+    }
+
+    table.fill-table th {
+      background: #F1F5F9;
+      color: var(--ink);
+      font-size: 7.8pt;
+      font-weight: 800;
+      text-align: left;
+      padding: 4px 6px;
+      border: 1px solid var(--border);
+      vertical-align: bottom;
+    }
+
+    table.fill-table td {
+      border: 1px solid var(--border);
+      padding: 4px 6px;
+      vertical-align: top;
+      font-size: 7.9pt;
+      color: var(--ink);
+      background: #FFFFFF;
+    }
+
+    table.fill-table tr {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    .score-pill {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-size: 7.3pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-right: 3px;
+    }
+
+    .sp-1 { background: var(--c-integrity); }
+    .sp-2 { background: var(--c-citizen); }
+    .sp-3 { background: var(--c-devices); }
+
+    .score-rule-note {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 5px 8px;
+      font-size: 8pt;
+      color: var(--ink);
+      margin-top: 5px;
+    }
+
+    /* Page 2 Layout */
+    .p2-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .matrix-table th {
+      font-size: 7.4pt;
+      padding: 5px 5px;
+      background: #0F172A;
+      color: #FFFFFF;
+      border-color: #334155;
+    }
+
+    .matrix-table td {
+      height: 44px;
+      padding: 5px;
+    }
+
+    .matrix-id {
+      font-weight: 800;
+      text-align: center;
+      vertical-align: middle !important;
+      background: var(--c-privacy-bg) !important;
+      color: var(--c-privacy) !important;
+      font-size: 8.5pt !important;
+    }
+
+    .score-col-cell {
+      background: #F8FAFC !important;
+      text-align: center;
+    }
+
+    .p2-bottom-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .focus-table td {
+      height: 36px;
+    }
+
+    .row-label-cell {
+      font-weight: 700;
+      background: var(--surface-alt) !important;
+    }
+
+    .next-step-strip {
+      background: var(--c-devices-bg);
+      border: 1.25px solid var(--c-devices-border);
+      border-left: 4px solid var(--c-devices);
+      border-radius: 5px;
+      padding: 5px 9px;
+      font-size: 8.2pt;
+      color: var(--ink);
+      margin-top: 6px;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: auto;
+      padding-top: 5px;
+      border-top: 1.25px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 7.6pt;
+      color: var(--ink-muted);
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+
+    .page-num {
+      font-weight: 700;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .placeholder {
+      font-weight: 700;
+    }
+
+    td .placeholder {
+      font-size: 7.4pt;
+      overflow-wrap: anywhere;
+    }
+
+    .step-ai { --accent: var(--c-ai); }
+    .step-devices { --accent: var(--c-devices); }
+    .step-privacy { --accent: var(--c-privacy); }
+    .step-citizen { --accent: var(--c-citizen); }
+    .step-integrity { --accent: var(--c-integrity); }
+  </style>
+</head>
+<body>
+  <!-- PAGE 1 -->
+  <div class="sheet-page">
+    <header class="card-header">
+      <div class="header-main">
+        <div class="header-top-row">
+          <span class="audience-badge">Fill-In Worksheet</span>
+          <span class="phase-pill">Phase 1: Prioritize Use Cases</span>
+        </div>
+        <h1>{{DISTRICT_NAME}} Use Case Prioritization Matrix</h1>
+        <div class="meta-inline">{{DISTRICT_SHORT_NAME}} | School Year: {{SCHOOL_YEAR}} | Narrow candidate ideas down to 2 or 3 high-leverage focus areas</div>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Focus beats tool chasing.</div>
+        <div class="tagline-sub">Score every candidate consistently and plot them before drafting your Learning Agenda.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#6D28D9"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#BE123C"></div>
+    </div>
+
+    <div class="meta-bar" role="region" aria-label="Worksheet details">
+      <div class="field-group">
+        <label class="field-label" for="u-name">Name:</label>
+        <input class="line-input" id="u-name" type="text">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="u-school">School / Office:</label>
+        <input class="line-input" id="u-school" type="text">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="u-date">Date:</label>
+        <input class="line-input" id="u-date" type="text">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="u-team">Cross-Functional Review Team:</label>
+        <input class="line-input" id="u-team" type="text">
+      </div>
+    </div>
+
+    <main class="p1-grid">
+      <!-- Left Column: Blank 2x2 Quadrant Plot -->
+      <div class="col-stack">
+        <section class="ws-section step-devices" style="display:flex;flex-direction:column;flex:1;" aria-labelledby="map-heading">
+          <div class="section-head">
+            <span class="step-badge" aria-hidden="true">1</span>
+            <h2 id="map-heading" class="section-title">Impact vs. Feasibility Plot Map</h2>
+          </div>
+          <p class="prompt-text">Plot your candidate use cases (<strong>UC-1</strong> through <strong>UC-6</strong>) by expected impact and feasibility to see where <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> should focus first.</p>
+
+          <div class="plot-shell" role="img" aria-label="Blank 2 by 2 quadrant grid plotting Feasibility from Lower to Higher on the horizontal axis and Impact from Lower to Higher on the vertical axis, with quadrants Plan and prepare, Start here, Park for now, and Quick wins.">
+            <div class="y-axis-wrap" aria-hidden="true">
+              <span>High</span>
+              <span class="y-axis-label">Expected Impact</span>
+              <span>Low</span>
+            </div>
+
+            <div class="quadrant-board">
+              <div class="quad-cell q-tl">
+                <span class="quad-tag qt-tl">Plan and prepare</span>
+                <span class="quad-hint">High impact, lower feasibility</span>
+              </div>
+              <div class="quad-cell q-tr">
+                <span class="quad-tag qt-tr">Start here</span>
+                <span class="quad-hint">High impact, higher feasibility</span>
+              </div>
+              <div class="quad-cell q-bl">
+                <span class="quad-tag qt-bl">Park for now</span>
+                <span class="quad-hint">Lower impact, lower feasibility</span>
+              </div>
+              <div class="quad-cell q-br">
+                <span class="quad-tag qt-br">Quick wins</span>
+                <span class="quad-hint">Lower impact, higher feasibility</span>
+              </div>
+            </div>
+
+            <div class="x-axis-wrap" aria-hidden="true">
+              <span>Lower Feasibility</span>
+              <span class="x-axis-mid">Feasibility</span>
+              <span>Higher Feasibility</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="safety-gate" aria-labelledby="gate-heading">
+          <h2 id="gate-heading" class="safety-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Safety Gate</span>
+          </h2>
+          Equity and privacy risks must be resolved before any pilot moves forward, regardless of where a use case lands on this chart. A high-impact, high-feasibility idea with unresolved privacy or equity risk cannot be piloted until safeguards are in place.
+        </section>
+      </div>
+
+      <!-- Right Column: Use Case Formula + Scoring Guide -->
+      <div class="col-stack">
+        <section class="ws-section step-privacy" aria-labelledby="stmt-heading">
+          <div class="section-head">
+            <span class="step-badge" aria-hidden="true">2</span>
+            <h2 id="stmt-heading" class="section-title">How to Write Each Use Case Statement</h2>
+          </div>
+          <p class="prompt-text">Use this matrix after drafting problem-of-practice statements and running your prioritization workshop. Write every candidate use case from the user's perspective:</p>
+          <div class="formula-box">
+            "As a <span class="formula-blank">[target user]</span>, I want AI to <span class="formula-blank">[goal]</span> so that <span class="formula-blank">[rationale tied to district learning goals]</span>."
+          </div>
+        </section>
+
+        <section class="ws-section step-ai" style="flex:1;display:flex;flex-direction:column;" aria-labelledby="guide-heading">
+          <div class="section-head">
+            <span class="step-badge" aria-hidden="true">3</span>
+            <h2 id="guide-heading" class="section-title">Scoring Guide (1 to 3 Scale)</h2>
+          </div>
+          <p class="prompt-text">Score each candidate consistently across four criteria. Higher total scores indicate stronger near-term candidates for your District AI Learning Agenda.</p>
+
+          <table class="fill-table" aria-labelledby="guide-heading">
+            <thead>
+              <tr>
+                <th scope="col" style="width:16%">Criterion</th>
+                <th scope="col" style="width:28%"><span class="score-pill sp-1">1</span>Low</th>
+                <th scope="col" style="width:28%"><span class="score-pill sp-2">2</span>Moderate</th>
+                <th scope="col" style="width:28%"><span class="score-pill sp-3">3</span>High</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="row-label-cell">Alignment to District Goals</td>
+                <td>Weak or indirect tie to <span class="placeholder">{{DISTRICT_SHORT_NAME}}</span> academic priorities or HQIM.</td>
+                <td>Supports a secondary priority or one department.</td>
+                <td>Directly advances a core district teaching and learning priority and aligns with HQIM.</td>
+              </tr>
+              <tr>
+                <td class="row-label-cell">Expected Impact</td>
+                <td>Minor convenience gain or affects very few classrooms.</td>
+                <td>Meaningful benefit for a specific grade band, subject, or workflow.</td>
+                <td>Strong potential to improve student learning, access, or educator capacity across multiple schools.</td>
+              </tr>
+              <tr>
+                <td class="row-label-cell">Feasibility</td>
+                <td>Requires major new infrastructure, heavy training, or major workflow changes we cannot support this year.</td>
+                <td>Achievable with focused coaching, minor technical setup, and modest budget.</td>
+                <td>Practical to pilot this year with existing devices, systems, and staff capacity.</td>
+              </tr>
+              <tr>
+                <td class="row-label-cell">Equity and Privacy Risk (Safety Score)</td>
+                <td>High risk: involves sensitive student data, younger students using open AI directly, or strong bias/access concerns.</td>
+                <td>Moderate risk: manageable with signed DPA, clear classroom guardrails, and human review.</td>
+                <td>Low risk: minimal or no student PII, strong equity fit, and straightforward compliance with district guidelines.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="score-rule-note">
+            <strong>Total Score (4 to 12):</strong> Add the four scores above (<em>Alignment + Impact + Feasibility + Risk/Safety Score</em>). Any candidate with a <strong>1</strong> on Equity and Privacy Risk should not move to a pilot until those risks are resolved, regardless of its total score.
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Inspired by Education First's AIxCoherence approach (education-first.com); independent resource.</div>
+      <div class="page-num">Page 1 of 2</div>
+    </footer>
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="sheet-page">
+    <div class="cont-header">
+      <div class="cont-title">
+        <span class="cont-badge">Worksheet</span>
+        <span>{{DISTRICT_NAME}} Use Case Prioritization Matrix (Continued)</span>
+      </div>
+      <div class="cont-meta">{{DISTRICT_SHORT_NAME}} | {{SCHOOL_YEAR}}</div>
+    </div>
+
+    <div class="p2-body">
+      <section class="ws-section step-privacy" aria-labelledby="matrix-heading">
+        <div class="section-head">
+          <span class="step-badge" aria-hidden="true">4</span>
+          <h2 id="matrix-heading" class="section-title">Prioritization Matrix</h2>
+        </div>
+        <table class="fill-table matrix-table" aria-labelledby="matrix-heading">
+          <thead>
+            <tr>
+              <th scope="col" style="width:5.5%">ID</th>
+              <th scope="col" style="width:16.5%">Problem of Practice (Short Summary)</th>
+              <th scope="col" style="width:24%">Use Case Statement ("As a..., I want AI to..., so that...")</th>
+              <th scope="col" style="width:7.5%">Alignment (1 to 3)</th>
+              <th scope="col" style="width:7%">Impact (1 to 3)</th>
+              <th scope="col" style="width:7.5%">Feasibility (1 to 3)</th>
+              <th scope="col" style="width:8%">Risk / Safety (1 to 3)</th>
+              <th scope="col" style="width:12%">Key Evidence Needed</th>
+              <th scope="col" style="width:6.5%">Total (4 to 12)</th>
+              <th scope="col" style="width:5.5%">Rank</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="matrix-id">UC-1</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+            <tr>
+              <td class="matrix-id">UC-2</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+            <tr>
+              <td class="matrix-id">UC-3</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+            <tr>
+              <td class="matrix-id">UC-4</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+            <tr>
+              <td class="matrix-id">UC-5</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+            <tr>
+              <td class="matrix-id">UC-6</td><td></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td class="score-col-cell"></td><td></td><td class="score-col-cell"></td><td class="score-col-cell"></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <div class="p2-bottom-grid">
+        <section class="ws-section step-devices" aria-labelledby="top-heading">
+          <div class="section-head">
+            <span class="step-badge" aria-hidden="true">5</span>
+            <h2 id="top-heading" class="section-title">Top Selected Focus Areas for {{SCHOOL_YEAR}}</h2>
+          </div>
+          <p class="prompt-text">Select <strong>two or three</strong> top-ranked use cases to carry into the District AI Learning Agenda. Park remaining items so the district stays focused rather than chasing tools.</p>
+          <table class="fill-table focus-table" aria-labelledby="top-heading">
+            <thead>
+              <tr>
+                <th scope="col" style="width:20%">Priority</th>
+                <th scope="col" style="width:13%">Use Case ID</th>
+                <th scope="col" style="width:39%">Why We Selected It Now</th>
+                <th scope="col" style="width:28%">Co-Leads (Teaching &amp; Learning + Technology)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="row-label-cell">Priority 1</td><td></td><td></td><td></td></tr>
+              <tr><td class="row-label-cell">Priority 2</td><td></td><td></td><td></td></tr>
+              <tr><td class="row-label-cell">Priority 3 (Optional)</td><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="ws-section step-citizen" aria-labelledby="parked-heading">
+          <div class="section-head">
+            <span class="step-badge" aria-hidden="true">6</span>
+            <h2 id="parked-heading" class="section-title">Parked or Deferred Use Cases</h2>
+          </div>
+          <p class="prompt-text">Record deferred items and what would need to change before revisiting them.</p>
+          <table class="fill-table focus-table" aria-labelledby="parked-heading">
+            <thead>
+              <tr>
+                <th scope="col" style="width:17%">Use Case ID</th>
+                <th scope="col" style="width:45%">Reason Deferred (Low Alignment, Privacy Risk, Feasibility, or Capacity)</th>
+                <th scope="col" style="width:38%">Conditions to Revisit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td></td><td></td><td></td></tr>
+              <tr><td></td><td></td><td></td></tr>
+            </tbody>
+          </table>
+          <div class="next-step-strip">
+            <strong>Next Step:</strong> Transfer your selected priorities into the District AI Learning Agenda before inviting vendor demos.
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <footer class="card-footer">
+      <div>Part of the District AI Guidelines Starter Kit, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Inspired by Education First's AIxCoherence approach (education-first.com); independent resource.</div>
+      <div class="page-num">Page 2 of 2</div>
+    </footer>
+  </div>
+</body>
+</html>

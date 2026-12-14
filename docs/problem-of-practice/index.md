@@ -10,6 +10,34 @@ This section is the front door to the {{DISTRICT_SHORT_NAME}} AI guidelines kit.
 
 > **Attribution and Independence Notice:** The problem-of-practice sequence in this section is adapted in original language from [Education First](https://www.education-first.com/), *A Leader's Guide to AI Integration: Exploring AI in Teaching and Learning* ([PDF](https://www.education-first.com/wp-content/uploads/2025/10/A-Leaders-Guide-To-AI-Integration.-Exploring-AI-in-Teaching-and-Learning.pdf)), Copyright 2025 Education First. This starter kit is an independent resource and is not affiliated with or endorsed by Education First. See [sources.md](sources.md) for full credit and links.
 
+## At a Glance: Problem-Framing Decision Flow
+
+```mermaid
+flowchart TD
+    A["Start with a real teaching or learning challenge"] --> B["Write the problem of practice"]
+    B --> C{"Should we use AI here?"}
+    C -->|"No"| D["Use a non-AI approach or stop"]
+    C -->|"Yes"| E{"Could we try this safely and fairly?"}
+    E -->|"No"| F["Close readiness gaps first"]
+    E -->|"Yes"| G["How: Pick 2 or 3 priority use cases"]
+    G --> H["Build a district AI learning agenda"]
+    H --> I["Explore and vet candidate solutions"]
+    I --> J["Run a structured pilot"]
+    J --> K["Decide to scale, pause, or sunset"]
+
+    classDef journey fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef readiness fill:#92400E,stroke:#78350F,color:#FFFFFF
+    classDef adopt fill:#166534,stroke:#14532D,color:#FFFFFF
+    classDef neutral fill:#F8FAFC,stroke:#CBD5E1,color:#1F2937
+
+    class A,B,C,E,G,H,I,J journey
+    class F readiness
+    class K adopt
+    class D neutral
+```
+
+*Diagram description: A vertical decision flowchart for framing AI work. It starts with a real teaching or learning challenge, moves to writing a problem of practice, and asks "Should we use AI here?" If no, the district uses a non-AI approach or stops. If yes, it asks "Could we try this safely and fairly?" If no, the team closes readiness gaps first. If yes, the flow moves to "How": pick two or three priority use cases, build a district AI learning agenda, explore and vet candidate solutions, run a structured pilot, and decide whether to scale, pause, or sunset.*
+
 ## Ask "Should We" and "Could We" Before "How"
 
 Most rushed technology rollouts jump straight to "how do we deploy this tool?" A coherent approach slows down and asks three questions in order:

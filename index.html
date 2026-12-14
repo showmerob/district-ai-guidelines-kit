@@ -4,346 +4,360 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>District AI Guidelines Starter Kit</title>
-  <style>
-    :root {
-      --bg: #f8f9fa;
-      --surface: #ffffff;
-      --text: #1f2933;
-      --muted: #52606d;
-      --border: #d9e2ec;
-      --accent: #1d4ed8;
-      --accent-hover: #1e40af;
-      --badge-bg: #eef2ff;
-      --badge-text: #1e3a8a;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      color: var(--text);
-      background: var(--bg);
-    }
-
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 2rem 1.25rem 3.5rem;
-    }
-
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 2rem;
-      margin-bottom: 1.75rem;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: var(--badge-text);
-      background: var(--badge-bg);
-      padding: 0.25rem 0.6rem;
-      border-radius: 999px;
-      margin-bottom: 0.75rem;
-    }
-
-    h1 {
-      margin: 0 0 0.75rem;
-      font-size: 1.9rem;
-      line-height: 1.25;
-    }
-
-    h2 {
-      margin: 0 0 0.75rem;
-      font-size: 1.25rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.4rem;
-    }
-
-    p {
-      margin: 0 0 1rem;
-      color: var(--muted);
-    }
-
-    .lead {
-      font-size: 1.05rem;
-      color: var(--text);
-      margin-bottom: 1.25rem;
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-
-    .btn {
-      display: inline-block;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 0.95rem;
-      padding: 0.55rem 1rem;
-      border-radius: 6px;
-      border: 1px solid var(--accent);
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      border-color: var(--accent-hover);
-    }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--accent);
-    }
-
-    .btn-secondary:hover {
-      background: var(--badge-bg);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 1.25rem;
-      margin-bottom: 1.75rem;
-    }
-
-    section.card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.4rem 1.5rem;
-    }
-
-    ul.doc-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    ul.doc-list li {
-      padding: 0.5rem 0;
-      border-bottom: 1px solid #edf2f7;
-    }
-
-    ul.doc-list li:last-child {
-      border-bottom: none;
-      padding-bottom: 0;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .desc {
-      display: block;
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-top: 0.15rem;
-    }
-
-    .principles {
-      margin: 0;
-      padding-left: 1.2rem;
-      color: var(--muted);
-    }
-
-    .principles li {
-      margin-bottom: 0.4rem;
-    }
-
-    footer {
-      margin-top: 2rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    footer a {
-      font-weight: 500;
-    }
-  </style>
+  <meta name="description" content="An open-source, district-neutral K-12 AI guidelines starter kit: start with your problem of practice, run structured pilots, and put clear guardrails around teaching and learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="District AI Guidelines Starter Kit">
+  <meta property="og:description" content="Start with the problem of practice, then put clear K-12 technology and AI guardrails around the work. District-neutral guides, worksheets, quick-reference cards, and board templates.">
+  <link rel="icon" href="assets/kit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
-<body>
-  <div class="container">
-    <header>
-      <span class="eyebrow">Open-Source K-12 Resource</span>
-      <h1>District AI Guidelines Starter Kit</h1>
-      <p class="lead">
-        A district-neutral set of K-12 technology and AI guidelines, one-page quick references,
-        a required scope and sequence, classroom checklists, and school board templates.
-      </p>
-      <p>
-        Built in plain Markdown with no build step and no dependencies. Fork the repository,
-        replace placeholders like <code>{{DISTRICT_NAME}}</code>, run local stakeholder review,
-        and publish for your community.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="docs/problem-of-practice/index.md">Start Here: Problem of Practice</a>
-        <a class="btn btn-secondary" href="docs/index.md">Kit Overview</a>
-        <a class="btn btn-secondary" href="CUSTOMIZE.md">How to Customize</a>
-        <a class="btn btn-secondary" href="README.md">Repository README</a>
-      </div>
-    </header>
+<body class="home-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <div class="grid">
-      <section class="card">
-        <h2>Start Here: Problem of Practice</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/problem-of-practice/index.md">Problem-of-Practice Front Door</a>
-            <span class="desc">Ask "should we" and "could we" before "how" with a three-phase exploration path.</span>
-          </li>
-          <li>
-            <a href="docs/problem-of-practice/frame-the-problem.md">Frame the Problem</a>
-            <span class="desc">Cross-functional team setup, current-state AI tool inventory, and use case prioritization.</span>
-          </li>
-          <li>
-            <a href="docs/problem-of-practice/learning-agenda.md">District AI Learning Agenda</a>
-            <span class="desc">Build a one-year evidence plan for two or three priority use cases before choosing tools.</span>
-          </li>
-          <li>
-            <a href="docs/problem-of-practice/explore-solutions.md">Explore AI Solutions</a>
-            <span class="desc">Consistent vendor due diligence checklist across instruction, accessibility, privacy, and bias.</span>
-          </li>
-          <li>
-            <a href="docs/problem-of-practice/learn-forward.md">Learn Forward (Structured Pilots)</a>
-            <span class="desc">Exploration zones, design sprints, action research sprints, Year 1 calendar, and scale/pause/sunset decisions.</span>
-          </li>
-          <li>
-            <a href="docs/problem-of-practice/template-problem-of-practice.md">Fillable Templates</a>
-            <span class="desc">
-              <a href="docs/problem-of-practice/template-problem-of-practice.md">Problem Statement</a>,
-              <a href="docs/problem-of-practice/template-use-case-prioritization.md">Use Case Matrix</a>,
-              <a href="docs/problem-of-practice/template-learning-agenda.md">Learning Agenda</a>, and
-              <a href="docs/problem-of-practice/template-pilot-plan.md">Pilot Plan</a>.
-            </span>
-          </li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>Core Guidelines</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/index.md">Kit Overview and Design Principles</a>
-            <span class="desc">How the five technology domains and documents fit together.</span>
-          </li>
-          <li>
-            <a href="docs/staff-guidelines.md">Staff Guidelines</a>
-            <span class="desc">Full expectations, good practices, and pitfalls across all five domains.</span>
-          </li>
-          <li>
-            <a href="docs/student-guidelines.md">Student Guidelines</a>
-            <span class="desc">Plain-language expectations for students with grade-band notes.</span>
-          </li>
-          <li>
-            <a href="docs/scope-and-sequence.md">K-12 Scope and Sequence</a>
-            <span class="desc">Required skills and knowledge for grade bands K-2, 3-5, 6-8, and 9-12.</span>
-          </li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>One-Page Quick References</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/quick-reference-staff.md">Staff Quick Reference</a>
-            <span class="desc">Printable one-page summary with AI permission labels and 30-second check.</span>
-          </li>
-          <li>
-            <a href="docs/quick-reference-students.md">Student Quick Reference</a>
-            <span class="desc">Five daily habits, four pre-AI questions, and disclosure template.</span>
-          </li>
-          <li>
-            <a href="docs/quick-reference-families.md">Family Quick Reference</a>
-            <span class="desc">What families can expect at school and five ways to help at home.</span>
-          </li>
-          <li>
-            <a href="docs/family-faq.md">Family and Parent FAQ</a>
-            <span class="desc">Plain-language answers to 14 common parent and caregiver questions.</span>
-          </li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>Classroom and Governance</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/teacher-classroom-checklist.md">Teacher Classroom-Use Checklist</a>
-            <span class="desc">Before, during, and after lesson checks for purpose, privacy, and integrity.</span>
-          </li>
-          <li>
-            <a href="docs/policy-adoption-template.md">Policy Adoption Template</a>
-            <span class="desc">Model school board policy template ready for local legal review.</span>
-          </li>
-          <li>
-            <a href="docs/board-memo-template.md">Board Memo Template</a>
-            <span class="desc">Short memo template to accompany board policy adoption.</span>
-          </li>
-          <li>
-            <a href="CUSTOMIZE.md">Customization Guide</a>
-            <span class="desc">Placeholder list, local decisions, stakeholder review, and annual cycle.</span>
-          </li>
-        </ul>
-      </section>
-
-      <section class="card">
-        <h2>Related National Guidance</h2>
-        <ul class="doc-list">
-          <li>
-            <a href="docs/cosn-ai-readiness/index.md">CoSN and CGCS AI Readiness Reference</a>
-            <span class="desc">Seven readiness domains, kit crosswalk, district self-assessment worksheet, and official sources.</span>
-          </li>
-          <li>
-            <a href="docs/common-sense-media-ai/index.md">Common Sense Media AI Guidance Reference</a>
-            <span class="desc">Guidance summary by audience, K-12 lesson and family crosswalk, and official sources.</span>
-          </li>
-        </ul>
-      </section>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="index.html">
+        <img class="site-brand-icon" src="assets/kit-icon.svg" alt="District AI Guidelines Starter Kit emblem" width="34" height="34">
+        <span>District AI Guidelines Starter Kit</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a class="header-link" href="README.html">About</a>
+        <a class="header-link" href="docs/index.html">Guidelines</a>
+        <a class="header-link" href="CUSTOMIZE.html">Customize</a>
+        <a class="header-link header-link-primary" href="docs/problem-of-practice/index.html">Start here</a>
+      </nav>
     </div>
+  </header>
 
-    <section class="card">
-      <h2>Design Principles</h2>
-      <ol class="principles">
-        <li><strong>Purpose first, tool second:</strong> Choose technology only when it supports a clear learning goal.</li>
-        <li><strong>Five separate technology domains:</strong> Generative AI, devices and screen time, data privacy and security, digital citizenship, and assessment integrity.</li>
-        <li><strong>Audience-specific versions:</strong> Dedicated guides and one-page references for staff, students, and families.</li>
-        <li><strong>Developmental progression:</strong> Required K-12 instruction tailored to grades K-2, 3-5, 6-8, and 9-12.</li>
-        <li><strong>Human judgment stays central:</strong> Educators remain accountable for teaching, grading, and student support.</li>
+  <main id="main-content" class="home-main">
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="hero-eyebrow">Open-Source K-12 District Resource</span>
+      <h1 id="hero-title">District AI Guidelines Starter Kit</h1>
+      <p class="hero-promise">
+        Start with the problem of practice, test thoughtfully in classrooms, and then put clear, community-ready guardrails around the work.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="docs/problem-of-practice/index.html">Start here: Problem of practice</a>
+        <a class="btn btn-secondary" href="docs/index.html">Explore core guidelines</a>
+        <a class="btn btn-secondary" href="CUSTOMIZE.html">How to customize</a>
+        <a class="btn btn-secondary" href="README.html">About this kit</a>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="roadmap-heading">
+      <h2 id="roadmap-heading" class="section-heading">The Nine-Step District Roadmap</h2>
+      <p class="section-intro">
+        Follow a practical sequence that asks "should we" and "could we" before choosing any AI tool, pairs structured pilots with clear classroom guardrails, and finishes with local policy adoption.
+      </p>
+
+      <figure class="visual-card">
+        <img
+          src="assets/roadmap.svg"
+          alt="Nine-step district AI roadmap diagram showing Steps 1 through 5 to frame the problem of practice, assemble a cross-functional team, inventory AI tools, prioritize use cases, and build a learning agenda; Step 6 to explore and vet solutions; Step 7 to pilot and learn forward; Step 8 to publish K-12 guidelines, scope and sequence, checklists, and quick references; and Step 9 to customize and adopt board policy, supported throughout by the CoSN readiness track and the Common Sense Media literacy track."
+        >
+        <figcaption>
+          Steps 1 to 7 move from problem framing through structured pilots. Steps 8 and 9 put clear guidelines, quick references, and board policy in place. Readiness and literacy tracks support every stage.
+        </figcaption>
+      </figure>
+
+      <ol class="steps-grid">
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3><a href="docs/problem-of-practice/index.html">1. Problem of practice</a></h3>
+          <p>Clarify the teaching, learning, or operational challenge before looking at any AI product, and run "should we" and "could we" checks.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/index.html">Front door</a>
+            <a href="docs/problem-of-practice/template-problem-of-practice.html">Worksheet</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3><a href="docs/problem-of-practice/frame-the-problem.html">2. Cross-functional team</a></h3>
+          <p>Bring teaching and learning, technology, privacy, special education, school leaders, teachers, students, and families to the same table.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/frame-the-problem.html">Frame the problem</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3><a href="docs/problem-of-practice/frame-the-problem.html">3. AI tool inventory</a></h3>
+          <p>Map AI tools already in use across schools and central office, including AI features quietly added to existing platforms.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/frame-the-problem.html">Inventory guide</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">4</span>
+          <h3><a href="docs/problem-of-practice/template-use-case-prioritization.html">4. Prioritize use cases</a></h3>
+          <p>Score candidate use cases on instructional value, equity impact, privacy risk, and staff capacity to choose two or three priorities.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/frame-the-problem.html">Prioritization guide</a>
+            <a href="docs/problem-of-practice/template-use-case-prioritization.html">Use case matrix</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">5</span>
+          <h3><a href="docs/problem-of-practice/learning-agenda.html">5. Learning agenda</a></h3>
+          <p>Write clear one-year evidence questions and success criteria before evaluating vendors or launching pilots.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/learning-agenda.html">Learning agenda guide</a>
+            <a href="docs/problem-of-practice/template-learning-agenda.html">Worksheet</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">6</span>
+          <h3><a href="docs/problem-of-practice/explore-solutions.html">6. Explore solutions</a></h3>
+          <p>Vet candidate tools jointly across instructional quality, accessibility, student data privacy, bias safeguards, and total cost.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/explore-solutions.html">Explore AI solutions</a>
+          </div>
+        </li>
+
+        <li class="step-card">
+          <span class="step-num" aria-hidden="true">7</span>
+          <h3><a href="docs/problem-of-practice/learn-forward.html">7. Pilot and learn forward</a></h3>
+          <p>Run bounded pilots with clear guardrails and end every test with an evidence-based scale, pause, or sunset decision.</p>
+          <div class="step-card-links">
+            <a href="docs/problem-of-practice/learn-forward.html">Learn forward guide</a>
+            <a href="docs/problem-of-practice/template-pilot-plan.html">Pilot plan worksheet</a>
+          </div>
+        </li>
+
+        <li class="step-card step-card--guidelines">
+          <span class="step-num" aria-hidden="true">8</span>
+          <h3><a href="docs/index.html">8. Guidelines</a></h3>
+          <p>Publish clear expectations for staff, students, and families alongside a required K-12 scope and sequence and classroom checklist.</p>
+          <div class="step-card-links">
+            <a href="docs/index.html">Kit overview</a>
+            <a href="docs/staff-guidelines.html">Staff</a>
+            <a href="docs/student-guidelines.html">Students</a>
+            <a href="docs/scope-and-sequence.html">Scope &amp; sequence</a>
+            <a href="docs/family-faq.html">Family FAQ</a>
+          </div>
+        </li>
+
+        <li class="step-card step-card--guidelines">
+          <span class="step-num" aria-hidden="true">9</span>
+          <h3><a href="docs/policy-adoption-template.html">9. Adopt</a></h3>
+          <p>Replace local placeholders, complete stakeholder and legal review, bring the policy and memo to your school board, and schedule annual updates.</p>
+          <div class="step-card-links">
+            <a href="docs/policy-adoption-template.html">Policy template</a>
+            <a href="docs/board-memo-template.html">Board memo</a>
+            <a href="CUSTOMIZE.html">Customize</a>
+          </div>
+        </li>
       </ol>
     </section>
 
-    <footer>
-      <p>
-        Written content and templates are licensed under
-        <a href="LICENSE-CONTENT.md">CC BY 4.0</a>.
-        Code and HTML are licensed under the
-        <a href="LICENSE">MIT License</a>.
-        See <a href="CONTRIBUTING.md">CONTRIBUTING.md</a> to suggest improvements.
+    <section class="home-section" aria-labelledby="tracks-heading">
+      <h2 id="tracks-heading" class="section-heading">Supporting Tracks</h2>
+      <p class="section-intro">
+        Two parallel reference tracks help districts check operational readiness and connect local guidelines to classroom and family AI literacy resources.
       </p>
-    </footer>
-  </div>
+
+      <div class="tracks-grid">
+        <article class="track-card">
+          <span class="track-badge">Readiness Track</span>
+          <h3>CoSN and CGCS K-12 AI Readiness</h3>
+          <p>
+            Review executive, operational, data, technical, security, legal, and academic readiness gaps using a seven-domain summary, kit crosswalk, and team self-assessment worksheet.
+          </p>
+          <ul class="track-links">
+            <li><a href="docs/cosn-ai-readiness/index.html">Overview</a></li>
+            <li><a href="docs/cosn-ai-readiness/readiness-domains.html">Readiness domains</a></li>
+            <li><a href="docs/cosn-ai-readiness/crosswalk.html">Kit crosswalk</a></li>
+            <li><a href="docs/cosn-ai-readiness/self-assessment.html">Self-assessment</a></li>
+            <li><a href="docs/cosn-ai-readiness/sources.html">Sources</a></li>
+          </ul>
+        </article>
+
+        <article class="track-card track-card--literacy">
+          <span class="track-badge">Literacy Track</span>
+          <h3>Common Sense Media AI Literacy</h3>
+          <p>
+            Pair district guidelines and the K-12 scope and sequence with audience summaries, classroom lesson crosswalks, educator learning links, and family outreach guides.
+          </p>
+          <ul class="track-links">
+            <li><a href="docs/common-sense-media-ai/index.html">Overview</a></li>
+            <li><a href="docs/common-sense-media-ai/summary.html">Summary by audience</a></li>
+            <li><a href="docs/common-sense-media-ai/crosswalk.html">Kit crosswalk</a></li>
+            <li><a href="docs/common-sense-media-ai/sources.html">Sources</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="domains-heading">
+      <h2 id="domains-heading" class="section-heading">Five Separate Technology Domains</h2>
+      <p class="section-intro">
+        Rather than lumping all school technology rules into one AI document, this kit gives each domain its own clear expectations across staff, student, and family resources.
+      </p>
+
+      <figure class="visual-card">
+        <img
+          src="assets/five-domains.svg"
+          alt="Visual summary of the five separate technology domains in the starter kit: Generative AI in violet, Devices and Screen Time in teal, Data Privacy and Security in blue, Digital Citizenship in burnt orange, and Assessment Integrity in crimson, each connected to shared K-12 purpose-first principles."
+        >
+        <figcaption>
+          Every guideline, quick reference card, and K-12 grade-band progression organizes expectations across these five distinct domains.
+        </figcaption>
+      </figure>
+
+      <ul class="domains-grid">
+        <li class="domain-chip domain-chip--genai">
+          <span class="domain-chip-label"><span class="domain-dot" aria-hidden="true"></span>Generative AI</span>
+          <p>Approved tools, human review, age rules, and clear classroom AI permission levels.</p>
+        </li>
+        <li class="domain-chip domain-chip--devices">
+          <span class="domain-chip-label"><span class="domain-dot" aria-hidden="true"></span>Devices &amp; Screen Time</span>
+          <p>Purposeful screen use, offline balance, and consistent personal device expectations.</p>
+        </li>
+        <li class="domain-chip domain-chip--privacy">
+          <span class="domain-chip-label"><span class="domain-dot" aria-hidden="true"></span>Data Privacy &amp; Security</span>
+          <p>Protecting student PII, vetting tools before use, and safeguarding district accounts.</p>
+        </li>
+        <li class="domain-chip domain-chip--citizenship">
+          <span class="domain-chip-label"><span class="domain-dot" aria-hidden="true"></span>Digital Citizenship</span>
+          <p>Respectful communication, accessibility, attribution, and critical media evaluation.</p>
+        </li>
+        <li class="domain-chip domain-chip--integrity">
+          <span class="domain-chip-label"><span class="domain-dot" aria-hidden="true"></span>Assessment Integrity</span>
+          <p>Transparent assignment rules, process-based checks, and avoiding standalone AI detectors.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="home-section" aria-labelledby="printables-heading">
+      <h2 id="printables-heading" class="section-heading">Print-Ready Cards and Worksheets</h2>
+      <p class="section-intro">
+        Share formatted one-page quick references with teachers, students, and families, and print structured worksheets for district planning meetings.
+      </p>
+
+      <div class="printables-grid">
+        <article class="printable-item">
+          <h3>Staff Quick Reference Card</h3>
+          <p>Five domains at a glance, classroom AI permission levels, 30-second tool check, and incident contacts.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/quick-reference-staff.html">Printable card</a>
+            <a class="chip-link" href="printables/quick-reference-staff.pdf">PDF</a>
+            <a class="chip-link" href="docs/quick-reference-staff.html">Web page</a>
+          </div>
+        </article>
+
+        <article class="printable-item">
+          <h3>Student Quick Reference Card</h3>
+          <p>Five daily habits, four pre-AI questions, and a ready-to-use student AI disclosure note.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/quick-reference-students.html">Printable card</a>
+            <a class="chip-link" href="printables/quick-reference-students.pdf">PDF</a>
+            <a class="chip-link" href="docs/quick-reference-students.html">Web page</a>
+          </div>
+        </article>
+
+        <article class="printable-item">
+          <h3>Family Quick Reference Card</h3>
+          <p>Plain-language overview of school technology expectations and five practical ways to help at home.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="printables/quick-reference-families.html">Printable card</a>
+            <a class="chip-link" href="printables/quick-reference-families.pdf">PDF</a>
+            <a class="chip-link" href="docs/quick-reference-families.html">Web page</a>
+          </div>
+        </article>
+
+        <article class="printable-item">
+          <h3>Problem-of-Practice Worksheets</h3>
+          <p>Fillable, print-friendly worksheets for problem framing, use case scoring, learning agendas, and pilots.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="docs/problem-of-practice/template-problem-of-practice.html">Problem statement</a>
+            <a class="chip-link" href="docs/problem-of-practice/template-use-case-prioritization.html">Use case matrix</a>
+            <a class="chip-link" href="docs/problem-of-practice/template-learning-agenda.html">Learning agenda</a>
+            <a class="chip-link" href="docs/problem-of-practice/template-pilot-plan.html">Pilot plan</a>
+          </div>
+        </article>
+
+        <article class="printable-item">
+          <h3>AI Readiness Self-Assessment</h3>
+          <p>Cross-functional team worksheet covering all seven K-12 generative AI readiness domains and top priorities.</p>
+          <div class="printable-links">
+            <a class="chip-link" href="docs/cosn-ai-readiness/self-assessment.html">Open worksheet</a>
+            <a class="chip-link" href="docs/teacher-classroom-checklist.html">Teacher checklist</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section" aria-labelledby="adapt-heading">
+      <h2 id="adapt-heading" class="section-heading">How to Fork and Adapt for Your District</h2>
+      <p class="section-intro">
+        Every guide and template in this starter kit is district-neutral and ready for local customization.
+      </p>
+
+      <ol class="adapt-steps">
+        <li class="adapt-step">
+          <strong>1. Fork or copy the kit</strong>
+          <p>Create your district's own copy so your leadership team can edit policies, handbooks, and translations together.</p>
+        </li>
+        <li class="adapt-step">
+          <strong>2. Replace placeholders</strong>
+          <p>Follow the <a href="CUSTOMIZE.html">Customization Guide</a> to fill in tokens such as <mark class="ph">{{DISTRICT_NAME}}</mark> and <mark class="ph">{{EFFECTIVE_DATE}}</mark> and settle local policy choices.</p>
+        </li>
+        <li class="adapt-step">
+          <strong>3. Review with your community</strong>
+          <p>Gather input from teachers, students, families, accessibility specialists, union or staff partners, school board members, and legal counsel.</p>
+        </li>
+        <li class="adapt-step">
+          <strong>4. Publish and revisit yearly</strong>
+          <p>Share the adapted site and printable cards with staff and families, and set an annual review date to keep pace with changing practices.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="home-section" aria-labelledby="credits-heading">
+      <h2 id="credits-heading" class="section-heading">Source Credits and Independence</h2>
+      <div class="credits-card">
+        <p>
+          This starter kit connects district guidelines to widely used K-12 education frameworks and public resources:
+        </p>
+        <ul>
+          <li>
+            <strong>Education First</strong> (problem-of-practice approach, learning agendas, due diligence, and learning forward):
+            <a href="https://education-first.com/" rel="noopener">education-first.com<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>
+            and <a href="docs/problem-of-practice/sources.html">Sources and attribution</a>.
+          </li>
+          <li>
+            <strong>CoSN and Council of the Great City Schools (CGCS)</strong> (K-12 Generative AI Readiness framework and maturity domains):
+            <a href="https://www.cosn.org/ai/" rel="noopener">cosn.org/ai<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>
+            and <a href="docs/cosn-ai-readiness/sources.html">Official CoSN and CGCS sources</a>.
+          </li>
+          <li>
+            <strong>Common Sense Media</strong> (K-12 AI literacy lessons, educator courses, family guidance, and risk assessments):
+            <a href="https://www.commonsense.org/education" rel="noopener">commonsense.org/education<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>
+            and <a href="docs/common-sense-media-ai/sources.html">Official Common Sense Media sources</a>.
+          </li>
+        </ul>
+        <p class="independence-note">
+          <strong>Independence notice:</strong> This starter kit is an independent open-source resource. It is not affiliated with, sponsored by, or endorsed by Education First, CoSN, CGCS, or Common Sense Media.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Content: CC BY 4.0. Code: MIT.</p>
+      <div class="footer-links">
+        <a href="LICENSE">Code License (MIT)</a>
+        <a href="LICENSE-CONTENT.html">Content License (CC BY 4.0)</a>
+        <a href="CONTRIBUTING.html">Contributing</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

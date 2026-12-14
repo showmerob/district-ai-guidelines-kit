@@ -10,6 +10,27 @@ Responsible technology and AI use is a taught skill, not something students pick
 
 Schools integrate these outcomes into library media lessons, advisory or homeroom periods, English language arts, social studies, science, mathematics, and computer science so every student receives instruction each year.
 
+## At a Glance: K-12 Progression by Grade Band
+
+```mermaid
+flowchart LR
+    K2["Grades K to 2<br/>AI access: Teacher-led demos only<br/>Focus: Device habits, basic privacy, kindness"] --> G35["Grades 3 to 5<br/>AI access: Teacher-supervised activities<br/>Focus: Fact-checking, own words, spotting errors"]
+    G35 --> G68["Grades 6 to 8<br/>AI access: Approved tools with teacher permission<br/>Focus: Source checks, bias, clear AI disclosure"]
+    G68 --> G912["Grades 9 to 12<br/>AI access: Approved tools by course rules<br/>Focus: Critical audit, data rights, attribution"]
+
+    classDef band1 fill:#0E7490,stroke:#155E75,color:#FFFFFF
+    classDef band2 fill:#0F766E,stroke:#115E59,color:#FFFFFF
+    classDef band3 fill:#4338CA,stroke:#312E81,color:#FFFFFF
+    classDef band4 fill:#166534,stroke:#14532D,color:#FFFFFF
+
+    class K2 band1
+    class G35 band2
+    class G68 band3
+    class G912 band4
+```
+
+*Diagram description: A left-to-right four-step flowchart showing how student AI access and learning priorities grow across grade bands. Grades K to 2 use teacher-led demonstrations only and focus on device habits, basic privacy, and kindness. Grades 3 to 5 use teacher-supervised activities and focus on fact-checking, using one's own words, and spotting errors. Grades 6 to 8 allow approved tools with explicit teacher permission and focus on source checks, bias awareness, and clear AI disclosure. Grades 9 to 12 use approved tools under course-level rules and focus on critical evaluation, data rights, and rigorous attribution.*
+
 ## Summary of Student Access and Progression
 
 | Grade Band | Typical AI Access Model | Primary Focus |
