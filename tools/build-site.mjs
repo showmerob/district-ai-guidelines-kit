@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { Marked } from "marked";
+import { buildStatePages } from "./build-states.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -297,6 +298,15 @@ function buildNavGroups(printableLinks) {
         { label: "Kit crosswalk", href: "docs/iste-ai-ready-graduate/crosswalk.html" },
         { label: "Official sources", href: "docs/iste-ai-ready-graduate/sources.html" }
       ]
+    },
+    {
+      title: "State alignment",
+      tone: "states",
+      items: [
+        { label: "All 50 states and DC", href: "docs/states/index.html" },
+        { label: "Data refresh guide", href: "docs/states/README-data.html" },
+        { label: "Sources and attribution", href: "docs/states/sources.html" }
+      ]
     }
   ];
 
@@ -357,6 +367,9 @@ const PAGER_ORDER = [
   { href: "docs/iste-ai-ready-graduate/index.html", label: "Graduate outcomes overview" },
   { href: "docs/iste-ai-ready-graduate/crosswalk.html", label: "Graduate outcomes crosswalk" },
   { href: "docs/iste-ai-ready-graduate/sources.html", label: "ISTE+ASCD official sources" },
+  { href: "docs/states/index.html", label: "State alignment (all 50 states and DC)" },
+  { href: "docs/states/README-data.html", label: "State alignment data refresh guide" },
+  { href: "docs/states/sources.html", label: "State alignment sources" },
   { href: "CONTRIBUTING.html", label: "Contributing" },
   { href: "CHANGELOG.html", label: "Changelog" },
   { href: "LICENSE-CONTENT.html", label: "Content license" }
@@ -366,21 +379,43 @@ function findNavContext(navGroups, outHtmlPath) {
   for (const group of navGroups) {
     for (const item of group.items) {
       if (item.href === outHtmlPath) {
-        return { groupTitle: group.title, tone: group.tone, itemLabel: item.label };
+        return {
+          groupTitle: group.title,
+          groupHref: group.items[0]?.href || null,
+          tone: group.tone,
+          itemLabel: item.label,
+          activeNavHref: item.href
+        };
       }
       if (item.children) {
         for (const child of item.children) {
           if (child.href === outHtmlPath) {
-            return { groupTitle: group.title, tone: group.tone, itemLabel: child.label };
+            return {
+              groupTitle: group.title,
+              groupHref: group.items[0]?.href || null,
+              tone: group.tone,
+              itemLabel: child.label,
+              activeNavHref: child.href
+            };
           }
         }
       }
     }
   }
-  return { groupTitle: "Documentation", tone: "neutral", itemLabel: outHtmlPath };
+  if (outHtmlPath.startsWith("docs/states/")) {
+    return {
+      groupTitle: "State alignment",
+      groupHref: "docs/states/index.html",
+      tone: "states",
+      itemLabel: null,
+      activeNavHref: "docs/states/index.html"
+    };
+  }
+  return { groupTitle: "Documentation", groupHref: null, tone: "neutral", itemLabel: outHtmlPath, activeNavHref: null };
 }
 
-function renderNavHtml(navGroups, currentHtmlPath) {
+function renderNavHtml(navGroups, currentHtmlPath, activeNavHref) {
+  const effectiveCurrent = activeNavHref || currentHtmlPath;
   const parts = [];
   for (const group of navGroups) {
     parts.push(`<div class="nav-group nav-group--${group.tone}">`);
@@ -393,14 +428,14 @@ function renderNavHtml(navGroups, currentHtmlPath) {
         parts.push('<ul class="nav-sublist">');
         for (const child of item.children) {
           const href = relHref(currentHtmlPath, child.href);
-          const current = child.href === currentHtmlPath ? ' aria-current="page"' : "";
+          const current = child.href === effectiveCurrent ? ' aria-current="page"' : "";
           parts.push(`<li><a class="nav-link" href="${escapeAttr(href)}"${current}>${escapeHtml(child.label)}</a></li>`);
         }
         parts.push("</ul>");
         parts.push("</li>");
       } else {
         const href = relHref(currentHtmlPath, item.href);
-        const current = item.href === currentHtmlPath ? ' aria-current="page"' : "";
+        const current = item.href === effectiveCurrent ? ' aria-current="page"' : "";
         parts.push(`<li><a class="nav-link" href="${escapeAttr(href)}"${current}>${escapeHtml(item.label)}</a></li>`);
       }
     }
@@ -446,9 +481,11 @@ function renderJourneyBlock(mdRelPath, navCtx) {
         ? "step-pill step-pill--literacy"
         : navCtx.tone === "outcomes"
           ? "step-pill step-pill--outcomes"
-          : navCtx.tone === "guidelines"
-            ? "step-pill step-pill--guidelines"
-            : "step-pill step-pill--neutral";
+          : navCtx.tone === "states"
+            ? "step-pill step-pill--states"
+            : navCtx.tone === "guidelines"
+              ? "step-pill step-pill--guidelines"
+              : "step-pill step-pill--neutral";
 
   return `<div class="journey-header">
   <div class="journey-meta">
@@ -459,15 +496,47 @@ function renderJourneyBlock(mdRelPath, navCtx) {
 
 function renderBreadcrumbs(currentHtmlPath, navCtx, pageTitlePlain) {
   const homeHref = relHref(currentHtmlPath, "index.html");
+  const middleCrumb =
+    navCtx.groupHref && navCtx.groupHref !== currentHtmlPath
+      ? `<li><a href="${escapeAttr(relHref(currentHtmlPath, navCtx.groupHref))}">${escapeHtml(navCtx.groupTitle)}</a></li>`
+      : `<li><span>${escapeHtml(navCtx.groupTitle)}</span></li>`;
   const crumbs = [
     `<li><a href="${escapeAttr(homeHref)}">Home</a></li>`,
-    `<li><span>${escapeHtml(navCtx.groupTitle)}</span></li>`,
+    middleCrumb,
     `<li aria-current="page"><span>${escapeHtml(navCtx.itemLabel || pageTitlePlain)}</span></li>`
   ];
   return `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${crumbs.join("")}</ol></nav>`;
 }
 
-function renderPager(currentHtmlPath) {
+function loadStatePagerOrder() {
+  const statesPath = path.join(ROOT, "data", "states.json");
+  if (!fs.existsSync(statesPath)) return [];
+  const data = JSON.parse(fs.readFileSync(statesPath, "utf8"));
+  return [...data.states]
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((s) => ({
+      href: `docs/states/${s.code.toLowerCase()}.html`,
+      label: `${s.name} (${s.code})`
+    }));
+}
+
+function renderPager(currentHtmlPath, statePagerOrder) {
+  const stateIdx = statePagerOrder.findIndex((p) => p.href === currentHtmlPath);
+  if (stateIdx !== -1) {
+    const prev =
+      stateIdx > 0
+        ? statePagerOrder[stateIdx - 1]
+        : { href: "docs/states/index.html", label: "All 50 states and DC" };
+    const next =
+      stateIdx < statePagerOrder.length - 1
+        ? statePagerOrder[stateIdx + 1]
+        : { href: "docs/states/index.html", label: "All 50 states and DC" };
+
+    const prevHtml = `<a class="pager-link pager-link--prev" href="${escapeAttr(relHref(currentHtmlPath, prev.href))}"><span class="pager-dir">Previous</span><span class="pager-title">${escapeHtml(prev.label)}</span></a>`;
+    const nextHtml = `<a class="pager-link pager-link--next" href="${escapeAttr(relHref(currentHtmlPath, next.href))}"><span class="pager-dir">Next</span><span class="pager-title">${escapeHtml(next.label)}</span></a>`;
+    return `<nav class="pager" aria-label="State pagination">\n${prevHtml}\n${nextHtml}\n</nav>`;
+  }
+
   const idx = PAGER_ORDER.findIndex((p) => p.href === currentHtmlPath);
   if (idx === -1) return "";
   const prev = idx > 0 ? PAGER_ORDER[idx - 1] : null;
@@ -669,6 +738,12 @@ function rewriteHref(href) {
   return href;
 }
 
+function rewriteRawHtmlMdLinks(html) {
+  return html.replace(/(<a\b[^>]*\bhref=")([^"]+)(")/gi, (_m, pre, href, post) => {
+    return `${pre}${rewriteHref(href)}${post}`;
+  });
+}
+
 function isWorksheetPath(mdRelPath) {
   return (
     (mdRelPath.startsWith("docs/problem-of-practice/template-") && mdRelPath.endsWith(".md")) ||
@@ -713,7 +788,7 @@ if (window.mermaid) {
 </script>`;
 }
 
-function convertMarkdownPage(mdRelPath, navGroups) {
+function convertMarkdownPage(mdRelPath, navGroups, statePagerOrder) {
   const mdAbsPath = path.join(ROOT, ...mdRelPath.split("/"));
   const outHtmlPath = mdRelPath.replace(/\.md$/, ".html");
   const outAbsPath = path.join(ROOT, ...outHtmlPath.split("/"));
@@ -826,6 +901,7 @@ function convertMarkdownPage(mdRelPath, navGroups) {
   });
 
   let bodyHtml = marked.parse(rawMd);
+  bodyHtml = rewriteRawHtmlMdLinks(bodyHtml);
   bodyHtml = attachDiagramCaptions(bodyHtml);
   bodyHtml = highlightPlaceholders(bodyHtml);
   if (isWorksheet) {
@@ -843,15 +919,18 @@ function convertMarkdownPage(mdRelPath, navGroups) {
   const licenseHref = relHref(outHtmlPath, "LICENSE");
   const contentLicenseHref = relHref(outHtmlPath, "LICENSE-CONTENT.html");
 
-  const navHtml = renderNavHtml(navGroups, outHtmlPath);
+  const navHtml = renderNavHtml(navGroups, outHtmlPath, navCtx.activeNavHref);
   const breadcrumbsHtml = renderBreadcrumbs(outHtmlPath, navCtx, pageTitlePlain);
   const journeyHtml = renderJourneyBlock(mdRelPath, navCtx);
   const worksheetActionsHtml = isWorksheet ? renderWorksheetActions(mdRelPath, outHtmlPath) : "";
   const quickRefPanelHtml = renderQuickReferencePanel(mdRelPath, outHtmlPath);
   const pageTocHtml = !isWorksheet ? renderPageToc(tocItems) : "";
-  const pagerHtml = renderPager(outHtmlPath);
+  const pagerHtml = renderPager(outHtmlPath, statePagerOrder);
   const mermaidHtml = hasMermaid ? renderMermaidScripts(outHtmlPath) : "";
   const bodyClassAttr = isWorksheet ? ' class="worksheet"' : "";
+  const docContentClass = mdRelPath.startsWith("docs/states/")
+    ? "doc-content doc-content--states"
+    : "doc-content";
 
   const fullTitle =
     pageTitlePlain === KIT_NAME ? KIT_NAME : `${pageTitlePlain} | ${KIT_NAME}`;
@@ -909,7 +988,7 @@ ${navHtml}
         ${worksheetActionsHtml}
         ${quickRefPanelHtml}
         ${pageTocHtml}
-        <div class="doc-content">
+        <div class="${docContentClass}">
 ${bodyHtml}
         </div>
         ${pagerHtml}
@@ -938,13 +1017,15 @@ ${bodyHtml}
 }
 
 function main() {
+  buildStatePages();
   const mdFiles = listMarkdownFiles();
   const printableLinks = discoverPrintables();
   const navGroups = buildNavGroups(printableLinks);
+  const statePagerOrder = loadStatePagerOrder();
 
   const results = [];
   for (const mdRelPath of mdFiles) {
-    const res = convertMarkdownPage(toPosix(mdRelPath), navGroups);
+    const res = convertMarkdownPage(toPosix(mdRelPath), navGroups, statePagerOrder);
     results.push(res);
   }
 

@@ -1,0 +1,183 @@
+{
+  "description": "Maps Learning Commons Knowledge Graph alignment categories from data/states.json to specific documents and sections of the District AI Guidelines Starter Kit.",
+  "category_order": [
+    "ai",
+    "tech_production",
+    "digital_research",
+    "media_literacy",
+    "technology_and_society"
+  ],
+  "categories": {
+    "ai": {
+      "label": "Explicit artificial intelligence references",
+      "priority": true,
+      "kit_focus": "Generative AI expectations, classroom permission levels, transparent student disclosure, staff review, academic integrity, tool vetting, and district AI readiness.",
+      "kit_sections": [
+        {
+          "title": "Student Guidelines (Generative AI)",
+          "path": "docs/student-guidelines.md#1-generative-ai"
+        },
+        {
+          "title": "Staff Guidelines (Generative AI)",
+          "path": "docs/staff-guidelines.md#domain-1-generative-ai"
+        },
+        {
+          "title": "K-12 Scope and Sequence (Generative AI Literacy)",
+          "path": "docs/scope-and-sequence.md#domain-1-generative-ai-literacy"
+        },
+        {
+          "title": "Student Quick Reference Card",
+          "path": "docs/quick-reference-students.md"
+        },
+        {
+          "title": "Staff Quick Reference Card",
+          "path": "docs/quick-reference-staff.md"
+        },
+        {
+          "title": "Family and Parent FAQ",
+          "path": "docs/family-faq.md"
+        },
+        {
+          "title": "Common Sense Media AI Guidance",
+          "path": "docs/common-sense-media-ai/index.md"
+        },
+        {
+          "title": "CoSN K-12 AI Readiness",
+          "path": "docs/cosn-ai-readiness/index.md"
+        },
+        {
+          "title": "ISTE+ASCD AI-Ready Graduate",
+          "path": "docs/iste-ai-ready-graduate/index.md"
+        },
+        {
+          "title": "Policy Adoption Template",
+          "path": "docs/policy-adoption-template.md"
+        }
+      ]
+    },
+    "tech_production": {
+      "label": "Using technology to produce, publish, and collaborate (ELA)",
+      "priority": false,
+      "kit_focus": "Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.",
+      "kit_sections": [
+        {
+          "title": "Student Guidelines (Assessment Integrity)",
+          "path": "docs/student-guidelines.md#5-assessment-integrity"
+        },
+        {
+          "title": "Staff Guidelines (Assessment Integrity)",
+          "path": "docs/staff-guidelines.md#domain-5-assessment-integrity"
+        },
+        {
+          "title": "K-12 Scope and Sequence (Assessment Integrity)",
+          "path": "docs/scope-and-sequence.md#domain-5-assessment-integrity"
+        },
+        {
+          "title": "Student Quick Reference Card",
+          "path": "docs/quick-reference-students.md"
+        },
+        {
+          "title": "Teacher Classroom-Use Checklist",
+          "path": "docs/teacher-classroom-checklist.md"
+        },
+        {
+          "title": "ISTE+ASCD Graduate Outcomes Crosswalk",
+          "path": "docs/iste-ai-ready-graduate/crosswalk.md"
+        }
+      ]
+    },
+    "digital_research": {
+      "label": "Research and evaluation of digital and online sources (ELA)",
+      "priority": false,
+      "kit_focus": "Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.",
+      "kit_sections": [
+        {
+          "title": "Student Guidelines (Digital Citizenship)",
+          "path": "docs/student-guidelines.md#4-digital-citizenship"
+        },
+        {
+          "title": "K-12 Scope and Sequence (Digital Citizenship)",
+          "path": "docs/scope-and-sequence.md#domain-4-digital-citizenship"
+        },
+        {
+          "title": "Staff Guidelines (Digital Citizenship)",
+          "path": "docs/staff-guidelines.md#domain-4-digital-citizenship"
+        },
+        {
+          "title": "Staff Quick Reference Card",
+          "path": "docs/quick-reference-staff.md"
+        },
+        {
+          "title": "Common Sense Media Kit Crosswalk",
+          "path": "docs/common-sense-media-ai/crosswalk.md"
+        },
+        {
+          "title": "ISTE+ASCD Graduate Outcomes Crosswalk",
+          "path": "docs/iste-ai-ready-graduate/crosswalk.md"
+        }
+      ]
+    },
+    "media_literacy": {
+      "label": "Media literacy: analyzing and creating media (ELA and Social Studies)",
+      "priority": false,
+      "kit_focus": "Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.",
+      "kit_sections": [
+        {
+          "title": "Student Guidelines (Digital Citizenship)",
+          "path": "docs/student-guidelines.md#4-digital-citizenship"
+        },
+        {
+          "title": "K-12 Scope and Sequence (Digital Citizenship)",
+          "path": "docs/scope-and-sequence.md#domain-4-digital-citizenship"
+        },
+        {
+          "title": "Common Sense Media AI Literacy",
+          "path": "docs/common-sense-media-ai/index.md"
+        },
+        {
+          "title": "Family and Parent FAQ",
+          "path": "docs/family-faq.md"
+        },
+        {
+          "title": "Family Quick Reference Card",
+          "path": "docs/quick-reference-families.md"
+        },
+        {
+          "title": "ISTE+ASCD Graduate Outcomes Crosswalk",
+          "path": "docs/iste-ai-ready-graduate/crosswalk.md"
+        }
+      ]
+    },
+    "technology_and_society": {
+      "label": "Technology and its impact on society (Social Studies)",
+      "priority": false,
+      "kit_focus": "Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.",
+      "kit_sections": [
+        {
+          "title": "Student Guidelines (Data Privacy and Security)",
+          "path": "docs/student-guidelines.md#3-data-privacy-and-security"
+        },
+        {
+          "title": "Staff Guidelines (Data Privacy and Security)",
+          "path": "docs/staff-guidelines.md#domain-3-data-privacy-and-security"
+        },
+        {
+          "title": "K-12 Scope and Sequence (Generative AI Literacy)",
+          "path": "docs/scope-and-sequence.md#domain-1-generative-ai-literacy"
+        },
+        {
+          "title": "CoSN K-12 AI Readiness Domains",
+          "path": "docs/cosn-ai-readiness/readiness-domains.md"
+        },
+        {
+          "title": "Family and Parent FAQ",
+          "path": "docs/family-faq.md"
+        },
+        {
+          "title": "ISTE+ASCD AI-Ready Graduate",
+          "path": "docs/iste-ai-ready-graduate/index.md"
+        }
+      ]
+    }
+  }
+}

@@ -25,6 +25,10 @@
   --color-outcomes-bg: #F5F3FF;
   --color-outcomes-border: #DDD6FE;
 
+  --color-states: #0F766E;
+  --color-states-bg: #F0FDFA;
+  --color-states-border: #99F6E4;
+
   /* Five technology domains */
   --domain-genai: #6D28D9;
   --domain-genai-bg: #F5F3FF;
@@ -318,6 +322,11 @@ svg {
   color: var(--color-outcomes);
 }
 
+.nav-group--states .nav-group-title {
+  border-left-color: var(--color-states);
+  color: var(--color-states);
+}
+
 .nav-group--neutral .nav-group-title {
   border-left-color: var(--color-muted);
   color: var(--color-muted);
@@ -390,6 +399,12 @@ svg {
   background: var(--color-outcomes-bg);
   color: var(--color-outcomes);
   box-shadow: inset 3px 0 0 var(--color-outcomes);
+}
+
+.nav-group--states .nav-link[aria-current="page"] {
+  background: var(--color-states-bg);
+  color: var(--color-states);
+  box-shadow: inset 3px 0 0 var(--color-states);
 }
 
 /* Article card */
@@ -499,6 +514,12 @@ svg {
   background: var(--color-outcomes-bg);
   color: var(--color-outcomes);
   border-color: var(--color-outcomes-border);
+}
+
+.step-pill--states {
+  background: var(--color-states-bg);
+  color: var(--color-states);
+  border-color: var(--color-states-border);
 }
 
 .step-pill--neutral {
@@ -1413,6 +1434,10 @@ body.worksheet td:empty {
   border-left-color: var(--color-outcomes);
 }
 
+.track-card--states {
+  border-left-color: var(--color-states);
+}
+
 .track-badge {
   display: inline-block;
   margin-bottom: 0.5rem;
@@ -1437,6 +1462,12 @@ body.worksheet td:empty {
   background: var(--color-outcomes-bg);
   color: var(--color-outcomes);
   border-color: var(--color-outcomes-border);
+}
+
+.track-card--states .track-badge {
+  background: var(--color-states-bg);
+  color: var(--color-states);
+  border-color: var(--color-states-border);
 }
 
 .track-card h3 {
@@ -1476,6 +1507,282 @@ body.worksheet td:empty {
 
 .track-card--outcomes .track-links a {
   color: var(--color-outcomes);
+}
+
+.track-card--states .track-links a {
+  color: var(--color-states);
+}
+
+/* =========================================================
+ * State alignment pages (tile grid map, badges, sortable table)
+ * ========================================================= */
+.doc-content--states {
+  max-width: 100%;
+}
+
+.doc-content--states > p,
+.doc-content--states > ul,
+.doc-content--states > ol,
+.doc-content--states > blockquote,
+.doc-content--states > .callout,
+.doc-content--states > h2,
+.doc-content--states > h3,
+.doc-content--states > h4 {
+  max-width: var(--content-measure);
+}
+
+.state-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1.1rem;
+}
+
+.state-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.3;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+}
+
+.state-badge--policy {
+  background: var(--color-outcomes-bg);
+  color: var(--color-outcomes);
+  border-color: var(--color-outcomes-border);
+}
+
+.state-badge--guidance {
+  background: var(--color-guidelines-bg);
+  color: var(--color-guidelines);
+  border-color: var(--color-guidelines-border);
+}
+
+.state-badge--developing {
+  background: var(--color-readiness-bg);
+  color: var(--color-readiness);
+  border-color: var(--color-readiness-border);
+}
+
+.state-badge--none {
+  background: var(--color-surface-alt);
+  color: #334155;
+  border-color: #94A3B8;
+}
+
+.state-badge--cs-yes {
+  background: var(--color-primary-bg);
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+}
+
+.state-badge--cs-no {
+  background: #FFF7ED;
+  color: #9A3412;
+  border-color: #FDBA74;
+  border-style: dashed;
+}
+
+.state-badge--lc {
+  background: var(--color-states-bg);
+  color: var(--color-states);
+  border-color: var(--color-states-border);
+}
+
+.state-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem 1.1rem;
+  margin: 0.85rem 0 0.9rem;
+  padding: 0.75rem 0.95rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-md);
+  font-size: 0.88rem;
+  color: var(--color-text);
+}
+
+.state-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 600;
+}
+
+.state-legend-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  border: 2px solid transparent;
+}
+
+.state-legend-swatch--nocs {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 2px dashed #475569;
+}
+
+.state-map-wrap {
+  margin: 0.5rem 0 1.75rem;
+  padding: 1rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.state-tile-grid {
+  display: grid;
+  grid-template-columns: repeat(11, minmax(46px, 1fr));
+  grid-auto-rows: 46px;
+  gap: 6px;
+  min-width: 580px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.doc-content a.state-tile {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+.doc-content a.state-tile:hover,
+.doc-content a.state-tile:focus-visible {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.18);
+  filter: brightness(0.95);
+}
+
+.state-tile--policy,
+.doc-content a.state-tile.state-tile--policy {
+  background: #6D28D9;
+  color: #FFFFFF;
+  border-color: #4C1D95;
+}
+
+.state-tile--guidance,
+.doc-content a.state-tile.state-tile--guidance {
+  background: #166534;
+  color: #FFFFFF;
+  border-color: #14532D;
+}
+
+.state-tile--developing,
+.doc-content a.state-tile.state-tile--developing {
+  background: #FEF3C7;
+  color: #78350F;
+  border-color: #D97706;
+}
+
+.state-tile--none,
+.doc-content a.state-tile.state-tile--none {
+  background: #E2E8F0;
+  color: #1E293B;
+  border-color: #64748B;
+}
+
+.doc-content a.state-tile.state-tile--no-cs {
+  border-style: dashed;
+  border-width: 2px;
+}
+
+.state-tile-marker {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  font-size: 0.78rem;
+  line-height: 1;
+  font-weight: 800;
+}
+
+/* Sortable & filterable state table controls */
+.state-table-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  margin: 0.75rem 0 0.85rem;
+}
+
+.state-table-controls:empty {
+  display: none;
+}
+
+.state-filter-label {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-text);
+}
+
+.state-filter-input {
+  flex: 1 1 240px;
+  max-width: 360px;
+  min-height: 44px;
+  padding: 0.45rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.state-filter-count {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.table-sort-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.table-sort-btn:hover {
+  color: var(--color-primary);
+}
+
+.table-sort-icon {
+  font-size: 0.8em;
+  color: var(--color-muted);
+  flex-shrink: 0;
+}
+
+th[aria-sort="ascending"] .table-sort-icon,
+th[aria-sort="descending"] .table-sort-icon {
+  color: var(--color-primary);
 }
 
 /* Five Domains chips */

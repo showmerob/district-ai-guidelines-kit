@@ -1,0 +1,123 @@
+# Oregon (OR) State Alignment
+
+<div class="state-badges" aria-label="Jurisdiction alignment status badges">
+  <span class="state-badge state-badge--guidance">AI Guidance: Official guidance issued (2023)</span>
+  <span class="state-badge state-badge--cs-no">CS Standards: No statewide standard found</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 136 related ELA and SS standards</span>
+</div>
+
+**Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). No statewide CS standard found.
+
+> **Note: Oregon K-12 AI Guidance (Official guidance issued)**  
+> **Document:** [Generative AI in K-12 Classrooms](https://www.oregon.gov/ode/educator-resources/teachingcontent/Documents/ODE_Generative_Artificial_Intelligence_(AI)_in_K-12_Classrooms_2023.pdf)  
+> **Issuing agency:** Oregon Dept. of Education  
+> **Publication date:** 2023 | **Last verified:** 2026-10-19  
+> **Explicit AI standards in ELA and Social Studies:** 0 matched standards in Learning Commons ELA and Social Studies frameworks. Anchor local AI expectations in Oregon's AI guidance above, local CS or educational technology standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), and [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy).
+
+## Your State's Standards
+
+### State K-12 AI Guidance and Policy
+
+- **Status:** Official guidance issued
+- **Document:** [Generative AI in K-12 Classrooms](https://www.oregon.gov/ode/educator-resources/teachingcontent/Documents/ODE_Generative_Artificial_Intelligence_(AI)_in_K-12_Classrooms_2023.pdf)
+- **Issuing agency:** Oregon Dept. of Education
+- **Publication date:** 2023
+- **Last verified:** 2026-10-19 (via K-12 AI Policy Tracker)
+
+### State Computer Science Standards
+
+- **Status:** No statewide standard found
+- **Adoption year:** year not confirmed (no statewide standard found)
+- **Official source:** [Oregon computer science standards](https://www.oregon.gov/ode/educator-resources/teachingcontent/pages/computerscienceinitiative.aspx)
+- **Scope note:** Optional K-12 CS standards in draft as of 2026
+
+*Note: Computer science adoption years come from public summaries and should be verified at the linked official source.*
+
+### Learning Commons Knowledge Graph Frameworks
+
+Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Oregon's current English Language Arts and Social Studies frameworks.
+
+| Subject | Framework | Adoption Status | License |
+| :--- | :--- | :--- | :--- |
+| English Language Arts | [Oregon English Language Arts and Literacy Standards (2019)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/beef7934-f84b-11ea-9db4-0242c0a84003) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Oregon Social Science Standards (2024)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/caedd550-63a4-4b88-a5a4-168a7df8d83c) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Oregon Mathematics Standards (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/89ab583d-bebf-42f3-8fa2-d7c99cb03974) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [2022 Oregon Science Standards](https://satchelcommons.com/ims/case/v1p0/CFDocuments/a54d4303-0691-4f6f-bb37-dbb270e9cb65) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Kit-to-Standards Crosswalk
+
+This crosswalk connects the five alignment categories from Oregon's Learning Commons ELA and Social Studies frameworks to the relevant sections of this starter kit, broken down by grade level. Explicit artificial intelligence references are listed first.
+
+| Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 3 | 4 | 8 | 5 | **22** | [6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003), [5.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6c0134-f84b-11ea-b615-0242c0a84003), [9-10.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ecf0b046-f84b-11ea-a7b1-0242c0a84003) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 4 | 7 | 13 | 21 | 16 | **61** | [6.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/ec85553a-f84b-11ea-a8ec-0242c0a84003), [3.L.4d](https://satchelcommons.com/ims/case/v1p0/CFItems/ec40d93c-f84b-11ea-a507-0242c0a84003), [6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 5 | 6 | 7 | 8 | 14 | **40** | [5.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6ff1e0-f84b-11ea-931e-0242c0a84003), [3.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec43aeb4-f84b-11ea-b896-0242c0a84003), [6.RI.7](https://satchelcommons.com/ims/case/v1p0/CFItems/ec7e2576-f84b-11ea-97a3-0242c0a84003) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 2 | 6 | 5 | **13** | [6/7.E.12.ST](https://satchelcommons.com/ims/case/v1p0/CFItems/174bd692-c891-492b-a90e-15cdc1b0fb86), [HS.E.IC.9](https://satchelcommons.com/ims/case/v1p0/CFItems/6c7726f6-1124-4673-8756-e5811fcf9c7d), [8.G.GR.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b40618f8-fb25-493d-891b-66415ff3eccc) |
+
+### Example Related Standards by Category
+
+Up to three example standards per category are shown below under the CC BY 4.0 license from Learning Commons Knowledge Graph. Select any standard code to inspect the full item at its official CASE URI.
+
+#### Explicit artificial intelligence references (0 matched standards)
+
+**Kit focus:** Generative AI expectations, classroom permission levels, transparent student disclosure, staff review, academic integrity, tool vetting, and district AI readiness.
+
+No explicit artificial intelligence references were matched in Oregon's current Learning Commons ELA and Social Studies frameworks. Use Oregon's [AI guidance](https://www.oregon.gov/ode/educator-resources/teachingcontent/Documents/ODE_Generative_Artificial_Intelligence_(AI)_in_K-12_Classrooms_2023.pdf), local computer science or educational technology standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
+
+#### Using technology to produce, publish, and collaborate (ELA) (22 matched standards)
+
+**Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
+
+- **[6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003)** (English Language Arts, grades 6 to 8): Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently.
+- **[5.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6c0134-f84b-11ea-b615-0242c0a84003)** (English Language Arts, grades 3 to 5): With guidance and support, use technology, including the Internet, to produce and publish writing as well as to interact and collaborate with others.
+- **[9-10.W.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ecf0b046-f84b-11ea-a7b1-0242c0a84003)** (English Language Arts, grades 9 to 12): Use technology, including the Internet, to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically.
+
+#### Research and evaluation of digital and online sources (ELA) (61 matched standards)
+
+**Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
+
+- **[6.W.8](https://satchelcommons.com/ims/case/v1p0/CFItems/ec85553a-f84b-11ea-a8ec-0242c0a84003)** (English Language Arts, grades 6 to 8): Gather relevant information from multiple print and digital sources; assess the credibility of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and providing basic bibliographic information for sources.
+- **[3.L.4d](https://satchelcommons.com/ims/case/v1p0/CFItems/ec40d93c-f84b-11ea-a507-0242c0a84003)** (English Language Arts, grades 3 to 5): Use glossaries, beginning dictionaries, and other reference materials, both print and digital, to determine or clarify the precise meaning of key words and phrases.
+- **[6-8.WHST.6](https://satchelcommons.com/ims/case/v1p0/CFItems/ec9e7790-f84b-11ea-8309-0242c0a84003)** (English Language Arts, grades 6 to 8): Use technology, including the Internet, to produce and publish writing and present the relationships between information and ideas clearly and efficiently.
+
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (40 matched standards)
+
+**Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
+
+- **[5.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec6ff1e0-f84b-11ea-931e-0242c0a84003)** (English Language Arts, grades 3 to 5): Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally.
+- **[3.SL.2](https://satchelcommons.com/ims/case/v1p0/CFItems/ec43aeb4-f84b-11ea-b896-0242c0a84003)** (English Language Arts, grades 3 to 5): Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally.
+- **[6.RI.7](https://satchelcommons.com/ims/case/v1p0/CFItems/ec7e2576-f84b-11ea-97a3-0242c0a84003)** (English Language Arts, grades 6 to 8): Integrate information presented in different media or formats as well as in words to develop a coherent understanding of a topic or issue.
+
+#### Technology and its impact on society (Social Studies) (13 matched standards)
+
+**Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
+
+- **[6/7.E.12.ST](https://satchelcommons.com/ims/case/v1p0/CFItems/174bd692-c891-492b-a90e-15cdc1b0fb86)** (Social Studies, grades 6 to 8): Explain how growing interdependence and technological advances improve living standards within and across societies.
+- **[HS.E.IC.9](https://satchelcommons.com/ims/case/v1p0/CFItems/6c7726f6-1124-4673-8756-e5811fcf9c7d)** (Social Studies, grades 9 to 12): Analyze the effect of global events such as wars and technological developments on industry and consumers.
+- **[8.G.GR.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b40618f8-fb25-493d-891b-66415ff3eccc)** (Social Studies, grades 6 to 8): Construct and use maps and other representations, technologies, and spatial thinking to understand changes in the demographic composition of North America.
+
+## How to Use This in Your District
+
+- [ ] Review Oregon's current AI guidance ([Generative AI in K-12 Classrooms](https://www.oregon.gov/ode/educator-resources/teachingcontent/Documents/ODE_Generative_Artificial_Intelligence_(AI)_in_K-12_Classrooms_2023.pdf)) and check for state updates published after 2026-10-19.
+- [ ] Confirm local computer science or educational technology standards used in your district (see the [Oregon state agency page](https://www.oregon.gov/ode/educator-resources/teachingcontent/pages/computerscienceinitiative.aspx) for current statewide context).
+- [ ] Map the related Oregon ELA and Social Studies standards above into your district's [K-12 Scope and Sequence](../scope-and-sequence.md), [Student Guidelines](../student-guidelines.md), and [Student Quick Reference Card](../quick-reference-students.md).
+- [ ] Start with a clear instructional need using the [Problem-of-Practice Front Door](../problem-of-practice/index.md), check operational readiness with [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), and pair classroom lessons with [Common Sense Media AI Literacy](../common-sense-media-ai/index.md) and [ISTE+ASCD AI-Ready Graduate Outcomes](../iste-ai-ready-graduate/index.md).
+- [ ] Tailor [Staff Guidelines](../staff-guidelines.md), [Family and Parent FAQ](../family-faq.md), [Staff](../quick-reference-staff.md) and [Family](../quick-reference-families.md) quick references, and the [Policy Adoption Template](../policy-adoption-template.md) using [CUSTOMIZE.md](../../CUSTOMIZE.md), then complete local legal review before board adoption.
+
+## Attribution
+
+### Learning Commons Knowledge Graph (CC BY 4.0)
+
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon English Language Arts standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/ELA/Pages/ELAStandards.aspx.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Social Studies standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/socialsciences/Documents/Final2024SocialScienceStandardsACCESSIBLE.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Mathematics standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/mathematics/Documents/2021OregonMathStandards.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Oregon Science standards provided by Oregon Department of Education available at https://www.oregon.gov/ode/educator-resources/standards/science/Documents/K-12%20%20Oregon%20Science%20Standards%20with%20Guidance.pdf.
+
+### AI Guidance and Computer Science Standards Sources
+
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
+
+[Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

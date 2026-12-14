@@ -4,6 +4,15 @@ All notable changes to the District AI Guidelines Starter Kit are documented in 
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-12-13
+
+### Added
+- New State alignment section (`docs/states/`) covering all 50 U.S. states and the District of Columbia (`docs/states/index.md` plus 51 individual jurisdiction pages `docs/states/<code>.md`).
+- Interactive color-coded 51-jurisdiction tile grid map, national summary table, and sortable, filterable jurisdiction table on `docs/states/index.md`, paired with a plain-language "How this alignment works" explanation noting that Learning Commons Knowledge Graph covers ELA, Math, Science, and Social Studies only and does not include computer science, technology, digital literacy, or AI standards.
+- Hand-authored kit crosswalk (`data/state-crosswalk.json`) mapping the five Learning Commons alignment categories (emphasizing explicit AI references and each state's K-12 AI guidance) to Student Guidelines, Staff Guidelines, K-12 Scope and Sequence, quick-reference cards, Teacher Classroom-Use Checklist, Family FAQ, Common Sense Media AI Literacy, CoSN K-12 AI Readiness, ISTE+ASCD AI-Ready Graduate Outcomes, and Policy Adoption Template.
+- State page generator (`tools/build-states.mjs`) integrated into `tools/build-site.mjs`, streaming Learning Commons refresh script (`tools/refresh-learning-commons.mjs`), data refresh documentation (`docs/states/README-data.md`), and state alignment sources and attribution page (`docs/states/sources.md`).
+- State alignment navigation links and credits for Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker (`k12aipolicy.org`), and the CSTA and IACE K-12 Computer Science Standards Comparison Report across `index.html`, `README.md`, `docs/index.md`, and site navigation.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added

@@ -1,0 +1,122 @@
+# Minnesota (MN) State Alignment
+
+<div class="state-badges" aria-label="Jurisdiction alignment status badges">
+  <span class="state-badge state-badge--guidance">AI Guidance: Official guidance issued (2024-07-17)</span>
+  <span class="state-badge state-badge--cs-no">CS Standards: No statewide standard found</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 131 related ELA and SS standards</span>
+</div>
+
+**Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). No statewide CS standard found.
+
+> **Note: Minnesota K-12 AI Guidance (Official guidance issued)**  
+> **Document:** [Artificial Intelligence in Education](https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&Rendition=primary&RevisionSelectionMethod=latestReleased&dDocName=PROD084632)  
+> **Issuing agency:** Minnesota Dept. of Education  
+> **Publication date:** 2024-07-17 | **Last verified:** 2026-10-19  
+> **Explicit AI standards in ELA and Social Studies:** 0 matched standards in Learning Commons ELA and Social Studies frameworks. Anchor local AI expectations in Minnesota's AI guidance above, local CS or educational technology standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), and [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy).
+
+## Your State's Standards
+
+### State K-12 AI Guidance and Policy
+
+- **Status:** Official guidance issued
+- **Document:** [Artificial Intelligence in Education](https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&Rendition=primary&RevisionSelectionMethod=latestReleased&dDocName=PROD084632)
+- **Issuing agency:** Minnesota Dept. of Education
+- **Publication date:** 2024-07-17
+- **Last verified:** 2026-10-19 (via K-12 AI Policy Tracker)
+
+### State Computer Science Standards
+
+- **Status:** No statewide standard found
+- **Adoption year:** year not confirmed (no statewide standard found)
+- **Official source:** [Minnesota computer science standards](https://education.mn.gov/mdeprod/groups/educ/documents/structure/cm9k/mdk5/~edisp/prod099009.pdf)
+- **Scope note:** CS benchmarks integrated in 2019 science standards
+
+*Note: Computer science adoption years come from public summaries and should be verified at the linked official source.*
+
+### Learning Commons Knowledge Graph Frameworks
+
+Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Minnesota's current English Language Arts and Social Studies frameworks.
+
+| Subject | Framework | Adoption Status | License |
+| :--- | :--- | :--- | :--- |
+| English Language Arts | [Minnesota K-12 Academic Standards in English Language Arts (2020)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/274b4dcc-6566-4d62-9d3a-d2c150ad070b) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Social Studies | [Minnesota K-12 Academic Standards in Social Studies (2021)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/f6632fd0-33c6-4a43-bf2e-f0b3d1ba8698) | Pending Implementation | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Mathematics | [Minnesota Academic Standards in Mathematics (2022)](https://satchelcommons.com/ims/case/v1p0/CFDocuments/9de160c9-86a9-4b73-8792-c6f9d580fbe1) | Pending Implementation | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Science | [Minnesota Academic Standards in Science](https://satchelcommons.com/ims/case/v1p0/CFDocuments/ee0bb47c-66b9-4d16-bd24-a7343e2337bd) | Adopted | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
+## Kit-to-Standards Crosswalk
+
+This crosswalk connects the five alignment categories from Minnesota's Learning Commons ELA and Social Studies frameworks to the relevant sections of this starter kit, broken down by grade level. Explicit artificial intelligence references are listed first.
+
+| Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 1 | 1 | **2** | [7.2.3.1](https://satchelcommons.com/ims/case/v1p0/CFItems/f1d8d7b3-2b40-4963-aa4a-b0a5bfcc25a6), [9.2.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/27159649-142c-453d-b709-278f4624ec91) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 4 | 10 | 10 | 12 | 13 | **49** | [5.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/8483e224-b114-482a-a03c-077e2239cbc5), [1.1.5.2](https://satchelcommons.com/ims/case/v1p0/CFItems/9f97bde6-50a7-4aa6-a291-86f18c5f7791), [3.3.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/660361ef-8db7-42d2-be66-5b020861d554) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 7 | 9 | 13 | 17 | 15 | **61** | [6.1.9](https://satchelcommons.com/ims/case/v1p0/CFItems/f7ce8169-cc91-447e-8390-0e75ae3ad85c), [0.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/4015b8d2-6576-4d2a-aa33-644d6bf01a51), [2.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/50f9f663-8fbd-4d66-81bc-25252d3930d4) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 1 | 8 | 10 | **19** | [6.3.13.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b7892405-d2d4-4460-8dce-2a434be34a86), [8.5.24.1](https://satchelcommons.com/ims/case/v1p0/CFItems/8e999432-422e-4417-8b87-17c3c42053b6), [6.4.21.1](https://satchelcommons.com/ims/case/v1p0/CFItems/a6f6d6a2-2bf2-448f-b8e5-d2a01aaf57a2) |
+
+### Example Related Standards by Category
+
+Up to three example standards per category are shown below under the CC BY 4.0 license from Learning Commons Knowledge Graph. Select any standard code to inspect the full item at its official CASE URI.
+
+#### Explicit artificial intelligence references (0 matched standards)
+
+**Kit focus:** Generative AI expectations, classroom permission levels, transparent student disclosure, staff review, academic integrity, tool vetting, and district AI readiness.
+
+No explicit artificial intelligence references were matched in Minnesota's current Learning Commons ELA and Social Studies frameworks. Use Minnesota's [AI guidance](https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&Rendition=primary&RevisionSelectionMethod=latestReleased&dDocName=PROD084632), local computer science or educational technology standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
+
+#### Using technology to produce, publish, and collaborate (ELA) (2 matched standards)
+
+**Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
+
+- **[7.2.3.1](https://satchelcommons.com/ims/case/v1p0/CFItems/f1d8d7b3-2b40-4963-aa4a-b0a5bfcc25a6)** (English Language Arts, grades 6 to 8): Plan and draft multiple pieces; self-select pieces to take through the writing process and methods for revision and editing (e.g., peer or self-editing, or using digital tools), and publish.
+- **[9.2.8.2](https://satchelcommons.com/ims/case/v1p0/CFItems/27159649-142c-453d-b709-278f4624ec91)** (Social Studies, grades 9 to 12): Explain how the availability of and access to productive resources and technology limits the production of goods and services.
+
+#### Research and evaluation of digital and online sources (ELA) (49 matched standards)
+
+**Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
+
+- **[5.3.3](https://satchelcommons.com/ims/case/v1p0/CFItems/8483e224-b114-482a-a03c-077e2239cbc5)** (English Language Arts, grades 3 to 5): **Media Literacy in Exchanging Ideas** Thoughtfully and safely access, analyze, and create written, oral and digital content applicable to task, purpose, audience and discipline.
+- **[1.1.5.2](https://satchelcommons.com/ims/case/v1p0/CFItems/9f97bde6-50a7-4aa6-a291-86f18c5f7791)** (English Language Arts, grades 1 to 2): Identify informational text features (e.g., headings, table of contents, glossaries, digital menus, icons).
+- **[3.3.3.2](https://satchelcommons.com/ims/case/v1p0/CFItems/660361ef-8db7-42d2-be66-5b020861d554)** (English Language Arts, grades 3 to 5): Create and share work, using self-selected digital tools, and critique effectiveness of chosen tool regarding the task, purpose and audience, demonstrating understanding of digital footprint. *
+
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (61 matched standards)
+
+**Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
+
+- **[6.1.9](https://satchelcommons.com/ims/case/v1p0/CFItems/f7ce8169-cc91-447e-8390-0e75ae3ad85c)** (English Language Arts, grades 6 to 8): **Media Literacy in Reading** Access and gather information from a variety of sources, representing diverse perspectives, and assessing relevancy and credibility of information.
+- **[0.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/4015b8d2-6576-4d2a-aa33-644d6bf01a51)** (English Language Arts, grades K): **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property.
+- **[2.2.8](https://satchelcommons.com/ims/case/v1p0/CFItems/50f9f663-8fbd-4d66-81bc-25252d3930d4)** (English Language Arts, grades 1 to 2): **Media Literacy in Writing** Support writing with evidence from sources, correctly citing those sources, and demonstrating an understanding of the rights and obligations of using intellectual property.
+
+#### Technology and its impact on society (Social Studies) (19 matched standards)
+
+**Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
+
+- **[6.3.13.1](https://satchelcommons.com/ims/case/v1p0/CFItems/b7892405-d2d4-4460-8dce-2a434be34a86)** (Social Studies, grades 6 to 8): Use geospatial technologies to create and interpret fixed and dynamic maps that represent Mni Sóta Maḳoce and Minnesota.
+- **[8.5.24.1](https://satchelcommons.com/ims/case/v1p0/CFItems/8e999432-422e-4417-8b87-17c3c42053b6)** (Social Studies, grades 6 to 8): Examine the contributions immigrants in the United States have made on political ideas, agricultural developments, technological advancements and cultural traditions.
+- **[6.4.21.1](https://satchelcommons.com/ims/case/v1p0/CFItems/a6f6d6a2-2bf2-448f-b8e5-d2a01aaf57a2)** (Social Studies, grades 6 to 8): Evaluate the impact of big business, industrialization, farming and/or technology on the use of natural resources within different communities in Minnesota. Organize applicable evidence into a coherent argument about the past.
+
+## How to Use This in Your District
+
+- [ ] Review Minnesota's current AI guidance ([Artificial Intelligence in Education](https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&Rendition=primary&RevisionSelectionMethod=latestReleased&dDocName=PROD084632)) and check for state updates published after 2026-10-19.
+- [ ] Confirm local computer science or educational technology standards used in your district (see the [Minnesota state agency page](https://education.mn.gov/mdeprod/groups/educ/documents/structure/cm9k/mdk5/~edisp/prod099009.pdf) for current statewide context).
+- [ ] Map the related Minnesota ELA and Social Studies standards above into your district's [K-12 Scope and Sequence](../scope-and-sequence.md), [Student Guidelines](../student-guidelines.md), and [Student Quick Reference Card](../quick-reference-students.md).
+- [ ] Start with a clear instructional need using the [Problem-of-Practice Front Door](../problem-of-practice/index.md), check operational readiness with [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), and pair classroom lessons with [Common Sense Media AI Literacy](../common-sense-media-ai/index.md) and [ISTE+ASCD AI-Ready Graduate Outcomes](../iste-ai-ready-graduate/index.md).
+- [ ] Tailor [Staff Guidelines](../staff-guidelines.md), [Family and Parent FAQ](../family-faq.md), [Staff](../quick-reference-staff.md) and [Family](../quick-reference-families.md) quick references, and the [Policy Adoption Template](../policy-adoption-template.md) using [CUSTOMIZE.md](../../CUSTOMIZE.md), then complete local legal review before board adoption.
+
+## Attribution
+
+### Learning Commons Knowledge Graph (CC BY 4.0)
+
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Minnesota English Language Arts standards provided by Minnesota Department of Education available at https://education.mn.gov/MDE/dse/stds/ela/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Minnesota Social Studies standards provided by Minnesota Department of Education available at https://education.mn.gov/MDE/dse/stds/soc/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Minnesota Mathematics standards provided by Minnesota Department of Education available at https://education.mn.gov/MDE/dse/stds/Math/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Minnesota Science standards provided by Minnesota Department of Education available at https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&dDocName=PROD059214&RevisionSelectionMethod=latestReleased&Rendition=primary.
+
+### AI Guidance and Computer Science Standards Sources
+
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
+
+[Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

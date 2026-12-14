@@ -72,4 +72,124 @@
       }
     }
   }
+
+  /* 4. Progressive enhancement: sortable and filterable state alignment table */
+  var tableControls = document.querySelector("[data-state-table-controls]");
+  if (tableControls) {
+    var nextEl = tableControls.nextElementSibling;
+    while (nextEl && !nextEl.querySelector("table")) {
+      nextEl = nextEl.nextElementSibling;
+    }
+    var stateTable = nextEl ? nextEl.querySelector("table") : null;
+    if (stateTable && stateTable.tBodies && stateTable.tBodies[0]) {
+      var tbody = stateTable.tBodies[0];
+      var allRows = Array.prototype.slice.call(tbody.rows);
+      var headers = Array.prototype.slice.call(stateTable.querySelectorAll("thead th"));
+
+      /* Build filter bar */
+      var label = document.createElement("label");
+      label.className = "state-filter-label";
+      label.setAttribute("for", "state-table-filter");
+      label.textContent = "Filter states:";
+
+      var input = document.createElement("input");
+      input.type = "search";
+      input.id = "state-table-filter";
+      input.className = "state-filter-input";
+      input.placeholder = "Type state name, code, year, or status...";
+      input.setAttribute("aria-label", "Filter state alignment table");
+
+      var countEl = document.createElement("span");
+      countEl.className = "state-filter-count";
+      countEl.setAttribute("aria-live", "polite");
+      countEl.textContent = "Showing " + allRows.length + " of " + allRows.length + " jurisdictions";
+
+      tableControls.appendChild(label);
+      tableControls.appendChild(input);
+      tableControls.appendChild(countEl);
+
+      var applyFilter = function () {
+        var q = input.value.trim().toLowerCase();
+        var visible = 0;
+        for (var r = 0; r < allRows.length; r++) {
+          var text = (allRows[r].textContent || "").toLowerCase();
+          var match = !q || text.indexOf(q) !== -1;
+          allRows[r].hidden = !match;
+          if (match) visible++;
+        }
+        countEl.textContent = "Showing " + visible + " of " + allRows.length + " jurisdictions";
+      };
+
+      input.addEventListener("input", applyFilter);
+
+      /* Make headers sortable */
+      var extractSortKey = function (cell, colIdx) {
+        var txt = (cell.textContent || "").trim();
+        if (colIdx === 1) {
+          var m = txt.match(/\((\d+)/);
+          return m ? parseInt(m[1], 10) : 0;
+        }
+        return txt.toLowerCase();
+      };
+
+      var currentCol = 0;
+      var currentDir = "ascending";
+
+      headers.forEach(function (th, colIdx) {
+        var origText = (th.textContent || "").trim();
+        th.setAttribute("aria-sort", colIdx === 0 ? "ascending" : "none");
+        th.textContent = "";
+
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "table-sort-btn";
+
+        var spanText = document.createElement("span");
+        spanText.textContent = origText;
+
+        var icon = document.createElement("span");
+        icon.className = "table-sort-icon";
+        icon.setAttribute("aria-hidden", "true");
+        icon.textContent = colIdx === 0 ? "▲" : "⇅";
+
+        btn.appendChild(spanText);
+        btn.appendChild(icon);
+        th.appendChild(btn);
+
+        btn.addEventListener("click", function () {
+          var nextDir =
+            currentCol === colIdx && currentDir === "ascending" ? "descending" : "ascending";
+          currentCol = colIdx;
+          currentDir = nextDir;
+
+          headers.forEach(function (otherTh, idx) {
+            var otherIcon = otherTh.querySelector(".table-sort-icon");
+            if (idx === colIdx) {
+              otherTh.setAttribute("aria-sort", nextDir);
+              if (otherIcon) otherIcon.textContent = nextDir === "ascending" ? "▲" : "▼";
+            } else {
+              otherTh.setAttribute("aria-sort", "none");
+              if (otherIcon) otherIcon.textContent = "⇅";
+            }
+          });
+
+          allRows.sort(function (rowA, rowB) {
+            var keyA = extractSortKey(rowA.cells[colIdx], colIdx);
+            var keyB = extractSortKey(rowB.cells[colIdx], colIdx);
+            var cmp = 0;
+            if (typeof keyA === "number" && typeof keyB === "number") {
+              cmp = keyA - keyB;
+            } else {
+              cmp = String(keyA).localeCompare(String(keyB));
+            }
+            return nextDir === "ascending" ? cmp : -cmp;
+          });
+
+          for (var i = 0; i < allRows.length; i++) {
+            tbody.appendChild(allRows[i]);
+          }
+        });
+      });
+    }
+  }
 })();
