@@ -1,6 +1,6 @@
 # Common Sense Media AI Guidance Summary by Audience
 
-This page summarizes Common Sense Media's K-12 AI resources in original language, grouped by audience. For full details, lesson plans, and original text, visit the official pages listed in [sources.md](sources.md).
+This page summarizes Common Sense Media's K-12 AI resources in original language, grouped by audience. For full details, lesson plans, and original text, visit the official pages listed on [Official Common Sense Media Sources](sources.md).
 
 > **Attribution and Copyright Note:** All resources summarized here are published by Common Sense Media (with Day of AI as co-creator of the family toolkit) and are generally protected by copyright ("All rights reserved"). Summaries below are paraphrased in our own words. This kit is not affiliated with or endorsed by Common Sense Media or Day of AI.
 
@@ -87,4 +87,4 @@ For homework and study at home, the guidance encourages parents to ask a straigh
 ## Next Steps
 
 - See how these resources align with the starter kit in [crosswalk.md](crosswalk.md).
-- Access the official Common Sense Media pages in [sources.md](sources.md).
+- Access the official Common Sense Media pages on [Official Common Sense Media Sources](sources.md).

@@ -21,6 +21,10 @@
   --color-literacy-bg: #ECFEFF;
   --color-literacy-border: #A5F3FC;
 
+  --color-outcomes: #6D28D9;
+  --color-outcomes-bg: #F5F3FF;
+  --color-outcomes-border: #DDD6FE;
+
   /* Five technology domains */
   --domain-genai: #6D28D9;
   --domain-genai-bg: #F5F3FF;
@@ -309,6 +313,11 @@ svg {
   color: var(--color-literacy);
 }
 
+.nav-group--outcomes .nav-group-title {
+  border-left-color: var(--color-outcomes);
+  color: var(--color-outcomes);
+}
+
 .nav-group--neutral .nav-group-title {
   border-left-color: var(--color-muted);
   color: var(--color-muted);
@@ -375,6 +384,12 @@ svg {
   background: var(--color-literacy-bg);
   color: var(--color-literacy);
   box-shadow: inset 3px 0 0 var(--color-literacy);
+}
+
+.nav-group--outcomes .nav-link[aria-current="page"] {
+  background: var(--color-outcomes-bg);
+  color: var(--color-outcomes);
+  box-shadow: inset 3px 0 0 var(--color-outcomes);
 }
 
 /* Article card */
@@ -478,6 +493,12 @@ svg {
   background: var(--color-literacy-bg);
   color: var(--color-literacy);
   border-color: var(--color-literacy-border);
+}
+
+.step-pill--outcomes {
+  background: var(--color-outcomes-bg);
+  color: var(--color-outcomes);
+  border-color: var(--color-outcomes-border);
 }
 
 .step-pill--neutral {
@@ -1388,6 +1409,10 @@ body.worksheet td:empty {
   border-left-color: var(--color-literacy);
 }
 
+.track-card--outcomes {
+  border-left-color: var(--color-outcomes);
+}
+
 .track-badge {
   display: inline-block;
   margin-bottom: 0.5rem;
@@ -1406,6 +1431,12 @@ body.worksheet td:empty {
   background: var(--color-literacy-bg);
   color: var(--color-literacy);
   border-color: var(--color-literacy-border);
+}
+
+.track-card--outcomes .track-badge {
+  background: var(--color-outcomes-bg);
+  color: var(--color-outcomes);
+  border-color: var(--color-outcomes-border);
 }
 
 .track-card h3 {
@@ -1441,6 +1472,10 @@ body.worksheet td:empty {
 
 .track-card--literacy .track-links a {
   color: var(--color-literacy);
+}
+
+.track-card--outcomes .track-links a {
+  color: var(--color-outcomes);
 }
 
 /* Five Domains chips */

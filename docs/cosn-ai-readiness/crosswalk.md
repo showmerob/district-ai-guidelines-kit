@@ -2,7 +2,7 @@
 
 This table maps the seven domains of the CoSN/CGCS K-12 Generative AI Readiness Checklist (v1.3) to the documents included in this starter kit. It also highlights operational, technical, and legal gaps that this kit does not cover, where {{DISTRICT_NAME}} should consult the official CoSN checklist and internal specialists.
 
-> **Attribution Note:** Domain and sub-area structure is summarized from the CoSN/CGCS K-12 Generative AI Readiness Checklist v1.3 ([sources.md](sources.md)). This kit is not affiliated with or endorsed by CoSN or CGCS.
+> **Attribution Note:** Domain and sub-area structure is summarized from the CoSN/CGCS K-12 Generative AI Readiness Checklist v1.3 (see [Official CoSN and CGCS Sources](sources.md)). This kit is not affiliated with or endorsed by CoSN or CGCS.
 
 ## Domain-by-Domain Crosswalk
 

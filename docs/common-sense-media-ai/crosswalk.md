@@ -2,7 +2,7 @@
 
 This table connects Common Sense Media's K-12 AI resources and ideas to the matching documents in this starter kit. Use it to pair {{DISTRICT_NAME}}'s local policy and guidelines with external lesson plans, professional learning courses, product evaluations, and family outreach tools.
 
-> **Attribution Note:** Common Sense Media resources are copyrighted ("All rights reserved") and linked in [sources.md](sources.md). This starter kit is not affiliated with or endorsed by Common Sense Media or Day of AI.
+> **Attribution Note:** Common Sense Media resources are copyrighted ("All rights reserved") and linked on [Official Common Sense Media Sources](sources.md). This starter kit is not affiliated with or endorsed by Common Sense Media or Day of AI.
 
 ## Resource and Topic Crosswalk
 

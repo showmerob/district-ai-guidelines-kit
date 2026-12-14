@@ -8,7 +8,7 @@ Before a district buys software, drafts new rules, or launches classroom pilots,
 
 This section is the front door to the {{DISTRICT_SHORT_NAME}} AI guidelines kit. It draws on the problem-of-practice approach from Education First's *A Leader's Guide to AI Integration: Exploring AI in Teaching and Learning* (2025, AIxCoherence Framework) to help district teams anchor every AI decision in real teaching and learning needs.
 
-> **Attribution and Independence Notice:** The problem-of-practice sequence in this section is adapted in original language from [Education First](https://www.education-first.com/), *A Leader's Guide to AI Integration: Exploring AI in Teaching and Learning* ([PDF](https://www.education-first.com/wp-content/uploads/2025/10/A-Leaders-Guide-To-AI-Integration.-Exploring-AI-in-Teaching-and-Learning.pdf)), Copyright 2025 Education First. This starter kit is an independent resource and is not affiliated with or endorsed by Education First. See [sources.md](sources.md) for full credit and links.
+> **Attribution and Independence Notice:** The problem-of-practice sequence in this section is adapted in original language from [Education First](https://www.education-first.com/), *A Leader's Guide to AI Integration: Exploring AI in Teaching and Learning* ([PDF](https://www.education-first.com/wp-content/uploads/2025/10/A-Leaders-Guide-To-AI-Integration.-Exploring-AI-in-Teaching-and-Learning.pdf)), Copyright 2025 Education First. This starter kit is an independent resource and is not affiliated with or endorsed by Education First. See [Sources and Attribution](sources.md) for full credit and links.
 
 ## At a Glance: Problem-Framing Decision Flow
 

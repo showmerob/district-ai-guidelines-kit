@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="iste-profile-title iste-profile-desc">
+  <title id="iste-profile-title">Graduate outcomes: six roles of an AI-ready graduate across grade bands</title>
+  <desc id="iste-profile-desc">An original diagram showing six color-coded student roles from the ISTE+ASCD Profile of an AI-Ready Graduate and this kit's suggested K-12 grade-band progression. Role 1, Learner (indigo): Self-Directed Goal Setting and Planning; Getting Unstuck; Seeking Feedback. Role 2, Researcher (blue): Planning the Inquiry; Evaluating Sources and Claims. Role 3, Synthesizer (violet): Remixing to Gain Deeper Thoughts; Finding Patterns. Role 4, Problem Solver (teal): Refining Problems; Generating and Evaluating Ideas. Role 5, Connector (orange): Expanding Perspectives and Networks; Improving Team Collaboration. Role 6, Storyteller (rose): Sharpening the Message; Creating Visual and Audio Content. Beneath the six roles, a progression strip moves from teacher-led foundations to independent, responsible use across Grades K-2 (teacher-led demos only), Grades 3-5 (teacher-supervised activities), Grades 6-8 (approved tools with teacher permission), and Grades 9-12 (approved tools by course rules). Caption notes this is a suggested alignment by this kit and roles are from the ISTE+ASCD Profile of an AI-Ready Graduate.</desc>
+
+  <defs>
+    <style>
+      .font-base { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .page-title { font-size: 24px; font-weight: 700; fill: #1F2937; }
+      .page-sub { font-size: 14px; font-weight: 400; fill: #475569; }
+      .role-num { font-size: 12px; font-weight: 700; fill: #FFFFFF; opacity: 0.9; letter-spacing: 0.5px; }
+      .role-title { font-size: 18px; font-weight: 700; fill: #FFFFFF; }
+      .skill-heading { font-size: 10.5px; font-weight: 700; fill: #64748B; letter-spacing: 0.6px; }
+      .skill-text { font-size: 13.5px; font-weight: 600; fill: #1F2937; }
+      .tie-text { font-size: 12px; font-weight: 500; fill: #475569; }
+      .strip-title { font-size: 12.5px; font-weight: 700; fill: #1F2937; letter-spacing: 0.4px; }
+      .prog-end { font-size: 12px; font-weight: 700; fill: #475569; }
+      .band-title { font-size: 15px; font-weight: 700; }
+      .band-access { font-size: 11.5px; font-weight: 700; }
+      .band-desc { font-size: 12px; font-weight: 400; fill: #334155; }
+      .caption-main { font-size: 12.5px; font-weight: 600; fill: #475569; }
+      .caption-sub { font-size: 12px; font-weight: 400; fill: #64748B; }
+    </style>
+
+    <linearGradient id="prog-grad" gradientUnits="userSpaceOnUse" x1="214" y1="552" x2="944" y2="552">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="33%" stop-color="#0F766E"/>
+      <stop offset="66%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- Outer canvas -->
+  <rect x="2" y="2" width="1196" height="756" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="32" y="44" class="font-base page-title">Graduate Outcomes: Six Roles of an AI-Ready Graduate Across Grade Bands</text>
+  <text x="32" y="68" class="font-base page-sub">Higher-order capabilities students practice when working with AI, paired with this kit's K-12 progression.</text>
+
+  <!-- ========================================================= -->
+  <!-- ROW 1 OF ROLE CARDS (y=90, height=188)                    -->
+  <!-- ========================================================= -->
+
+  <!-- CARD 1: LEARNER (#4338CA Indigo) -->
+  <g transform="translate(32, 90)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#4338CA"/>
+    <!-- Icon: Compass / Target -->
+    <g transform="translate(16, 11)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="13" r="10"/>
+      <polygon points="17 9 14.5 15 9 17 11.5 11" fill="rgba(255,255,255,0.2)"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">1. Learner</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 01</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="87" r="4" fill="#4338CA"/>
+    <text x="34" y="92" class="font-base skill-text">Self-Directed Goal Setting and Planning</text>
+    <circle cx="22" cy="111" r="4" fill="#4338CA"/>
+    <text x="34" y="116" class="font-base skill-text">Getting Unstuck</text>
+    <circle cx="22" cy="135" r="4" fill="#4338CA"/>
+    <text x="34" y="140" class="font-base skill-text">Seeking Feedback</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#EEF2FF"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#C7D2FE" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Generative AI, Assessment Integrity</text>
+  </g>
+
+  <!-- CARD 2: RESEARCHER (#1D4ED8 Blue) -->
+  <g transform="translate(418, 90)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#1D4ED8"/>
+    <!-- Icon: Magnifying glass -->
+    <g transform="translate(16, 11)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="11" cy="11" r="8"/>
+      <line x1="17" y1="17" x2="23" y2="23"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">2. Researcher</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 02</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="92" r="4" fill="#1D4ED8"/>
+    <text x="34" y="97" class="font-base skill-text">Planning the Inquiry</text>
+    <circle cx="22" cy="122" r="4" fill="#1D4ED8"/>
+    <text x="34" y="127" class="font-base skill-text">Evaluating Sources and Claims</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#EFF6FF"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Digital Citizenship, Generative AI</text>
+  </g>
+
+  <!-- CARD 3: SYNTHESIZER (#6D28D9 Violet) -->
+  <g transform="translate(804, 90)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#DDD6FE" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#6D28D9"/>
+    <!-- Icon: Layered nodes / synthesis -->
+    <g transform="translate(16, 11)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="13 3 23 8.5 13 14 3 8.5"/>
+      <polyline points="3 14 13 19.5 23 14"/>
+      <polyline points="3 19 13 24.5 23 19"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">3. Synthesizer</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 03</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="92" r="4" fill="#6D28D9"/>
+    <text x="34" y="97" class="font-base skill-text">Remixing to Gain Deeper Thoughts</text>
+    <circle cx="22" cy="122" r="4" fill="#6D28D9"/>
+    <text x="34" y="127" class="font-base skill-text">Finding Patterns</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#F5F3FF"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#DDD6FE" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Generative AI, Assessment Integrity</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- ROW 2 OF ROLE CARDS (y=298, height=188)                   -->
+  <!-- ========================================================= -->
+
+  <!-- CARD 4: PROBLEM SOLVER (#0F766E Teal) -->
+  <g transform="translate(32, 298)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#0F766E"/>
+    <!-- Icon: Lightbulb / problem solving -->
+    <g transform="translate(16, 10)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 9 18 L 17 18"/>
+      <path d="M 10 22 L 16 22"/>
+      <path d="M 13 3 A 7 7 0 0 0 8.5 15.3 C 9.3 16 9.5 17 9.5 18 L 16.5 18 C 16.5 17 16.7 16 17.5 15.3 A 7 7 0 0 0 13 3 Z"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">4. Problem Solver</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 04</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="92" r="4" fill="#0F766E"/>
+    <text x="34" y="97" class="font-base skill-text">Refining Problems</text>
+    <circle cx="22" cy="122" r="4" fill="#0F766E"/>
+    <text x="34" y="127" class="font-base skill-text">Generating and Evaluating Ideas</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#F0FDFA"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#99F6E4" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Generative AI, Devices &amp; Screen Time</text>
+  </g>
+
+  <!-- CARD 5: CONNECTOR (#C2410C Orange) -->
+  <g transform="translate(418, 298)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#FED7AA" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#C2410C"/>
+    <!-- Icon: Connected network nodes -->
+    <g transform="translate(16, 11)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13" cy="6" r="3"/>
+      <circle cx="6" cy="19" r="3"/>
+      <circle cx="20" cy="19" r="3"/>
+      <line x1="11.3" y1="8.7" x2="7.5" y2="16.2"/>
+      <line x1="14.7" y1="8.7" x2="18.5" y2="16.2"/>
+      <line x1="9" y1="19" x2="17" y2="19"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">5. Connector</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 05</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="92" r="4" fill="#C2410C"/>
+    <text x="34" y="97" class="font-base skill-text">Expanding Perspectives and Networks</text>
+    <circle cx="22" cy="122" r="4" fill="#C2410C"/>
+    <text x="34" y="127" class="font-base skill-text">Improving Team Collaboration</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#FFF7ED"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#FED7AA" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Digital Citizenship, Data Privacy</text>
+  </g>
+
+  <!-- CARD 6: STORYTELLER (#BE123C Rose) -->
+  <g transform="translate(804, 298)">
+    <rect x="0" y="0" width="364" height="188" rx="12" fill="#FFFFFF" stroke="#FECDD3" stroke-width="1.5"/>
+    <path d="M 12 0 L 352 0 A 12 12 0 0 1 364 12 L 364 48 L 0 48 L 0 12 A 12 12 0 0 1 12 0 Z" fill="#BE123C"/>
+    <!-- Icon: Speech / media frame -->
+    <g transform="translate(16, 11)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 4 5 L 22 5 A 2 2 0 0 1 24 7 L 24 17 A 2 2 0 0 1 22 19 L 11 19 L 5 23 L 5 19 L 4 19 A 2 2 0 0 1 2 17 L 2 7 A 2 2 0 0 1 4 5 Z"/>
+      <polygon points="11 9.5 16.5 12 11 14.5" fill="#FFFFFF" stroke="none"/>
+    </g>
+    <text x="52" y="30" class="font-base role-title">6. Storyteller</text>
+    <text x="346" y="29" text-anchor="end" class="font-base role-num">ROLE 06</text>
+
+    <text x="18" y="68" class="font-base skill-heading">SKILLS AND PRACTICES</text>
+    <circle cx="22" cy="92" r="4" fill="#BE123C"/>
+    <text x="34" y="97" class="font-base skill-text">Sharpening the Message</text>
+    <circle cx="22" cy="122" r="4" fill="#BE123C"/>
+    <text x="34" y="127" class="font-base skill-text">Creating Visual and Audio Content</text>
+
+    <path d="M 0 154 L 364 154 L 364 176 A 12 12 0 0 1 352 188 L 12 188 A 12 12 0 0 1 0 176 Z" fill="#FFF1F2"/>
+    <line x1="0" y1="154" x2="364" y2="154" stroke="#FECDD3" stroke-width="1"/>
+    <text x="18" y="175" class="font-base tie-text">Kit tie-in: Digital Citizenship, Assessment Integrity</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- GRADE-BAND PROGRESSION STRIP (y=508..702)                 -->
+  <!-- ========================================================= -->
+  <rect x="32" y="508" width="1136" height="196" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Progression bar header -->
+  <text x="52" y="534" class="font-base strip-title">K-12 GRADE-BAND PROGRESSION (THIS KIT'S SUGGESTED ALIGNMENT)</text>
+  <text x="52" y="556" class="font-base prog-end">Teacher-led foundations</text>
+  <rect x="214" y="550" width="722" height="4" rx="2" fill="url(#prog-grad)"/>
+  <polygon points="934,545 948,552 934,559" fill="#166534"/>
+  <text x="1148" y="556" text-anchor="end" class="font-base prog-end">Independent, responsible use</text>
+
+  <!-- Band 1: K-2 -->
+  <g transform="translate(52, 572)">
+    <rect x="0" y="0" width="254" height="114" rx="10" fill="#ECFEFF" stroke="#0E7490" stroke-width="1.5"/>
+    <rect x="0" y="0" width="254" height="6" rx="3" fill="#0E7490"/>
+    <text x="14" y="29" class="font-base band-title" fill="#0E7490">Grades K-2</text>
+    <rect x="14" y="38" width="166" height="22" rx="11" fill="#CFFAFE"/>
+    <text x="97" y="53" text-anchor="middle" class="font-base band-access" fill="#0E7490">Teacher-led demos only</text>
+    <text x="14" y="79" class="font-base band-desc">Whole-group questions, basic</text>
+    <text x="14" y="97" class="font-base band-desc">patterns, own ideas and stories.</text>
+  </g>
+
+  <!-- Arrow K-2 -> 3-5 -->
+  <line x1="308" y1="629" x2="328" y2="629" stroke="#64748B" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Band 2: 3-5 -->
+  <g transform="translate(332, 572)">
+    <rect x="0" y="0" width="254" height="114" rx="10" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.5"/>
+    <rect x="0" y="0" width="254" height="6" rx="3" fill="#0F766E"/>
+    <text x="14" y="29" class="font-base band-title" fill="#0F766E">Grades 3-5</text>
+    <rect x="14" y="38" width="144" height="22" rx="11" fill="#CCFBF1"/>
+    <text x="86" y="53" text-anchor="middle" class="font-base band-access" fill="#0F766E">Teacher-supervised</text>
+    <text x="14" y="79" class="font-base band-desc">Guided fact-checks, own words,</text>
+    <text x="14" y="97" class="font-base band-desc">respectful teamwork, early drafts.</text>
+  </g>
+
+  <!-- Arrow 3-5 -> 6-8 -->
+  <line x1="588" y1="629" x2="608" y2="629" stroke="#64748B" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Band 3: 6-8 -->
+  <g transform="translate(612, 572)">
+    <rect x="0" y="0" width="254" height="114" rx="10" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.5"/>
+    <rect x="0" y="0" width="254" height="6" rx="3" fill="#4338CA"/>
+    <text x="14" y="29" class="font-base band-title" fill="#4338CA">Grades 6-8</text>
+    <rect x="14" y="38" width="210" height="22" rx="11" fill="#E0E7FF"/>
+    <text x="119" y="53" text-anchor="middle" class="font-base band-access" fill="#4338CA">Approved tools + permission</text>
+    <text x="14" y="79" class="font-base band-desc">Planned inquiry, bias checks,</text>
+    <text x="14" y="97" class="font-base band-desc">comparing options, AI disclosure.</text>
+  </g>
+
+  <!-- Arrow 6-8 -> 9-12 -->
+  <line x1="868" y1="629" x2="888" y2="629" stroke="#64748B" stroke-width="2" marker-end="url(#arrow-slate)"/>
+
+  <!-- Band 4: 9-12 -->
+  <g transform="translate(892, 572)">
+    <rect x="0" y="0" width="256" height="114" rx="10" fill="#F0FDF4" stroke="#166534" stroke-width="1.5"/>
+    <rect x="0" y="0" width="256" height="6" rx="3" fill="#166534"/>
+    <text x="14" y="29" class="font-base band-title" fill="#166534">Grades 9-12</text>
+    <rect x="14" y="38" width="204" height="22" rx="11" fill="#DCFCE7"/>
+    <text x="116" y="53" text-anchor="middle" class="font-base band-access" fill="#166534">Approved tools by course rules</text>
+    <text x="14" y="79" class="font-base band-desc">Self-directed feedback, source</text>
+    <text x="14" y="97" class="font-base band-desc">audits, ethical media and credit.</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- FOOTER CAPTION                                            -->
+  <!-- ========================================================= -->
+  <text x="32" y="730" class="font-base caption-main">Suggested alignment by this kit; roles from ISTE+ASCD Profile of an AI-Ready Graduate (iste.org/ai-ready-graduate).</text>
+  <text x="1168" y="730" text-anchor="end" class="font-base caption-sub">Independent kit; not endorsed by ISTE+ASCD.</text>
+</svg>

@@ -8,7 +8,7 @@ Any K-12 school district can copy, adapt, and publish these files without starti
 
 <img src="assets/roadmap.svg" alt="Nine-step roadmap for using the District AI Guidelines Starter Kit. Phase 1, Frame the problem, covers steps 1 through 5: Problem of practice (Should we? Could we? Then how.), Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2, Explore, covers step 6: Explore solutions with consistent vendor due diligence. Phase 3, Learn forward, covers step 7: Pilot and learn forward to decide whether to scale, pause, or sunset. Phase 4, Guardrails and adoption, covers steps 8 and 9: Guidelines (staff, students, families, and scope and sequence) and Adopt (board policy, board memo, training, and rollout). Two supporting tracks run beneath the steps: a Readiness track using CoSN K-12 Gen AI readiness tools tied to steps 2, 3, and 6 through 9, and a Literacy track using Common Sense Media AI literacy lessons, family guides, and risk reviews tied to steps 6, 8, and 9.">
 
-Follow the nine steps in order, using the readiness and literacy tracks whenever your team needs deeper operational checks or classroom and family materials:
+Follow the nine steps in order, using the readiness, literacy, and graduate outcomes tracks whenever your team needs deeper operational checks, classroom and family materials, or clear student outcome goals:
 
 1. **Problem of practice ([docs/problem-of-practice/index.md](docs/problem-of-practice/index.md)):** Start with a real teaching and learning challenge and ask "Should we? Could we? Then how." Use the [Problem-of-Practice Statement Template](docs/problem-of-practice/template-problem-of-practice.md).
 2. **Cross-functional team ([docs/problem-of-practice/frame-the-problem.md](docs/problem-of-practice/frame-the-problem.md)):** Bring teaching and learning, technology, school leaders, and teachers to the same table with shared ownership.
@@ -22,6 +22,7 @@ Follow the nine steps in order, using the readiness and literacy tracks whenever
 
 - **Readiness track ([docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md)):** Use the CoSN K-12 Gen AI readiness self-assessment and crosswalk across team setup, inventory, vetting, pilots, and adoption.
 - **Literacy track ([docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md)):** Pair tool vetting, K-12 instruction, and family outreach with Common Sense Media AI literacy lessons, family guides, and independent risk reviews.
+- **Graduate outcomes anchor ([docs/iste-ai-ready-graduate/index.md](docs/iste-ai-ready-graduate/index.md)):** Define what the district is aiming for when writing guidelines and a K-12 scope and sequence, anchored in the six student roles of the ISTE+ASCD Profile of an AI-Ready Graduate.
 
 <details>
 <summary>Text-friendly version of the roadmap</summary>
@@ -117,11 +118,12 @@ This kit is designed to move a district from instructional purpose to structured
 
 1. **Start with the Problem of Practice ([docs/problem-of-practice/index.md](docs/problem-of-practice/index.md)):** Ask "should we" and "could we" before "how." Assemble a cross-functional team, inventory existing AI tools, prioritize two or three use cases, build a district AI learning agenda, vet candidate tools with a due diligence checklist, and run structured pilots before scaling.
 2. **Put Core Guidelines and Supporting Documents in Place ([docs/index.md](docs/index.md)):** Once you know your problems of practice and priority use cases, customize the staff and student guidelines, K-12 scope and sequence, one-page quick references, classroom checklist, family FAQ, board memo, and policy adoption template to set clear guardrails for pilots and rollout.
-3. **Use External Readiness and Literacy Supports:**
+3. **Use External Readiness, Literacy, and Graduate Outcomes Supports:**
    - **Readiness support ([CoSN and CGCS K-12 Gen AI Readiness Reference](docs/cosn-ai-readiness/index.md)):** Check operational, procurement, data governance, technical, security, legal, and academic readiness gaps using the seven-domain summary, kit crosswalk, and local self-assessment worksheet.
    - **Literacy support ([Common Sense Media AI Guidance Reference](docs/common-sense-media-ai/index.md)):** Pair your local guidelines and scope and sequence with free K-12 AI and digital literacy lessons, educator courses, family outreach guides, and independent Youth AI Safety Institute risk assessments.
+   - **Graduate outcomes anchor ([ISTE+ASCD Profile of an AI-Ready Graduate Reference](docs/iste-ai-ready-graduate/index.md)):** Keep local guidelines, K-12 progression, and pilot learning questions focused on higher-order student capabilities across six roles (Learner, Researcher, Synthesizer, Problem Solver, Connector, and Storyteller).
 
-*(Note: This starter kit is independent and is not affiliated with or endorsed by Education First, CoSN, CGCS, or Common Sense Media.)*
+*(Note: This starter kit is independent and is not affiliated with or endorsed by Education First, CoSN, CGCS, Common Sense Media, ISTE+ASCD, or Britebound.)*
 
 ## Repository Structure
 
@@ -130,6 +132,7 @@ This kit is designed to move a district from instructional purpose to structured
 | [README.md](README.md) | Overview, recommended order, file guide, quick start, and license summary. |
 | [CUSTOMIZE.md](CUSTOMIZE.md) | Step-by-step guide to placeholders, local policy decisions, review, and rollout. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for suggesting improvements while keeping the kit district-neutral. |
+| [CHANGELOG.md](CHANGELOG.md) | Release history summarizing notable additions and fixes across versions. |
 | [LICENSE](LICENSE) | MIT License covering the repository structure, HTML, and code files. |
 | [LICENSE-CONTENT.md](LICENSE-CONTENT.md) | CC BY 4.0 license note covering the written guides and templates. |
 | [index.html](index.html) | Static GitHub Pages landing page linking to every document in the kit. |
@@ -156,6 +159,9 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/board-memo-template.md](docs/board-memo-template.md) | Short board memo template to accompany a policy or guidelines adoption item. |
 | [docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md) | Readiness support: summary, crosswalk, self-assessment worksheet, and sources for CoSN/CGCS K-12 Gen AI Readiness. |
 | [docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md) | Literacy support: audience summary, crosswalk, and official sources for Common Sense Media K-12 AI guidance and lessons. |
+| [docs/iste-ai-ready-graduate/index.md](docs/iste-ai-ready-graduate/index.md) | Graduate outcomes anchor: overview, visuals, and district guidance for the ISTE+ASCD Profile of an AI-Ready Graduate. |
+| [docs/iste-ai-ready-graduate/crosswalk.md](docs/iste-ai-ready-graduate/crosswalk.md) | Crosswalk mapping the six graduate roles to student guidelines, K-12 scope and sequence, literacy resources, and learning agenda. |
+| [docs/iste-ai-ready-graduate/sources.md](docs/iste-ai-ready-graduate/sources.md) | Official ISTE+ASCD and Britebound links, copyright notice, and naming note. |
 
 ## Quick Start for a District
 

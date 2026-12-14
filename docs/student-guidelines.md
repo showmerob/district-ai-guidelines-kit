@@ -9,7 +9,7 @@
 
 Technology and AI tools can help you explore ideas, practice skills, and create projects. They can also distract you, spread mistakes, or get in the way of your own learning if used carelessly.
 
-In {{DISTRICT_SHORT_NAME}}, we put **learning first and tools second**. These guidelines explain what is expected of you across five areas of school technology.
+In {{DISTRICT_SHORT_NAME}}, we put **learning first and tools second**. These guidelines explain what is expected of you across five areas of school technology, supporting the higher-order student capabilities outlined in our graduate outcomes anchor, [ISTE+ASCD Profile of an AI-Ready Graduate](iste-ai-ready-graduate/index.md).
 
 ## Quick Summary
 

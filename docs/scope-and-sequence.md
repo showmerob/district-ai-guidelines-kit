@@ -8,7 +8,7 @@
 
 Responsible technology and AI use is a taught skill, not something students pick up automatically. This required K-12 scope and sequence defines what every {{DISTRICT_SHORT_NAME}} student should know and be able to do across four grade bands (K-2, 3-5, 6-8, and 9-12) and all five technology domains.
 
-Schools integrate these outcomes into library media lessons, advisory or homeroom periods, English language arts, social studies, science, mathematics, and computer science so every student receives instruction each year.
+Schools integrate these outcomes into library media lessons, advisory or homeroom periods, English language arts, social studies, science, mathematics, and computer science so every student receives instruction each year. To see how this K-12 progression supports higher-order student capabilities, review the graduate outcomes anchor in [ISTE+ASCD Profile of an AI-Ready Graduate](iste-ai-ready-graduate/index.md).
 
 ## At a Glance: K-12 Progression by Grade Band
 

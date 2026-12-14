@@ -141,7 +141,7 @@ function relHref(fromHtmlPath, targetPath) {
 }
 
 function listMarkdownFiles() {
-  const topLevel = ["README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "LICENSE-CONTENT.md"];
+  const topLevel = ["README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md"];
   const found = [];
 
   for (const name of topLevel) {
@@ -288,6 +288,15 @@ function buildNavGroups(printableLinks) {
         { label: "Kit crosswalk", href: "docs/common-sense-media-ai/crosswalk.html" },
         { label: "Official sources", href: "docs/common-sense-media-ai/sources.html" }
       ]
+    },
+    {
+      title: "Graduate outcomes (ISTE)",
+      tone: "outcomes",
+      items: [
+        { label: "Graduate outcomes overview", href: "docs/iste-ai-ready-graduate/index.html" },
+        { label: "Kit crosswalk", href: "docs/iste-ai-ready-graduate/crosswalk.html" },
+        { label: "Official sources", href: "docs/iste-ai-ready-graduate/sources.html" }
+      ]
     }
   ];
 
@@ -304,6 +313,7 @@ function buildNavGroups(printableLinks) {
     tone: "neutral",
     items: [
       { label: "Contributing", href: "CONTRIBUTING.html" },
+      { label: "Changelog", href: "CHANGELOG.html" },
       { label: "Content license", href: "LICENSE-CONTENT.html" }
     ]
   });
@@ -344,7 +354,11 @@ const PAGER_ORDER = [
   { href: "docs/common-sense-media-ai/summary.html", label: "Common Sense summary" },
   { href: "docs/common-sense-media-ai/crosswalk.html", label: "Common Sense crosswalk" },
   { href: "docs/common-sense-media-ai/sources.html", label: "Common Sense sources" },
+  { href: "docs/iste-ai-ready-graduate/index.html", label: "Graduate outcomes overview" },
+  { href: "docs/iste-ai-ready-graduate/crosswalk.html", label: "Graduate outcomes crosswalk" },
+  { href: "docs/iste-ai-ready-graduate/sources.html", label: "ISTE+ASCD official sources" },
   { href: "CONTRIBUTING.html", label: "Contributing" },
+  { href: "CHANGELOG.html", label: "Changelog" },
   { href: "LICENSE-CONTENT.html", label: "Content license" }
 ];
 
@@ -430,9 +444,11 @@ function renderJourneyBlock(mdRelPath, navCtx) {
       ? "step-pill step-pill--readiness"
       : navCtx.tone === "literacy"
         ? "step-pill step-pill--literacy"
-        : navCtx.tone === "guidelines"
-          ? "step-pill step-pill--guidelines"
-          : "step-pill step-pill--neutral";
+        : navCtx.tone === "outcomes"
+          ? "step-pill step-pill--outcomes"
+          : navCtx.tone === "guidelines"
+            ? "step-pill step-pill--guidelines"
+            : "step-pill step-pill--neutral";
 
   return `<div class="journey-header">
   <div class="journey-meta">

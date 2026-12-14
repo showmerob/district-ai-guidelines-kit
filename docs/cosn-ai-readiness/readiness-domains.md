@@ -2,7 +2,7 @@
 
 This page summarizes the structure of the **K-12 Generative AI (Gen AI) Readiness Checklist** (version 1.3, dated February 2026, 115 questions) and the **K-12 Gen AI Maturity Tool**, created by CoSN and the Council of the Great City Schools (CGCS) with support from AWS and supporting partners NASSP, NSPRA, and SETDA.
 
-> **Note:** Summaries below are written in original wording for orientation only. This starter kit is not affiliated with or endorsed by CoSN or CGCS. Because CoSN's checklist and maturity tool are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), this page does not reproduce CoSN's questions or rubric text. Use the official documents listed in [sources.md](sources.md) for the full questionnaire and rubric.
+> **Note:** Summaries below are written in original wording for orientation only. This starter kit is not affiliated with or endorsed by CoSN or CGCS. Because CoSN's checklist and maturity tool are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), this page does not reproduce CoSN's questions or rubric text. Use the official documents listed on [Official CoSN and CGCS Sources](sources.md) for the full questionnaire and rubric.
 
 ## The Seven Readiness Domains (Checklist v1.3)
 
@@ -94,4 +94,4 @@ Districts do not need to reach the highest level in every domain before starting
 
 - See how these seven domains map to the starter kit in [crosswalk.md](crosswalk.md).
 - Run an internal planning conversation using [self-assessment.md](self-assessment.md).
-- Access the official CoSN documents in [sources.md](sources.md).
+- Access the official CoSN documents on [Official CoSN and CGCS Sources](sources.md).

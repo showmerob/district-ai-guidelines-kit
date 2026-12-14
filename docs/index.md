@@ -75,6 +75,7 @@ These guidelines do not try to predict every future tool. Instead, they set stea
 - **Instructional tools:** [K-12 Scope and Sequence](scope-and-sequence.md) defines what students learn in each grade band, and the [Teacher Classroom Checklist](teacher-classroom-checklist.md) supports lesson planning.
 - **Family communication:** [Family and Parent FAQ](family-faq.md) answers common questions in plain language.
 - **Readiness and literacy supports:** [CoSN and CGCS K-12 Gen AI Readiness Reference](cosn-ai-readiness/index.md) provides a district readiness baseline and crosswalk, and [Common Sense Media AI Guidance Reference](common-sense-media-ai/index.md) connects your kit to K-12 AI literacy lessons, family guides, and independent risk assessments.
+- **Graduate outcomes anchor:** [ISTE+ASCD Profile of an AI-Ready Graduate Reference](iste-ai-ready-graduate/index.md) anchors these guidelines and the K-12 progression in six higher-order student roles, paired with a [Kit Crosswalk](iste-ai-ready-graduate/crosswalk.md) and official sources.
 
 ## Questions and Feedback
 

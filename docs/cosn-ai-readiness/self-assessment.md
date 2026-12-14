@@ -5,7 +5,7 @@
 **Review Team Members (Name and Role):** ________________________________________________  
 **Target Reassessment Date:** {{REVIEW_DATE}}
 
-> **About This Worksheet:** This worksheet is organized around the seven readiness domains from the CoSN/CGCS K-12 Generative AI Readiness framework ([sources.md](sources.md)). The reflection questions below are original starter-kit prompts written for internal team discussion and do not reproduce CoSN's copyrighted/CC BY-NC-SA checklist questions. For a complete 115-question audit and official maturity rubric, download the official CoSN/CGCS documents from [CoSN's AI hub](https://www.cosn.org/ai/). This starter kit is not affiliated with or endorsed by CoSN or CGCS.
+> **About This Worksheet:** This worksheet is organized around the seven readiness domains from the CoSN/CGCS K-12 Generative AI Readiness framework (see [Official CoSN and CGCS Sources](sources.md)). The reflection questions below are original starter-kit prompts written for internal team discussion and do not reproduce CoSN's copyrighted/CC BY-NC-SA checklist questions. For a complete 115-question audit and official maturity rubric, download the official CoSN/CGCS documents from [CoSN's AI hub](https://www.cosn.org/ai/). This starter kit is not affiliated with or endorsed by CoSN or CGCS.
 
 ## How to Complete This Worksheet
 
