@@ -24,6 +24,7 @@ Follow the nine steps in order, using the readiness, literacy, graduate outcomes
 - **Literacy track ([docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md)):** Pair tool vetting, K-12 instruction, and family outreach with Common Sense Media AI literacy lessons, family guides, and independent risk reviews.
 - **Graduate outcomes anchor ([docs/iste-ai-ready-graduate/index.md](docs/iste-ai-ready-graduate/index.md)):** Define what the district is aiming for when writing guidelines and a K-12 scope and sequence, anchored in the six student roles of the ISTE+ASCD Profile of an AI-Ready Graduate.
 - **State alignment ([docs/states/index.md](docs/states/index.md)):** Look up your state (all 50 states and DC) to see current K-12 AI guidance or law, official state computer science standards, and related Learning Commons ELA and Social Studies standards mapped to sections of this kit.
+- **Using this kit with AI assistants ([docs/using-with-ai-tools.md](docs/using-with-ai-tools.md)):** Step-by-step privacy safeguards, setup instructions for common AI assistants (Google Gemini, ChatGPT, Claude, and Microsoft Copilot), and ready-to-paste starter prompts for drafting, adapting, summarizing, and checking kit documents with human review.
 
 <details>
 <summary>Text-friendly version of the roadmap</summary>
@@ -149,6 +150,7 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/problem-of-practice/template-pilot-plan.md](docs/problem-of-practice/template-pilot-plan.md) | Fillable structured pilot plan template ending in a scale, pause, or sunset decision. |
 | [docs/problem-of-practice/sources.md](docs/problem-of-practice/sources.md) | Education First attribution, guide links, and copyright notice. |
 | [docs/index.md](docs/index.md) | Kit overview, design principles, and how the documents fit together. |
+| [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) | Guide to using this kit with AI assistants (Gemini, ChatGPT, Claude, Copilot): privacy cautions, setup steps, and starter prompts. |
 | [docs/staff-guidelines.md](docs/staff-guidelines.md) | Full staff guidelines organized by the five technology domains. |
 | [docs/student-guidelines.md](docs/student-guidelines.md) | Full student guidelines in plain language with grade-band notes. |
 | [docs/quick-reference-staff.md](docs/quick-reference-staff.md) | Printable one-page quick reference for teachers and staff. |
@@ -172,7 +174,7 @@ This kit is designed to move a district from instructional purpose to structured
 
 1. Start at [docs/problem-of-practice/index.md](docs/problem-of-practice/index.md) to define your problems of practice, assemble a cross-functional team, inventory current AI tools, and build a focused learning agenda before choosing tools.
 2. Read [docs/index.md](docs/index.md) to see how the core guidelines, checklists, and board templates set guardrails around your pilots and rollout.
-3. Follow [CUSTOMIZE.md](CUSTOMIZE.md) to replace placeholders such as `{{DISTRICT_NAME}}` and `{{EFFECTIVE_DATE}}` with your local details and make key policy decisions (approved tools list, age rules, privacy vetting, and integrity expectations).
+3. Follow [CUSTOMIZE.md](CUSTOMIZE.md) to replace placeholders such as `{{DISTRICT_NAME}}` and `{{EFFECTIVE_DATE}}` with your local details and make key policy decisions (approved tools list, age rules, privacy vetting, and integrity expectations). If your team uses a district-approved AI assistant to help draft or adapt documents, see [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) for privacy cautions, setup steps, and starter prompts.
 4. Cross-check operational readiness with [docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md) and pair classroom/family literacy supports from [docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md).
 5. Run a stakeholder review cycle with teachers, students, families, school board members, and legal counsel, then publish and schedule an annual review date.
 

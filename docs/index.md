@@ -77,6 +77,7 @@ These guidelines do not try to predict every future tool. Instead, they set stea
 - **Readiness and literacy supports:** [CoSN and CGCS K-12 Gen AI Readiness Reference](cosn-ai-readiness/index.md) provides a district readiness baseline and crosswalk, and [Common Sense Media AI Guidance Reference](common-sense-media-ai/index.md) connects your kit to K-12 AI literacy lessons, family guides, and independent risk assessments.
 - **Graduate outcomes anchor:** [ISTE+ASCD Profile of an AI-Ready Graduate Reference](iste-ai-ready-graduate/index.md) anchors these guidelines and the K-12 progression in six higher-order student roles, paired with a [Kit Crosswalk](iste-ai-ready-graduate/crosswalk.md) and official sources.
 - **State alignment:** [State Alignment: All 50 States and DC](states/index.md) connects each jurisdiction's K-12 AI guidance or policy, state computer science standards, and Learning Commons ELA and Social Studies standards to the guides in this kit.
+- **Using with AI assistants:** [Using This Kit with AI Assistants](using-with-ai-tools.md) provides data privacy cautions, setup steps for common district-approved AI assistants (Google Gemini, ChatGPT, Claude, and Microsoft Copilot), and ready-to-paste starter prompts for drafting, adapting, and checking kit documents.
 
 ## Questions and Feedback
 

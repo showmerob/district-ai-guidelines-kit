@@ -207,7 +207,8 @@ function buildNavGroups(printableLinks) {
       items: [
         { label: "Home", href: "index.html" },
         { label: "About this kit", href: "README.html" },
-        { label: "Customize", href: "CUSTOMIZE.html" }
+        { label: "Customize", href: "CUSTOMIZE.html" },
+        { label: "Use with AI assistants", href: "docs/using-with-ai-tools.html" }
       ]
     },
     {
@@ -355,6 +356,7 @@ const PAGER_ORDER = [
   { href: "docs/policy-adoption-template.html", label: "Policy adoption template" },
   { href: "docs/board-memo-template.html", label: "Board memo template" },
   { href: "CUSTOMIZE.html", label: "Customize this starter kit" },
+  { href: "docs/using-with-ai-tools.html", label: "Using this kit with AI assistants" },
   { href: "docs/cosn-ai-readiness/index.html", label: "CoSN readiness overview" },
   { href: "docs/cosn-ai-readiness/readiness-domains.html", label: "CoSN readiness domains" },
   { href: "docs/cosn-ai-readiness/crosswalk.html", label: "CoSN kit crosswalk" },

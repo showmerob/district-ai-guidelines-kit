@@ -34,6 +34,7 @@
 <li><a class="nav-link" href="index.html">Home</a></li>
 <li><a class="nav-link" href="README.html">About this kit</a></li>
 <li><a class="nav-link" href="CUSTOMIZE.html">Customize</a></li>
+<li><a class="nav-link" href="docs/using-with-ai-tools.html">Use with AI assistants</a></li>
 </ul>
 </div>
 <div class="nav-group nav-group--primary">
@@ -162,6 +163,7 @@
 <li><a class="nav-link" href="index.html">Home</a></li>
 <li><a class="nav-link" href="README.html">About this kit</a></li>
 <li><a class="nav-link" href="CUSTOMIZE.html">Customize</a></li>
+<li><a class="nav-link" href="docs/using-with-ai-tools.html">Use with AI assistants</a></li>
 </ul>
 </div>
 <div class="nav-group nav-group--primary">
@@ -296,6 +298,7 @@
   <h2 class="page-toc-title">On this page</h2>
   <ul class="page-toc-list">
     <li><a class="page-toc-link" href="#unreleased">[Unreleased]</a></li>
+<li><a class="page-toc-link" href="#1-3-0-2026-12-16">[1.3.0] - 2026-12-16</a></li>
 <li><a class="page-toc-link" href="#1-2-0-2026-12-13">[1.2.0] - 2026-12-13</a></li>
 <li><a class="page-toc-link" href="#1-1-0-2026-12-13">[1.1.0] - 2026-12-13</a></li>
 <li><a class="page-toc-link" href="#1-0-0-2026-12-13">[1.0.0] - 2026-12-13</a></li>
@@ -305,13 +308,19 @@
 <p>All notable changes to the District AI Guidelines Starter Kit are documented in this file.</p>
 <p>The format is based on <a href="https://keepachangelog.com/en/1.1.0/" rel="noopener">Keep a Changelog<span class="external-indicator" aria-hidden="true">&#8599;</span><span class="sr-only"> (opens external site)</span></a>.</p>
 <h2 id="unreleased">[Unreleased]<a class="heading-anchor" href="#unreleased" aria-label="Link to section: [Unreleased]">#</a></h2>
+<h2 id="1-3-0-2026-12-16">[1.3.0] - 2026-12-16<a class="heading-anchor" href="#1-3-0-2026-12-16" aria-label="Link to section: [1.3.0] - 2026-12-16">#</a></h2>
+<h3 id="added">Added<a class="heading-anchor" href="#added" aria-label="Link to section: Added">#</a></h3>
+<ul>
+<li>New guide for using the kit with AI assistants (<code>docs/using-with-ai-tools.md</code>), covering data privacy cautions, mandatory human and legal review, which kit files to load, general setup steps for Google Gemini (Gems and NotebookLM), ChatGPT (Projects, Custom GPTs, ChatGPT Edu, and ChatGPT for Teachers), Claude (Projects), and Microsoft Copilot (Microsoft 365 Copilot, agents, and notebooks), plus seven kit-specific starter prompts and drafting tips.</li>
+<li>Navigation and index links to <code>docs/using-with-ai-tools.md</code> across <code>README.md</code>, <code>docs/index.md</code>, <code>index.html</code>, and site navigation (<code>tools/build-site.mjs</code>).</li>
+</ul>
 <h3 id="fixed">Fixed<a class="heading-anchor" href="#fixed" aria-label="Link to section: Fixed">#</a></h3>
 <ul>
 <li>State alignment pages: replaced about 500 dead standards links (CASE records on the bare satchelcommons.com host now return 404). Each record now points to a verified working CASE record (the state&#39;s own Satchel Commons or CommonGood host where it still exists, otherwise the public OpenSALT CASE resolver). Where a record no longer exists anywhere, the link goes to the state education agency&#39;s official standards page.</li>
 <li>tools/refresh-learning-commons.mjs now applies data/case-link-map.json so a data refresh does not bring the dead links back.</li>
 </ul>
 <h2 id="1-2-0-2026-12-13">[1.2.0] - 2026-12-13<a class="heading-anchor" href="#1-2-0-2026-12-13" aria-label="Link to section: [1.2.0] - 2026-12-13">#</a></h2>
-<h3 id="added">Added<a class="heading-anchor" href="#added" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-2">Added<a class="heading-anchor" href="#added-2" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li>New State alignment section (<code>docs/states/</code>) covering all 50 U.S. states and the District of Columbia (<code>docs/states/index.md</code> plus 51 individual jurisdiction pages <code>docs/states/&lt;code&gt;.md</code>).</li>
 <li>Interactive color-coded 51-jurisdiction tile grid map, national summary table, and sortable, filterable jurisdiction table on <code>docs/states/index.md</code>, paired with a plain-language &quot;How this alignment works&quot; explanation noting that Learning Commons Knowledge Graph covers ELA, Math, Science, and Social Studies only and does not include computer science, technology, digital literacy, or AI standards.</li>
@@ -320,7 +329,7 @@
 <li>State alignment navigation links and credits for Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker (<code>k12aipolicy.org</code>), and the CSTA and IACE K-12 Computer Science Standards Comparison Report across <code>index.html</code>, <code>README.md</code>, <code>docs/index.md</code>, and site navigation.</li>
 </ul>
 <h2 id="1-1-0-2026-12-13">[1.1.0] - 2026-12-13<a class="heading-anchor" href="#1-1-0-2026-12-13" aria-label="Link to section: [1.1.0] - 2026-12-13">#</a></h2>
-<h3 id="added-2">Added<a class="heading-anchor" href="#added-2" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-3">Added<a class="heading-anchor" href="#added-3" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li>New Graduate Outcomes section (<code>docs/iste-ai-ready-graduate/</code>) anchored in the ISTE+ASCD Profile of an AI-Ready Graduate, including an overview page, kit crosswalk with suggested K-12 grade-band alignment, and official sources page.</li>
 <li>Original accessible SVG graphic (<code>assets/iste-profile.svg</code>) and Mermaid diagrams connecting the six student roles to the kit&#39;s K-12 progression and core documents.</li>
@@ -331,7 +340,7 @@
 <li>Replaced literal <code>sources.md</code> link labels across the CoSN readiness, Common Sense Media literacy, and problem-of-practice sections with descriptive page labels.</li>
 </ul>
 <h2 id="1-0-0-2026-12-13">[1.0.0] - 2026-12-13<a class="heading-anchor" href="#1-0-0-2026-12-13" aria-label="Link to section: [1.0.0] - 2026-12-13">#</a></h2>
-<h3 id="added-3">Added<a class="heading-anchor" href="#added-3" aria-label="Link to section: Added">#</a></h3>
+<h3 id="added-4">Added<a class="heading-anchor" href="#added-4" aria-label="Link to section: Added">#</a></h3>
 <ul>
 <li>First public release of the district-neutral District AI Guidelines Starter Kit.</li>
 <li>Problem-of-practice front door (<code>docs/problem-of-practice/</code>), framing guide, learning agenda guide, vendor due diligence guide, pilot guide, and fillable planning templates.</li>
