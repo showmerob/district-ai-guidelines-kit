@@ -534,6 +534,30 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     ? `- [ ] Review ${cleanText(state.name)}'s [computer science standards](${cs.source_url}) and confirm the adoption year (${csYearDisplay}) and grade-band requirements at the official state agency page.`
     : `- [ ] Confirm local computer science or educational technology standards used in your district (see the [${cleanText(state.name)} state agency page](${cs.source_url}) for current statewide context).`;
 
+  // Optional AI guidance detail bullets (only rendered when present on a state's ai_guidance object)
+  const aiDetailLines = [
+    `- **Status:** ${aiStatusLabel}`,
+    `- **Document:** [${cleanText(ag.title)}](${ag.source_url})`,
+    `- **Issuing agency:** ${cleanText(ag.issuing_agency)}`,
+    `- **Publication date:** ${aiPubDate}`,
+    `- **Last verified:** ${cleanText(ag.last_verified)} (via K-12 AI Policy Tracker)`
+  ];
+  if (ag.rule_id) {
+    aiDetailLines.push(`- **Final rule ID:** ${cleanText(ag.rule_id)}`);
+  }
+  if (ag.effective_date) {
+    aiDetailLines.push(`- **Effective date:** ${cleanText(ag.effective_date)}`);
+  }
+  if (ag.adoption_deadline) {
+    aiDetailLines.push(`- **Local adoption deadline:** ${cleanText(ag.adoption_deadline)}`);
+  }
+  if (ag.minimum_requirements != null) {
+    aiDetailLines.push(`- **Minimum policy requirements:** ${cleanText(ag.minimum_requirements)}`);
+  }
+  if (ag.summary) {
+    aiDetailLines.push(`- **Key requirements summary:** ${cleanText(ag.summary)}`);
+  }
+
   return [
     `# ${cleanText(state.name)} (${state.code}) State Alignment`,
     "",
@@ -547,11 +571,7 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     "",
     "### State K-12 AI Guidance and Policy",
     "",
-    `- **Status:** ${aiStatusLabel}`,
-    `- **Document:** [${cleanText(ag.title)}](${ag.source_url})`,
-    `- **Issuing agency:** ${cleanText(ag.issuing_agency)}`,
-    `- **Publication date:** ${aiPubDate}`,
-    `- **Last verified:** ${cleanText(ag.last_verified)} (via K-12 AI Policy Tracker)`,
+    ...aiDetailLines,
     "",
     "### State Computer Science Standards",
     "",

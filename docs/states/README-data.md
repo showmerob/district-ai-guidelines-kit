@@ -19,17 +19,17 @@ The Learning Commons Knowledge Graph U.S. academic standards dataset is publishe
 > The Learning Commons REST API requires a free API key. However, the versioned CDN JSONL exports are open static files that can be downloaded directly without an API key using the URL pattern:  
 > `https://cdn.learningcommons.org/knowledge-graph/<version>/exports/nodes.jsonl`  
 > `https://cdn.learningcommons.org/knowledge-graph/<version>/exports/relationships.jsonl`  
-> For example, version `v1.17.0` uses `https://cdn.learningcommons.org/knowledge-graph/v1.17.0/exports/nodes.jsonl`.
+> For example, version `v1.18.0` uses `https://cdn.learningcommons.org/knowledge-graph/v1.18.0/exports/nodes.jsonl`.
 
 **Coverage note:** Learning Commons Knowledge Graph covers Math, English Language Arts (ELA), Science, and Social Studies frameworks for all 50 states and DC. It does not include computer science, technology, digital literacy, or AI standards frameworks.
 
 To refresh the `learning_commons` section of `data/states.json` while keeping existing `cs_standards` and `ai_guidance` fields intact, run from the repository root:
 
 ```bash
-node tools/refresh-learning-commons.mjs --version v1.17.0
+node tools/refresh-learning-commons.mjs --version v1.18.0
 ```
 
-Replace `v1.17.0` with a newer Learning Commons Knowledge Graph release tag when available. You can also pass `--data-date YYYY-MM-DD` to record the dataset update date, or `--dir /path/to/exports` to read previously downloaded `nodes.jsonl` and `relationships.jsonl` files locally.
+Replace `v1.18.0` with a newer Learning Commons Knowledge Graph release tag when available. You can also pass `--data-date YYYY-MM-DD` to record the dataset update date, or `--dir /path/to/exports` to read previously downloaded `nodes.jsonl` and `relationships.jsonl` files locally.
 
 The script streams both JSONL files line by line, filters to current ELA, Social Studies, Math, and Science state frameworks, matches ELA and Social Studies standards against the documented category regular expressions in `tools/refresh-learning-commons.mjs`, and refreshes `match_counts`, up to three CC BY 4.0 examples per category, and framework attribution statements.
 

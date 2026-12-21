@@ -40,6 +40,9 @@ flowchart LR
 | **6-8** | District-approved AI tools only when explicitly permitted by a teacher for a lesson. | Source verification, bias awareness, clear AI disclosure, resisting shortcuts, peer respect. |
 | **9-12** | District-approved AI tools aligned to course-level permission rules. | Critical evaluation of AI and synthetic media, data rights, rigorous attribution, workplace and college readiness. |
 
+> **Note: Google Search without AI for K-5 and under-13 accounts**  
+> Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls ([EdTech Current](https://edtechcurrent.com/articles/google-ftc-settlement-schools-search-without-ai)). Until the control is available in your Google Admin console, confirm the current setting with your Google admin and document it in your approved-tools list.
+
 ---
 
 ## Domain 1: Generative AI Literacy

@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--none">AI Guidance: None found</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2025)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 100 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 116 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -35,7 +35,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on South Dakota's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on South Dakota's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -51,10 +51,10 @@ This crosswalk connects the five alignment categories from South Dakota's Learni
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 1 | 6 | 4 | **14** | [7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 10 | 10 | 33 | 8 | **63** | [8.W.5.c](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [8.W.8](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 3 | 3 | 6 | 7 | **20** | [6.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [8.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [11-12.SL.5](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 0 | 0 | 3 | **3** | [9-12.WH.9.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf), [9-12.E.10.J](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf), [9-12.WH.7.I](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 3 | 6 | 4 | **15** | [6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [11-12.WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [3.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 9 | 8 | 29 | 8 | **56** | [6-8RH.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [4.W.8](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [1.RI.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 1 | 7 | 19 | 12 | **40** | [5.RL.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [8.SL.5](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf), [11-12.RH.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 0 | 1 | 4 | **5** | [9-12.WH.7.I](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf), [8.SS.8.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf), [9-12.WH.9.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf) |
 
 ### Example Related Standards by Category
 
@@ -66,37 +66,37 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 No explicit artificial intelligence references were matched in South Dakota's current Learning Commons ELA and Social Studies frameworks. Use South Dakota's [AI guidance](https://doe.sd.gov/), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (14 matched standards)
+#### Using technology to produce, publish, and collaborate (ELA) (15 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
-- **[7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Use technology, including digital tools/platforms, to format, produce, and publish writing.
 - **[6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Use technology, including digital tools/platforms, to format, produce and publish writing
-- **[6-8WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Use technology, including digital tools/platforms, to format, produce and publish writing
+- **[11-12.WHST.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 9 to 12): Use technology to produce, revise, edit, and/or publish individual or shared writing products, and interact or collaborate with others, in response to ongoing feedback, including new arguments or information.
+- **[3.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 3 to 5): Use technology and keyboarding skills to produce and publish writing, with guidance and support both individually and collaboratively.
 
-#### Research and evaluation of digital and online sources (ELA) (63 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (56 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[8.W.5.c](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Use guidance and support from peers, adults, and digital tools. (Editing for conventions should demonstrate command of Language standards 1-3 up to and including grade 8).
-- **[7.W.6](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Use technology, including digital tools/platforms, to format, produce, and publish writing.
-- **[8.W.8](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Gatherrelevant information from multiple print and digital sources.
+- **[6-8RH.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps etc.) with other information in print and digital texts.
+- **[4.W.8](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 3 to 5): Gather and recall relevant information from experiences and print and digital sources such as library databases.
+- **[1.RI.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 1 to 2): Use words or images to describe key ideas in print and digital texts.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (20 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (40 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[6.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Interpret information presented in diverse media and formats (e.g., visually, quantitatively, orally) and explain how it contributes to a topic, text, or issue under study.
-- **[8.SL.2](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Analyze the purpose of information presented in diverse media and formats and evaluate the motives (e.g., social, commercial, political) behind its presentation.
-- **[11-12.SL.5](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 9 to 12): Make strategic use of digital media and visual displays in presentations to enhance understanding of findings, reasoning, and evidence and to add interest.
+- **[5.RL.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 3 to 5): Evaluate how visual and multimedia elements (e.g., graphic novel, multimedia presentation, or musical performance) enhance the meaning, tone, or mood of a text.
+- **[8.SL.5](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 6 to 8): Integrate relevant multimedia and visual displays into presentations to clarify information, strengthen claims and evidence, and add interest.
+- **[11-12.RH.7](https://doe.sd.gov/contentstandards/documents/ELAStandards-25.pdf)** (English Language Arts, grades 9 to 12): Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, and verbally) in order to address a question or solve a problem.
 
-#### Technology and its impact on society (Social Studies) (3 matched standards)
+#### Technology and its impact on society (Social Studies) (5 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[9-12.WH.9.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf)** (Social Studies, grades 9 to 12): The student explains the globalization of world economies, technology, and communications during the late 20th Century and early 21st Century. HE
-- **[9-12.E.10.J](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf)** (Social Studies, grades 9 to 12): The student identifies the features and effects of the modern global economy, including the role of technology, the International Monetary Fund, the Chinese economy, nonprofits, and nongovernmental organizations. CE
 - **[9-12.WH.7.I](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf)** (Social Studies, grades 9 to 12): The student explains the colonization of Africa and Asia during the 19th Century and its effects, including developing economies and technology, the spread of Christianity, atrocities, Indian nationalism, the decline of the Manchu dynasty, Chinese nationalism, and the Meiji Restoration. H
+- **[8.SS.8.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf)** (Social Studies, grades 6 to 8): The student explains the meaning and historical significance of the following terms and topics: supply-side economics, Americans with Disabilities Act, the Internet, and Hurricane Katrina, America’s most expensive natural disaster to date. H
+- **[9-12.WH.9.K](https://doe.sd.gov/contentstandards/documents/SS-Standards-2023.pdf)** (Social Studies, grades 9 to 12): The student explains the globalization of world economies, technology, and communications during the late 20th Century and early 21st Century. HE
 
 ## How to Use This in Your District
 
@@ -117,7 +117,7 @@ No explicit artificial intelligence references were matched in South Dakota's cu
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

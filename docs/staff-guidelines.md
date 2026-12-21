@@ -83,6 +83,9 @@ Protecting student and staff privacy is a legal obligation (under FERPA, COPPA, 
 - Use district-issued accounts and multi-factor authentication (MFA) for school systems. Lock screens whenever stepping away from a device.
 - Report suspected data breaches, phishing attempts, or accidental uploads of student data to {{PRIVACY_CONTACT_EMAIL}} right away.
 
+> **Note: Google Search without AI for K-5 and under-13 accounts**  
+> Following the December 16, 2026 FTC settlement with Google, districts will be able to turn on Google Search without AI Overviews, AI Mode, or Lens for K-12 accounts once Google rolls out the admin controls ([EdTech Current](https://edtechcurrent.com/articles/google-ftc-settlement-schools-search-without-ai)). Until the control is available in your Google Admin console, confirm the current setting with your Google admin and document it in your approved-tools list.
+
 ### Examples of Good Practice
 - Removing all identifying details (names, initials, unique incidents, school name) before drafting a general prompt in a district-approved AI tool.
 - Using district-provisioned accounts with signed data privacy agreements that forbid vendor training on school data.

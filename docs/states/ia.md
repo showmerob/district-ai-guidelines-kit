@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--none">AI Guidance: None found</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2018)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 70 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 81 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -35,7 +35,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Iowa's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Iowa's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -51,10 +51,10 @@ This crosswalk connects the five alignment categories from Iowa's Learning Commo
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 3 | 4 | 4 | **14** | [WHST.11-12.6](https://educate.iowa.gov/media/8158/download?inline=), [W.1.6](https://educate.iowa.gov/media/8158/download?inline=), [WHST.9-10.6](https://educate.iowa.gov/media/8158/download?inline=) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 4 | 6 | 8 | **21** | [WHST.11-12.8](https://educate.iowa.gov/media/8158/download?inline=), [W.1.6](https://educate.iowa.gov/media/8158/download?inline=), [WHST.6-8.8](https://educate.iowa.gov/media/8158/download?inline=) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 3 | 4 | 8 | 8 | **25** | [RH.11-12.7](https://educate.iowa.gov/media/8158/download?inline=), [WHST.6-8.6](https://educate.iowa.gov/media/8158/download?inline=), [SL.11-12.5](https://educate.iowa.gov/media/8158/download?inline=) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 1 | 0 | 3 | 6 | **10** | [SS.9-12.WH.32](https://educate.iowa.gov/media/5527/download?inline), [SS.9-12.US.8](https://educate.iowa.gov/media/5527/download?inline), [SS.6.50](https://educate.iowa.gov/media/5527/download?inline) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 3 | 4 | 4 | **13** | [W.5.6](https://educate.iowa.gov/media/8158/download?inline=), [W.11-12.6](https://educate.iowa.gov/media/8158/download?inline=), [W.2.6](https://educate.iowa.gov/media/8158/download?inline=) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 4 | 6 | 9 | **22** | [W.3.8](https://educate.iowa.gov/media/8158/download?inline=), [RH.6-8.7](https://educate.iowa.gov/media/8158/download?inline=), [SL.11-12.2](https://educate.iowa.gov/media/8158/download?inline=) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 1 | 8 | 14 | 12 | **36** | [W.8.2.a](https://educate.iowa.gov/media/8158/download?inline=), [SL.4.2](https://educate.iowa.gov/media/8158/download?inline=), [SL.9-10.5](https://educate.iowa.gov/media/8158/download?inline=) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 1 | 0 | 3 | 6 | **10** | [SS.8.22](https://educate.iowa.gov/media/5527/download?inline), [SS.9-12.US.8](https://educate.iowa.gov/media/5527/download?inline), [SS.1.22](https://educate.iowa.gov/media/5527/download?inline) |
 
 ### Example Related Standards by Category
 
@@ -66,37 +66,37 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 No explicit artificial intelligence references were matched in Iowa's current Learning Commons ELA and Social Studies frameworks. Use Iowa's [AI guidance](https://educate.iowa.gov/media/9860/download?inline=), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (14 matched standards)
+#### Using technology to produce, publish, and collaborate (ELA) (13 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
-- **[WHST.11-12.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information.
-- **[W.1.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 1 to 2): With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers.
-- **[WHST.9-10.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Use technology to produce, publish, and update individual or shared writing products, taking advantage of technology's capacity to link to other information and to display information flexibly and dynamically.
+- **[W.5.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 3 to 5): With some guidance and support from adults, use technology to produce and publish writing as well as to interact and collaborate with others; demonstrate sufficient command of keyboarding skills.
+- **[W.11-12.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Use technology to produce, publish, and update individual or shared writing products in response to ongoing feedback, including new arguments or information.
+- **[W.2.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 1 to 2): With guidance and support from adults and collaboration with peers, use a variety of digital tools to produce and publish writing.
 
-#### Research and evaluation of digital and online sources (ELA) (21 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (22 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[WHST.11-12.8](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Gather relevant information from multiple credible primary and secondary print and digital sources, using advanced searches effectively; assess the strengths and limitations of each source in terms of the specific task, purpose, and audience, including recognition of bias; integrate information into
-- **[W.1.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 1 to 2): With guidance and support from adults, use a variety of digital tools to produce and publish writing, including in collaboration with peers.
-- **[WHST.6-8.8](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 6 to 8): Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.
+- **[W.3.8](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 3 to 5): Recall information from experiences or gather information from print and digital sources; take brief notes on sources and sort evidence into provided categories.
+- **[RH.6-8.7](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 6 to 8): Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps) with other information in print and digital text to develop a coherent understanding of a topic or issue.
+- **[SL.11-12.2](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Integrate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, orally) in order to make informed decisions and solve problems, evaluating the credibility and accuracy of each source and noting any discrepancies among the data.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (25 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (36 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[RH.11-12.7](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Integrate and evaluate multiple sources of information presented in diverse formats and media (e.g., visually, quantitatively, as well as in words) in order to address a question or solve a problem.
-- **[WHST.6-8.6](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 6 to 8): Use technology to produce and publish writing to interact and collaborate with others through a variety of media to present the relationships between information and ideas efficiently.
-- **[SL.11-12.5](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest.
+- **[W.8.2.a](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 6 to 8): Introduce a topic clearly, previewing what is to follow; organize ideas, concepts, and information into broader categories; include formatting (e.g., headings), graphics (e.g., charts, tables), and multimedia when useful to aiding comprehension.
+- **[SL.4.2](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 3 to 5): Paraphrase text read aloud or information presented in diverse media, and formats, including visually, quantitatively, and orally.
+- **[SL.9-10.5](https://educate.iowa.gov/media/8158/download?inline=)** (English Language Arts, grades 9 to 12): Make strategic use of digital media (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence and to add interest.
 
 #### Technology and its impact on society (Social Studies) (10 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[SS.9-12.WH.32](https://educate.iowa.gov/media/5527/download?inline)** (Social Studies, grades 9 to 12): Analyze how new technology contributed to the major turning points in World War I and World War II.
+- **[SS.8.22](https://educate.iowa.gov/media/5527/download?inline)** (Social Studies, grades 6 to 8): Describe how scientific and technological advances helped facilitate the move into Western Territories.
 - **[SS.9-12.US.8](https://educate.iowa.gov/media/5527/download?inline)** (Social Studies, grades 9 to 12): Evaluate the impact of inventions and technological innovations on American society and culture.
-- **[SS.6.50](https://educate.iowa.gov/media/5527/download?inline)** (Social Studies, grades 6 to 8): Summarize major technological innovations of the Renaissance and their impacts on society
+- **[SS.1.22](https://educate.iowa.gov/media/5527/download?inline)** (Social Studies, grades 1 to 2): Compare jobs from the past to the present and discuss how tools, technology, or transportation have changed how people work.
 
 ## How to Use This in Your District
 
@@ -117,7 +117,7 @@ No explicit artificial intelligence references were matched in Iowa's current Le
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)
