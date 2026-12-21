@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--policy">AI Guidance: Policy or law (2026-10-29)</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2024)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 68 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 61 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -11,7 +11,7 @@
 > **Note: Florida K-12 AI Guidance (Policy or law)**  
 > **Document:** [Rule 6A-1.0957 Internet Safety Policy (AI amendment)](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957)  
 > **Issuing agency:** Florida Dept. of Education / State Board  
-> **Publication date:** 2026-10-29 | **Last verified:** 2026-12-01  
+> **Publication date:** 2026-10-29 | **Last verified:** 2026-12-16  
 > **Explicit AI standards in ELA and Social Studies:** 0 matched standards in Learning Commons ELA and Social Studies frameworks. Anchor local AI expectations in Florida's AI guidance above, state CS standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), and [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy).
 
 ## Your State's Standards
@@ -22,7 +22,12 @@
 - **Document:** [Rule 6A-1.0957 Internet Safety Policy (AI amendment)](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957)
 - **Issuing agency:** Florida Dept. of Education / State Board
 - **Publication date:** 2026-10-29
-- **Last verified:** 2026-12-01 (via K-12 AI Policy Tracker)
+- **Last verified:** 2026-12-16 (via K-12 AI Policy Tracker)
+- **Final rule ID:** 31488060
+- **Effective date:** 2026-10-29
+- **Local adoption deadline:** 2027-07-01
+- **Minimum policy requirements:** 18
+- **Key requirements summary:** Final adopted Rule 6A-1.0957 (final rule ID 31488060, effective Oct 29, 2026) requires each district school board and charter governing board, by July 1, 2027 (paragraph (3)(e)), to adopt and implement an amendment to its internet safety policy addressing AI instructional tools. The amended policy must include all 18 minimum requirements, including plain-language parent notice of approved tools, parent opt-in with a comparable non-AI alternative when students use a tool directly, extra review for VPK to grade 5, adult supervision and a kill switch for agentic AI, no AI decisions without human review, staff training, a public list of approved tools, 30-day interaction records, reporting tools to FDOE, and no use of student data to train commercial models. Districts may not deploy AI designed to meet social or emotional needs or simulate companionship.
 
 ### State Computer Science Standards
 
@@ -34,7 +39,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Florida's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Florida's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -50,10 +55,10 @@ This crosswalk connects the five alignment categories from Florida's Learning Co
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 1 | 4 | 0 | **7** | [ELA.2.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a962b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.1.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a622b67-8bad-44d5-bb62-d37ecb91f432.json), [SS.6.E.1.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/c4b1b207-8bad-43d4-bb62-d37ecb91f432.json) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 3 | 6 | 12 | **23** | [ELA.8.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3af92b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.9.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b112b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.10.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b282b67-8bad-44d5-bb62-d37ecb91f432.json) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 1 | 6 | 5 | **14** | [SS.7.CG.2.9](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3eeb2b67-8bad-44d5-bb62-d37ecb91f432.json), [SS.912.CG.2.8](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3f152b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.8.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3af92b67-8bad-44d5-bb62-d37ecb91f432.json) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 1 | 4 | 4 | 15 | **24** | [SS.912.S.1.8](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/20c32b67-8bad-44d4-bb62-d37ecb91f432.json), [SS.8.A.4.6](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/cd21b207-8bad-43d4-bb62-d37ecb91f432.json), [SS.5.A.3.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/bdf1b207-8bad-43d4-bb62-d37ecb91f432.json) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 0 | 3 | 0 | **5** | [ELA.2.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a962b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.8.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3afa2b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.1.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a622b67-8bad-44d5-bb62-d37ecb91f432.json) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 0 | 6 | 0 | **8** | [ELA.2.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a962b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.8.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3afa2b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.1.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a622b67-8bad-44d5-bb62-d37ecb91f432.json) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 3 | 5 | 5 | **16** | [ELA.3.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b7a2b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.K.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a452b67-8bad-44d5-bb62-d37ecb91f432.json), [ELA.2.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a952b67-8bad-44d5-bb62-d37ecb91f432.json) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 1 | 4 | 7 | 20 | **32** | [SS.912.H.3.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/e371b207-8bad-43d4-bb62-d37ecb91f432.json), [SS.7.G.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/32d1b207-0cdf-43e3-bad3-ec85e736d017.json), [SS.4.A.4.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/bbf1b207-8bad-43d4-bb62-d37ecb91f432.json) |
 
 ### Example Related Standards by Category
 
@@ -65,41 +70,41 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 No explicit artificial intelligence references were matched in Florida's current Learning Commons ELA and Social Studies frameworks. Use Florida's [AI guidance](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (7 matched standards)
+#### Using technology to produce, publish, and collaborate (ELA) (5 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
 - **[ELA.2.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a962b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 1 to 2): Use digital tools to produce and publish writing individually or with peers and with support from adults.
+- **[ELA.8.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3afa2b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 6 to 8): Use a variety of digital tools to collaborate with others to produce writing.
 - **[ELA.1.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a622b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 1 to 2): Identify and use digital tools to produce and publish writing individually or with peers and with support from adults.
-- **[SS.6.E.1.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/c4b1b207-8bad-43d4-bb62-d37ecb91f432.json)** (Social Studies, grades 6 to 8): Identify the factors (e.g., new resources, increased productivity, education, technology, slave economy, territorial expansion) that increase economic growth.
 
-#### Research and evaluation of digital and online sources (ELA) (23 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (8 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[ELA.8.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3af92b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 6 to 8): Integrate diverse digital media to emphasize the relevance of a topic or idea in oral or written tasks.
-- **[ELA.9.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b112b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 9 to 12): Create digital presentations with coherent ideas and a clear perspective.
-- **[ELA.10.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b282b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 9 to 12): Create digital presentations to improve understanding of findings, reasoning, and evidence.
+- **[ELA.2.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a962b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 1 to 2): Use digital tools to produce and publish writing individually or with peers and with support from adults.
+- **[ELA.8.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3afa2b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 6 to 8): Use a variety of digital tools to collaborate with others to produce writing.
+- **[ELA.1.C.5.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a622b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 1 to 2): Identify and use digital tools to produce and publish writing individually or with peers and with support from adults.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (14 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (16 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[SS.7.CG.2.9](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3eeb2b67-8bad-44d5-bb62-d37ecb91f432.json)** (Social Studies, grades 6 to 8): Analyze media and political communications and identify examples of bias, symbolism, and propaganda.
-- **[SS.912.CG.2.8](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3f152b67-8bad-44d5-bb62-d37ecb91f432.json)** (Social Studies, grades 9 to 12): Explain the impact of political parties, interest groups, media and individuals on determining and shaping public policy.
-- **[ELA.8.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3af92b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 6 to 8): Integrate diverse digital media to emphasize the relevance of a topic or idea in oral or written tasks.
+- **[ELA.3.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3b7a2b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 3 to 5): Use two or more multimedia elements to enhance oral or written tasks.
+- **[ELA.K.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a452b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades K): Use a multimedia element to enhance oral or written tasks.
+- **[ELA.2.C.5.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/3a952b67-8bad-44d5-bb62-d37ecb91f432.json)** (English Language Arts, grades 1 to 2): Use one or more multimedia element(s) to enhance oral or written tasks.
 
-#### Technology and its impact on society (Social Studies) (24 matched standards)
+#### Technology and its impact on society (Social Studies) (32 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[SS.912.S.1.8](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/20c32b67-8bad-44d4-bb62-d37ecb91f432.json)** (Social Studies, grades 9 to 12): Identify, evaluate, and use appropriate reference materials and technology to interpret information about cultural life in the United States and other world cultures, both in the past and today.
-- **[SS.8.A.4.6](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/cd21b207-8bad-43d4-bb62-d37ecb91f432.json)** (Social Studies, grades 6 to 8): Identify technological improvements (including inventions and inventors) that contributed to industrial growth.
-- **[SS.5.A.3.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/bdf1b207-8bad-43d4-bb62-d37ecb91f432.json)** (Social Studies, grades 3 to 5): Describe technological developments that shaped European exploration.
+- **[SS.912.H.3.2](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/e371b207-8bad-43d4-bb62-d37ecb91f432.json)** (Social Studies, grades 9 to 12): Identify social, moral, ethical, religious, and legal issues arising from technological and scientific developments, and examine the influence on works of art within a culture.
+- **[SS.7.G.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/32d1b207-0cdf-43e3-bad3-ec85e736d017.json)** (Social Studies, grades 6 to 8): Understand how to use maps and other geographic representations, tools, and technology to report information.
+- **[SS.4.A.4.1](https://www.cpalms.org/Public/ims/case/v1p1/CFItems/bbf1b207-8bad-43d4-bb62-d37ecb91f432.json)** (Social Studies, grades 3 to 5): Explain the effects of technological advances on Florida.
 
 ## How to Use This in Your District
 
-- [ ] Review Florida's current AI guidance ([Rule 6A-1.0957 Internet Safety Policy (AI amendment)](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957)) and check for state updates published after 2026-12-01.
+- [ ] Review Florida's current AI guidance ([Rule 6A-1.0957 Internet Safety Policy (AI amendment)](https://www.flrules.org/gateway/ruleNo.asp?id=6A-1.0957)) and check for state updates published after 2026-12-16.
 - [ ] Review Florida's [computer science standards](https://www.fldoe.org/academics/standards/subject-areas/computer-science/standards.stml) and confirm the adoption year (2024) and grade-band requirements at the official state agency page.
 - [ ] Map the related Florida ELA and Social Studies standards above into your district's [K-12 Scope and Sequence](../scope-and-sequence.md), [Student Guidelines](../student-guidelines.md), and [Student Quick Reference Card](../quick-reference-students.md).
 - [ ] Start with a clear instructional need using the [Problem-of-Practice Front Door](../problem-of-practice/index.md), check operational readiness with [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), and pair classroom lessons with [Common Sense Media AI Literacy](../common-sense-media-ai/index.md) and [ISTE+ASCD AI-Ready Graduate Outcomes](../iste-ai-ready-graduate/index.md).
@@ -116,7 +121,7 @@ No explicit artificial intelligence references were matched in Florida's current
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

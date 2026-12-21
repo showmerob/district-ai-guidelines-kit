@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--none">AI Guidance: None found</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2024)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 58 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 49 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -35,7 +35,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Nebraska's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Nebraska's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -51,10 +51,10 @@ This crosswalk connects the five alignment categories from Nebraska's Learning C
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 1 | 0 | 0 | **1** | [SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 3 | 11 | 15 | 12 | 8 | **49** | [LA.4.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/3248b46a-76e8-11ec-addd-0242ac1c0003), [LA.2.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/a62dc374-755e-11ec-b1e6-0242ac1c0003), [LA.1.SL.2.e](https://opensalt.net/ims/case/v1p0/CFItems/42852de0-72f6-11ec-bac7-0242ac1c0003) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 2 | 4 | **6** | [SS 7.1.2.c](https://opensalt.net/ims/case/v1p0/CFItems/d5ba7039-0031-4c6d-9709-6eb89dbbb01b), [SS 8.1.2.e](https://opensalt.net/ims/case/v1p0/CFItems/b56148c3-80ed-4ad0-bae5-2ceed39bccd4), [SS HS.4.4.a](https://opensalt.net/ims/case/v1p0/CFItems/5a4753f6-20d5-412d-83e7-02db6e903269) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 2 | 0 | 0 | **2** | [SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6), [SS 4.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/cc0a71b1-43e6-4e8d-8766-901f49e54d36) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 0 | 0 | **0** | None matched |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 7 | 9 | 6 | 4 | **28** | [LA.1.W.2.d](https://opensalt.net/ims/case/v1p0/CFItems/b42a4b3e-74bc-11ec-ac24-0242ac1c0003), [LA.10.W.6.b](https://opensalt.net/ims/case/v1p0/CFItems/a1f43e6c-7ad8-11ec-b375-0242ac1c0003), [LA.4.W.6.b](https://opensalt.net/ims/case/v1p0/CFItems/3240a446-76e8-11ec-88d6-0242ac1c0003) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 5 | 6 | 5 | **19** | [LA.6.W.2.e](https://opensalt.net/ims/case/v1p0/CFItems/073e5036-7a17-11ec-a550-0242ac1c0003), [LA.12.W.5.a](https://opensalt.net/ims/case/v1p0/CFItems/70a27346-7af7-11ec-97f7-0242ac1c0003), [LA.3.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/35e6ce92-765a-11ec-9a79-0242ac1c0003) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 2 | 0 | 0 | **2** | [SS 4.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/cc0a71b1-43e6-4e8d-8766-901f49e54d36), [SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6) |
 
 ### Example Related Standards by Category
 
@@ -66,34 +66,34 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 No explicit artificial intelligence references were matched in Nebraska's current Learning Commons ELA and Social Studies frameworks. Use Nebraska's [AI guidance](https://www.education.ne.gov/safety/digital-guidance-support/), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (1 matched standard)
+#### Using technology to produce, publish, and collaborate (ELA) (0 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
-- **[SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6)** (Social Studies, grades 3 to 5): Explain how specialization, division of labor, and technology increase productivity and interdependence.
+No standards were matched in this category within Nebraska's Learning Commons ELA and Social Studies frameworks.
 
-#### Research and evaluation of digital and online sources (ELA) (49 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (28 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[LA.4.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/3248b46a-76e8-11ec-addd-0242ac1c0003)** (English Language Arts, grades 3 to 5): Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers.
-- **[LA.2.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/a62dc374-755e-11ec-b1e6-0242ac1c0003)** (English Language Arts, grades 1 to 2): Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers.
-- **[LA.1.SL.2.e](https://opensalt.net/ims/case/v1p0/CFItems/42852de0-72f6-11ec-bac7-0242ac1c0003)** (English Language Arts, grades 1 to 2): Use appropriate visual and/or digital tools to support verbal communication.
+- **[LA.1.W.2.d](https://opensalt.net/ims/case/v1p0/CFItems/b42a4b3e-74bc-11ec-ac24-0242ac1c0003)** (English Language Arts, grades 1 to 2): Use or decipher multiple formats of print and digital text (e.g., manuscript, font, graphics, symbols).
+- **[LA.10.W.6.b](https://opensalt.net/ims/case/v1p0/CFItems/a1f43e6c-7ad8-11ec-b375-0242ac1c0003)** (English Language Arts, grades 9 to 12): Locate and evaluate the credibility of evidence (e.g., the expertise or motivation of the creator of an information product, potential bias and/or deception, and social, political, and/or historical perspectives) from print and digital sources to generate and answer questions and create new understandings.
+- **[LA.4.W.6.b](https://opensalt.net/ims/case/v1p0/CFItems/3240a446-76e8-11ec-88d6-0242ac1c0003)** (English Language Arts, grades 3 to 5): Identify print and digital tools to gather information and evidence.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (6 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (19 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[SS 7.1.2.c](https://opensalt.net/ims/case/v1p0/CFItems/d5ba7039-0031-4c6d-9709-6eb89dbbb01b)** (Social Studies, grades 6 to 8): Explain the roles and influence of individuals, groups, and the media on governments in an interdependent society.
-- **[SS 8.1.2.e](https://opensalt.net/ims/case/v1p0/CFItems/b56148c3-80ed-4ad0-bae5-2ceed39bccd4)** (Social Studies, grades 6 to 8): Compare and contrast the roles and influences of individuals, groups, and the media on American government.
-- **[SS HS.4.4.a](https://opensalt.net/ims/case/v1p0/CFItems/5a4753f6-20d5-412d-83e7-02db6e903269)** (Social Studies, grades 9 to 12): (WLD) Compare, contrast, and critique the central arguments in primary and secondary sources of history from multiple media.
+- **[LA.6.W.2.e](https://opensalt.net/ims/case/v1p0/CFItems/073e5036-7a17-11ec-a550-0242ac1c0003)** (English Language Arts, grades 6 to 8): Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers.
+- **[LA.12.W.5.a](https://opensalt.net/ims/case/v1p0/CFItems/70a27346-7af7-11ec-97f7-0242ac1c0003)** (English Language Arts, grades 9 to 12): Introduce a topic clearly and provide a specific focus; organize complex ideas, concepts, and information to make clear connections and distinctions including text features, illustrations, and/or multimedia elements.
+- **[LA.3.W.2.f](https://opensalt.net/ims/case/v1p0/CFItems/35e6ce92-765a-11ec-9a79-0242ac1c0003)** (English Language Arts, grades 3 to 5): Use appropriate print and digital/multimedia tools to produce, enhance, and/or publish writing individually or in collaboration with peers.
 
 #### Technology and its impact on society (Social Studies) (2 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6)** (Social Studies, grades 3 to 5): Explain how specialization, division of labor, and technology increase productivity and interdependence.
 - **[SS 4.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/cc0a71b1-43e6-4e8d-8766-901f49e54d36)** (Social Studies, grades 3 to 5): Discuss how technology has affected the specialization of Nebraska’s economy and surrounding states.
+- **[SS 5.2.4](https://opensalt.net/ims/case/v1p0/CFItems/443e4207-c543-45ab-b3d0-b696d52361d6)** (Social Studies, grades 3 to 5): Explain how specialization, division of labor, and technology increase productivity and interdependence.
 
 ## How to Use This in Your District
 
@@ -114,7 +114,7 @@ No explicit artificial intelligence references were matched in Nebraska's curren
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

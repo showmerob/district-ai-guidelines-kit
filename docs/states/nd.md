@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--guidance">AI Guidance: Official guidance issued (2024-07)</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2025)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 45 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 60 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -35,7 +35,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on North Dakota's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on North Dakota's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -53,8 +53,8 @@ This crosswalk connects the five alignment categories from North Dakota's Learni
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
 | Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 0 | 0 | **0** | None matched |
 | Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 0 | 0 | **0** | None matched |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 1 | 1 | 3 | **5** | [5.R.9](https://case.nd.gov/uri/a43368ce-106e-11ee-a6c5-0242ac1a0002), [9-10.R.9b](https://case.nd.gov/uri/0c1297b6-1507-11ee-8a55-0242ac190003), [11-12.R.9b](https://case.nd.gov/uri/64467358-1511-11ee-9739-0242ac190003) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 0 | 20 | 20 | **40** | [WH.6_12.1-6.E3.4](https://case.nd.gov/uri/7a5b0034-c5e9-11ea-969e-0242c0a84003), [US.6_12.1-6.E4.4](https://case.nd.gov/uri/e3dce2ba-c5c7-11ea-828b-0242c0a84003), [US.6_12.1-6.E4.4](https://case.nd.gov/uri/ea28394e-c5c7-11ea-a467-0242c0a84003) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 4 | 5 | **9** | [11-12.R.9b](https://case.nd.gov/uri/64467358-1511-11ee-9739-0242ac190003), [C.6_12.4.4](https://case.nd.gov/uri/3646f638-c20a-11ea-98d3-0242c0a84003), [9-10.C.1](https://case.nd.gov/uri/0c0f6f28-1507-11ee-a2d7-0242ac190003) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 1 | 25 | 25 | **51** | [US.6_12.1-6.E5.2](https://case.nd.gov/uri/a869d958-c5c8-11ea-a848-0242c0a84003), [G.3_5.2](https://case.nd.gov/uri/17bdf342-c1d3-11ea-9bf5-0242c0a84003), [US.6_12.1-6.E4.4](https://case.nd.gov/uri/e6e626d8-c5c7-11ea-b66b-0242c0a84003) |
 
 ### Example Related Standards by Category
 
@@ -78,21 +78,21 @@ No standards were matched in this category within North Dakota's Learning Common
 
 No standards were matched in this category within North Dakota's Learning Commons ELA and Social Studies frameworks.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (5 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (9 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[5.R.9](https://case.nd.gov/uri/a43368ce-106e-11ee-a6c5-0242ac1a0002)** (English Language Arts, grades 3 to 5): Integrate information from several texts or media on the same informational topic.
-- **[9-10.R.9b](https://case.nd.gov/uri/0c1297b6-1507-11ee-8a55-0242ac190003)** (English Language Arts, grades 9 to 12): Analyze various accounts of a subject told in different media, including determining which details are emphasized or omitted in each account.
 - **[11-12.R.9b](https://case.nd.gov/uri/64467358-1511-11ee-9739-0242ac190003)** (English Language Arts, grades 9 to 12): Analyze and evaluate various accounts of a subject told in different media, including determining which details are emphasized or omitted in each account.
+- **[C.6_12.4.4](https://case.nd.gov/uri/3646f638-c20a-11ea-98d3-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Identify bias and evaluate its role in media sources.
+- **[9-10.C.1](https://case.nd.gov/uri/0c0f6f28-1507-11ee-a2d7-0242ac190003)** (English Language Arts, grades 9 to 12): Construct and deliver formal and informal presentations, incorporating multimedia components when appropriate for the audience and purpose.
 
-#### Technology and its impact on society (Social Studies) (40 matched standards)
+#### Technology and its impact on society (Social Studies) (51 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[WH.6_12.1-6.E3.4](https://case.nd.gov/uri/7a5b0034-c5e9-11ea-969e-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Explain advancements related to science and technology and the global impact of these advancements.
-- **[US.6_12.1-6.E4.4](https://case.nd.gov/uri/e3dce2ba-c5c7-11ea-828b-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Explain the impact of rapid technological change on society.
-- **[US.6_12.1-6.E4.4](https://case.nd.gov/uri/ea28394e-c5c7-11ea-a467-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Explain the impact of rapid technological change on society.
+- **[US.6_12.1-6.E5.2](https://case.nd.gov/uri/a869d958-c5c8-11ea-a848-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Explain the social, cultural, and economic impact of changes as a result of technology.
+- **[G.3_5.2](https://case.nd.gov/uri/17bdf342-c1d3-11ea-9bf5-0242c0a84003)** (Social Studies, grades 3 to 5): Use geographic tools and technologies to acquire, process, and report information from a spatial perspective.
+- **[US.6_12.1-6.E4.4](https://case.nd.gov/uri/e6e626d8-c5c7-11ea-b66b-0242c0a84003)** (Social Studies, grades 6 to 8, 9 to 12): Explain the impact of rapid technological change on society.
 
 ## How to Use This in Your District
 
@@ -113,7 +113,7 @@ No standards were matched in this category within North Dakota's Learning Common
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)
