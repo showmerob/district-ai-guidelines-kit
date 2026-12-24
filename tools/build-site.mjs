@@ -252,6 +252,7 @@ function buildNavGroups(printableLinks) {
         { label: "Student guidelines", href: "docs/student-guidelines.html" },
         { label: "Scope and sequence", href: "docs/scope-and-sequence.html" },
         { label: "Teacher checklist", href: "docs/teacher-classroom-checklist.html" },
+        { label: "AI use-case triage helper", href: "docs/ai-triage-helper.html" },
         { label: "Family FAQ", href: "docs/family-faq.html" },
         {
           sublabel: "Quick reference cards",
@@ -351,6 +352,7 @@ const PAGER_ORDER = [
   { href: "docs/student-guidelines.html", label: "Student guidelines" },
   { href: "docs/scope-and-sequence.html", label: "K-12 scope and sequence" },
   { href: "docs/teacher-classroom-checklist.html", label: "Teacher classroom checklist" },
+  { href: "docs/ai-triage-helper.html", label: "AI use-case triage helper" },
   { href: "docs/family-faq.html", label: "Family FAQ" },
   { href: "docs/quick-reference-staff.html", label: "Staff quick reference" },
   { href: "docs/quick-reference-students.html", label: "Student quick reference" },

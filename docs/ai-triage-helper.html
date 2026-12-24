@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Use-Case Triage Helper | District AI Guidelines Starter Kit</title>
+  <meta name="description" content="Interactive, privacy-first K-12 AI Use-Case Triage Helper for teachers, staff, administrators, and students - District AI Guidelines Starter Kit">
+  <link rel="icon" href="../assets/kit-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="triage-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-brand" href="../index.html">
+        <img class="site-brand-icon" src="../assets/kit-icon.svg" alt="District AI Guidelines Starter Kit emblem" width="34" height="34">
+        <span>District AI Guidelines Starter Kit</span>
+      </a>
+      <div class="header-nav">
+        <a class="header-link" href="../index.html">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav-wrap">
+    <details class="mobile-nav-details">
+      <summary class="mobile-nav-summary">Browse kit navigation</summary>
+      <div class="mobile-nav-body">
+        <nav aria-label="Site navigation (mobile)">
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">Start here</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../index.html">Home</a></li>
+<li><a class="nav-link" href="../README.html">About this kit</a></li>
+<li><a class="nav-link" href="../CUSTOMIZE.html">Customize</a></li>
+<li><a class="nav-link" href="using-with-ai-tools.html">Use with AI assistants</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">1 to 5: Frame the problem</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/index.html">Problem-of-practice front door</a></li>
+<li><a class="nav-link" href="problem-of-practice/frame-the-problem.html">Frame the problem</a></li>
+<li><a class="nav-link" href="problem-of-practice/learning-agenda.html">Learning agenda</a></li>
+<li>
+<span class="nav-sublabel">Templates</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="problem-of-practice/template-problem-of-practice.html">Problem statement</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-use-case-prioritization.html">Use case matrix</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-learning-agenda.html">Learning agenda worksheet</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">6: Explore solutions</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/explore-solutions.html">Explore AI solutions</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">7: Learn forward</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/learn-forward.html">Learn forward</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="problem-of-practice/sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">8: Guidelines</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="index.html">Kit overview</a></li>
+<li><a class="nav-link" href="staff-guidelines.html">Staff guidelines</a></li>
+<li><a class="nav-link" href="student-guidelines.html">Student guidelines</a></li>
+<li><a class="nav-link" href="scope-and-sequence.html">Scope and sequence</a></li>
+<li><a class="nav-link" href="teacher-classroom-checklist.html">Teacher checklist</a></li>
+<li><a class="nav-link" href="ai-triage-helper.html" aria-current="page">AI use-case triage helper</a></li>
+<li><a class="nav-link" href="family-faq.html">Family FAQ</a></li>
+<li>
+<span class="nav-sublabel">Quick reference cards</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="quick-reference-staff.html">Staff quick reference</a></li>
+<li><a class="nav-link" href="quick-reference-students.html">Student quick reference</a></li>
+<li><a class="nav-link" href="quick-reference-families.html">Family quick reference</a></li>
+</ul>
+</li>
+<li><a class="nav-link" href="sources.html">Research basis and sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">9: Adopt</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="policy-adoption-template.html">Policy template</a></li>
+<li><a class="nav-link" href="board-memo-template.html">Board memo</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--readiness">
+<h2 class="nav-group-title">Readiness track (CoSN)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="cosn-ai-readiness/index.html">Readiness overview</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/readiness-domains.html">Readiness domains</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/self-assessment.html">Self-assessment worksheet</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--literacy">
+<h2 class="nav-group-title">Literacy track (Common Sense Media)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="common-sense-media-ai/index.html">Literacy overview</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/summary.html">Summary by audience</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--outcomes">
+<h2 class="nav-group-title">Graduate outcomes (ISTE)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="iste-ai-ready-graduate/index.html">Graduate outcomes overview</a></li>
+<li><a class="nav-link" href="iste-ai-ready-graduate/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="iste-ai-ready-graduate/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--states">
+<h2 class="nav-group-title">State alignment</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="states/index.html">All 50 states and DC</a></li>
+<li><a class="nav-link" href="states/README-data.html">Data refresh guide</a></li>
+<li><a class="nav-link" href="states/sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Printables</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../printables/quick-reference-staff.html">Staff quick reference card</a></li>
+<li><a class="nav-link" href="../printables/quick-reference-students.html">Student quick reference card</a></li>
+<li><a class="nav-link" href="../printables/quick-reference-families.html">Family quick reference card</a></li>
+<li><a class="nav-link" href="../printables/worksheet-problem-of-practice.html">Problem statement worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-use-case-prioritization.html">Use case matrix worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-learning-agenda.html">Learning agenda worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-readiness-self-assessment.html">Worksheet Readiness Self Assessment</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Project</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../CONTRIBUTING.html">Contributing</a></li>
+<li><a class="nav-link" href="../CHANGELOG.html">Changelog</a></li>
+<li><a class="nav-link" href="../LICENSE-CONTENT.html">Content license</a></li>
+</ul>
+</div>
+        </nav>
+      </div>
+    </details>
+  </div>
+
+  <div class="site-shell">
+    <aside class="sidebar-desktop" aria-label="Kit sections">
+      <nav aria-label="Site navigation">
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">Start here</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../index.html">Home</a></li>
+<li><a class="nav-link" href="../README.html">About this kit</a></li>
+<li><a class="nav-link" href="../CUSTOMIZE.html">Customize</a></li>
+<li><a class="nav-link" href="using-with-ai-tools.html">Use with AI assistants</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">1 to 5: Frame the problem</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/index.html">Problem-of-practice front door</a></li>
+<li><a class="nav-link" href="problem-of-practice/frame-the-problem.html">Frame the problem</a></li>
+<li><a class="nav-link" href="problem-of-practice/learning-agenda.html">Learning agenda</a></li>
+<li>
+<span class="nav-sublabel">Templates</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="problem-of-practice/template-problem-of-practice.html">Problem statement</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-use-case-prioritization.html">Use case matrix</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-learning-agenda.html">Learning agenda worksheet</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">6: Explore solutions</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/explore-solutions.html">Explore AI solutions</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--primary">
+<h2 class="nav-group-title">7: Learn forward</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="problem-of-practice/learn-forward.html">Learn forward</a></li>
+<li><a class="nav-link" href="problem-of-practice/template-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="problem-of-practice/sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">8: Guidelines</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="index.html">Kit overview</a></li>
+<li><a class="nav-link" href="staff-guidelines.html">Staff guidelines</a></li>
+<li><a class="nav-link" href="student-guidelines.html">Student guidelines</a></li>
+<li><a class="nav-link" href="scope-and-sequence.html">Scope and sequence</a></li>
+<li><a class="nav-link" href="teacher-classroom-checklist.html">Teacher checklist</a></li>
+<li><a class="nav-link" href="ai-triage-helper.html" aria-current="page">AI use-case triage helper</a></li>
+<li><a class="nav-link" href="family-faq.html">Family FAQ</a></li>
+<li>
+<span class="nav-sublabel">Quick reference cards</span>
+<ul class="nav-sublist">
+<li><a class="nav-link" href="quick-reference-staff.html">Staff quick reference</a></li>
+<li><a class="nav-link" href="quick-reference-students.html">Student quick reference</a></li>
+<li><a class="nav-link" href="quick-reference-families.html">Family quick reference</a></li>
+</ul>
+</li>
+<li><a class="nav-link" href="sources.html">Research basis and sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--guidelines">
+<h2 class="nav-group-title">9: Adopt</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="policy-adoption-template.html">Policy template</a></li>
+<li><a class="nav-link" href="board-memo-template.html">Board memo</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--readiness">
+<h2 class="nav-group-title">Readiness track (CoSN)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="cosn-ai-readiness/index.html">Readiness overview</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/readiness-domains.html">Readiness domains</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/self-assessment.html">Self-assessment worksheet</a></li>
+<li><a class="nav-link" href="cosn-ai-readiness/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--literacy">
+<h2 class="nav-group-title">Literacy track (Common Sense Media)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="common-sense-media-ai/index.html">Literacy overview</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/summary.html">Summary by audience</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="common-sense-media-ai/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--outcomes">
+<h2 class="nav-group-title">Graduate outcomes (ISTE)</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="iste-ai-ready-graduate/index.html">Graduate outcomes overview</a></li>
+<li><a class="nav-link" href="iste-ai-ready-graduate/crosswalk.html">Kit crosswalk</a></li>
+<li><a class="nav-link" href="iste-ai-ready-graduate/sources.html">Official sources</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--states">
+<h2 class="nav-group-title">State alignment</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="states/index.html">All 50 states and DC</a></li>
+<li><a class="nav-link" href="states/README-data.html">Data refresh guide</a></li>
+<li><a class="nav-link" href="states/sources.html">Sources and attribution</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Printables</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../printables/quick-reference-staff.html">Staff quick reference card</a></li>
+<li><a class="nav-link" href="../printables/quick-reference-students.html">Student quick reference card</a></li>
+<li><a class="nav-link" href="../printables/quick-reference-families.html">Family quick reference card</a></li>
+<li><a class="nav-link" href="../printables/worksheet-problem-of-practice.html">Problem statement worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-use-case-prioritization.html">Use case matrix worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-learning-agenda.html">Learning agenda worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-pilot-plan.html">Pilot plan worksheet</a></li>
+<li><a class="nav-link" href="../printables/worksheet-readiness-self-assessment.html">Worksheet Readiness Self Assessment</a></li>
+</ul>
+</div>
+<div class="nav-group nav-group--neutral">
+<h2 class="nav-group-title">Project</h2>
+<ul class="nav-list">
+<li><a class="nav-link" href="../CONTRIBUTING.html">Contributing</a></li>
+<li><a class="nav-link" href="../CHANGELOG.html">Changelog</a></li>
+<li><a class="nav-link" href="../LICENSE-CONTENT.html">Content license</a></li>
+</ul>
+</div>
+      </nav>
+    </aside>
+
+    <main id="main-content" class="main-column">
+      <article class="doc-card">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="index.html">8: Guidelines</a></li>
+            <li aria-current="page"><span>AI use-case triage helper</span></li>
+          </ol>
+        </nav>
+
+        <div class="page-header">
+          <div class="journey-header">
+            <div class="journey-meta">
+              <span class="step-pill step-pill--guidelines">Step 8 of 9</span>
+              <span class="journey-step-label">Guidelines - Interactive Decision Helper</span>
+            </div>
+            <div class="journey-bar journey-bar--guidelines" role="img" aria-label="Step 8 of 9: Guidelines">
+              <span class="journey-seg is-done" title="Step 1: Problem of practice"></span>
+              <span class="journey-seg is-done" title="Step 2: Cross-functional team"></span>
+              <span class="journey-seg is-done" title="Step 3: AI tool inventory"></span>
+              <span class="journey-seg is-done" title="Step 4: Prioritize use cases"></span>
+              <span class="journey-seg is-done" title="Step 5: Learning agenda"></span>
+              <span class="journey-seg is-done" title="Step 6: Explore solutions"></span>
+              <span class="journey-seg is-done" title="Step 7: Pilot and learn forward"></span>
+              <span class="journey-seg is-current" title="Step 8: Guidelines"></span>
+              <span class="journey-seg" title="Step 9: Adopt"></span>
+            </div>
+          </div>
+          <h1 class="page-title"><mark class="ph">{{DISTRICT_NAME}}</mark> AI Use-Case Triage Helper</h1>
+        </div>
+
+        <div class="doc-content triage-doc-content">
+          <p class="triage-intro">
+            Select your role, task, and data sensitivity to check traffic-light guidance, required human-in-the-loop checks, and a ready-to-copy disclosure statement aligned with the starter kit guidelines. Everything runs locally in your browser - no data is sent anywhere.
+          </p>
+
+          <noscript>
+            <div class="callout callout-warning">
+              <svg class="callout-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <div class="callout-body">
+                <p><strong>JavaScript required for interactive triage:</strong> Enable JavaScript to calculate tailored scenarios, or consult <a href="staff-guidelines.html">Staff Guidelines</a>, <a href="student-guidelines.html">Student Guidelines</a>, and <a href="quick-reference-staff.html">Staff Quick Reference</a> directly. Never enter student PII or protected records into unapproved AI tools.</p>
+              </div>
+            </div>
+          </noscript>
+
+          <section class="triage-presets no-print" aria-labelledby="triage-presets-heading">
+            <div class="triage-presets-header">
+              <h2 id="triage-presets-heading" class="triage-section-label">Quick K-12 Scenario Presets</h2>
+              <button type="button" id="triage-reset-btn" class="btn btn-secondary triage-btn-sm">Reset</button>
+            </div>
+            <div class="triage-preset-row" role="group" aria-label="Common K-12 scenarios">
+              <button type="button" class="triage-preset-btn" data-triage-preset="teacher-lesson" aria-pressed="true">
+                <span class="triage-preset-dot triage-preset-dot--green" aria-hidden="true">G</span>
+                <span>Teacher: Leveled lesson warm-ups</span>
+              </button>
+              <button type="button" class="triage-preset-btn" data-triage-preset="teacher-feedback" aria-pressed="false">
+                <span class="triage-preset-dot triage-preset-dot--yellow" aria-hidden="true">Y</span>
+                <span>Teacher: De-identified essay feedback</span>
+              </button>
+              <button type="button" class="triage-preset-btn" data-triage-preset="staff-iep-pii" aria-pressed="false">
+                <span class="triage-preset-dot triage-preset-dot--red" aria-hidden="true">R</span>
+                <span>Staff: IEP drafting with student records</span>
+              </button>
+              <button type="button" class="triage-preset-btn" data-triage-preset="student-writing" aria-pressed="false">
+                <span class="triage-preset-dot triage-preset-dot--yellow" aria-hidden="true">Y</span>
+                <span>Student: Essay editing feedback</span>
+              </button>
+            </div>
+          </section>
+
+          <form id="triage-form" class="triage-form no-print" aria-label="AI use-case selector">
+            <fieldset class="triage-fieldset">
+              <legend class="triage-legend">1. Select your role</legend>
+              <div class="triage-radio-grid triage-radio-grid--4">
+                <div class="triage-option">
+                  <input type="radio" id="role-teacher" name="triage-role" value="teacher" checked>
+                  <label for="role-teacher">
+                    <span class="triage-option-title">Teacher</span>
+                    <span class="triage-option-desc">Classroom instruction and grading</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="role-staff" name="triage-role" value="staff">
+                  <label for="role-staff">
+                    <span class="triage-option-title">Staff</span>
+                    <span class="triage-option-desc">Support, specialist, or counseling staff</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="role-administrator" name="triage-role" value="administrator">
+                  <label for="role-administrator">
+                    <span class="triage-option-title">Administrator</span>
+                    <span class="triage-option-desc">School or district leadership</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="role-student" name="triage-role" value="student">
+                  <label for="role-student">
+                    <span class="triage-option-title">Student</span>
+                    <span class="triage-option-desc">K-12 classwork and learning</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="triage-fieldset">
+              <legend class="triage-legend">2. Select the task type</legend>
+              <div class="triage-radio-grid triage-radio-grid--tasks">
+                <div class="triage-option">
+                  <input type="radio" id="task-lesson-planning" name="triage-task" value="lesson-planning" checked>
+                  <label for="task-lesson-planning">
+                    <span class="triage-option-title">Lesson planning</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-feedback-grading" name="triage-task" value="feedback-grading">
+                  <label for="task-feedback-grading">
+                    <span class="triage-option-title">Feedback &amp; grading</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-iep-504-drafting" name="triage-task" value="iep-504-drafting">
+                  <label for="task-iep-504-drafting">
+                    <span class="triage-option-title">IEP/504 drafting</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-family-communication" name="triage-task" value="family-communication">
+                  <label for="task-family-communication">
+                    <span class="triage-option-title">Family communication</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-student-brainstorming" name="triage-task" value="student-brainstorming">
+                  <label for="task-student-brainstorming">
+                    <span class="triage-option-title">Student brainstorming</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-research" name="triage-task" value="research">
+                  <label for="task-research">
+                    <span class="triage-option-title">Research</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="task-writing" name="triage-task" value="writing">
+                  <label for="task-writing">
+                    <span class="triage-option-title">Writing</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="triage-fieldset">
+              <legend class="triage-legend">3. Select data sensitivity</legend>
+              <div class="triage-radio-grid triage-radio-grid--3">
+                <div class="triage-option">
+                  <input type="radio" id="sensitivity-none" name="triage-sensitivity" value="none" checked>
+                  <label for="sensitivity-none">
+                    <span class="triage-option-title">No student data</span>
+                    <span class="triage-option-desc">General topics, public standards, or generic templates only</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="sensitivity-de-identified" name="triage-sensitivity" value="de-identified">
+                  <label for="sensitivity-de-identified">
+                    <span class="triage-option-title">De-identified</span>
+                    <span class="triage-option-desc">All names, IDs, and unique identifying cues removed</span>
+                  </label>
+                </div>
+                <div class="triage-option">
+                  <input type="radio" id="sensitivity-pii" name="triage-sensitivity" value="pii">
+                  <label for="sensitivity-pii">
+                    <span class="triage-option-title">Student PII or sensitive records</span>
+                    <span class="triage-option-desc">Names, IDs, grades, IEPs/504s, health, or discipline notes</span>
+                  </label>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+
+          <p id="triage-live-region" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+
+          <section id="triage-result" class="triage-result" aria-labelledby="triage-result-heading">
+            <div class="triage-result-topbar">
+              <h2 id="triage-result-heading" class="triage-result-title">Guidance Summary</h2>
+              <button type="button" id="triage-print-btn" class="btn btn-secondary triage-btn-sm no-print">Print 1-page summary</button>
+            </div>
+
+            <div id="triage-status-banner" class="triage-status triage-status--green" data-tier="green">
+              <div id="triage-status-icon-wrap" class="triage-status-icon-wrap" aria-hidden="true">
+                <svg class="triage-status-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="8.5 12.5 11 15 16 9.5"></polyline></svg>
+              </div>
+              <div class="triage-status-copy">
+                <p id="triage-status-badge" class="triage-status-badge">Green: Approved</p>
+                <p id="triage-status-headline" class="triage-status-headline">Approved for drafting lesson hooks, leveled reading passages, practice sets, and differentiation ideas with no student data.</p>
+              </div>
+            </div>
+
+            <dl class="triage-meta-grid" aria-label="Selected scenario summary">
+              <div class="triage-meta-item">
+                <dt>Role</dt>
+                <dd id="triage-summary-role">Teacher</dd>
+              </div>
+              <div class="triage-meta-item">
+                <dt>Task type</dt>
+                <dd id="triage-summary-task">Lesson planning</dd>
+              </div>
+              <div class="triage-meta-item">
+                <dt>Data sensitivity</dt>
+                <dd id="triage-summary-sensitivity">No student data</dd>
+              </div>
+              <div class="triage-meta-item">
+                <dt>Policy tier / rule</dt>
+                <dd id="triage-summary-permission">Approved (District Tool + Accuracy &amp; Bias Check)</dd>
+              </div>
+              <div class="triage-meta-item triage-meta-item--wide">
+                <dt>Primary kit domain</dt>
+                <dd id="triage-summary-domain">Domain 1: Generative AI</dd>
+              </div>
+            </dl>
+
+            <div class="triage-card">
+              <h3>Policy Rationale</h3>
+              <p id="triage-rationale">As an educator, using a district-approved AI tool with zero student data for instructional planning saves preparation time while keeping student privacy fully protected. Treat every output as a rough first draft and verify content accuracy, grade-level fit, accessibility, and cultural relevance before classroom use.</p>
+            </div>
+
+            <div class="triage-two-col">
+              <div class="triage-card">
+                <h3>Concrete Guardrails</h3>
+                <ul id="triage-guardrails" class="triage-list">
+                  <li>Use a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.</li>
+                  <li>Keep prompts focused on standards, topics, and general instructional goals without entering student details.</li>
+                  <li>Ensure planned lessons preserve student thinking, include off-screen balance, and state the classroom AI permission level (Level 0 to 3) clearly.</li>
+                </ul>
+              </div>
+
+              <div class="triage-card">
+                <h3>Required Human-in-the-Loop Checks</h3>
+                <ol id="triage-hitl" class="triage-list">
+                  <li>Fact-check all content, math solutions, historical claims, and reading levels before putting materials in front of students.</li>
+                  <li>Review materials for bias, cultural relevance, copyright compliance, and accessibility (headings, contrast, alt text, IEP/504 accommodations).</li>
+                  <li>Adapt examples to match your actual students and keep an offline backup ready.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="triage-card triage-disclosure-card">
+              <div class="triage-disclosure-header">
+                <div>
+                  <h3 id="triage-disclosure-heading">Ready-to-copy instructional material attribution note</h3>
+                  <p id="triage-disclosure-hint" class="triage-disclosure-hint">Include in lesson handouts, slides, or syllabus notes to model honest attribution.</p>
+                </div>
+                <button type="button" id="triage-copy-btn" class="btn btn-primary triage-btn-sm no-print">
+                  <svg class="triage-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                  <span data-copy-label>Copy statement</span>
+                </button>
+              </div>
+              <div id="triage-disclosure-text" class="triage-disclosure-box" tabindex="0">Attribution Note: Portions of this instructional material (such as practice examples or leveled reading prompts) were drafted with assistance from a district-approved AI tool ([Tool Name]) and were reviewed, fact-checked, and adapted by the educator.</div>
+              <p id="triage-copy-status" class="triage-copy-status" aria-live="polite" aria-atomic="true"></p>
+            </div>
+
+            <div class="triage-footer-note">
+              <p>
+                <strong>Local contacts &amp; approved tools:</strong> Check <mark class="ph">{{APPROVED_TOOLS_URL}}</mark> before using any AI platform. Questions: <mark class="ph">{{CONTACT_EMAIL}}</mark>. Privacy or data incidents: <mark class="ph">{{PRIVACY_CONTACT_EMAIL}}</mark>. Policy: <mark class="ph">{{BOARD_POLICY_NUMBER}}</mark>.
+              </p>
+              <div class="triage-related no-print">
+                <span class="triage-related-label">Related kit guides:</span>
+                <ul id="triage-related-links" class="triage-related-links">
+                  <li><a href="staff-guidelines.html">Staff Guidelines</a></li>
+                  <li><a href="quick-reference-staff.html">Staff Quick Reference</a></li>
+                  <li><a href="teacher-classroom-checklist.html">Teacher Classroom Checklist</a></li>
+                  <li><a href="sources.html">Research Basis &amp; Sources</a></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <nav class="pager" aria-label="Page pagination">
+          <a class="pager-link pager-link--prev" href="teacher-classroom-checklist.html">
+            <span class="pager-dir">Previous</span>
+            <span class="pager-title">Teacher classroom checklist</span>
+          </a>
+          <a class="pager-link pager-link--next" href="family-faq.html">
+            <span class="pager-dir">Next</span>
+            <span class="pager-title">Family FAQ</span>
+          </a>
+        </nav>
+      </article>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Content: CC BY 4.0. Code: MIT.</p>
+      <div class="footer-links">
+        <a href="../LICENSE">Code License (MIT)</a>
+        <a href="../LICENSE-CONTENT.html">Content License (CC BY 4.0)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/ai-triage-helper.js" defer></script>
+</body>
+</html>

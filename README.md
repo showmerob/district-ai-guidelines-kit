@@ -19,7 +19,7 @@ Follow the nine steps in order, using the readiness, literacy, graduate outcomes
 5. **Learning agenda ([docs/problem-of-practice/learning-agenda.md](docs/problem-of-practice/learning-agenda.md)):** Define learning questions, evidence categories, and pre-agreed success criteria with the [Learning Agenda Template](docs/problem-of-practice/template-learning-agenda.md).
 6. **Explore solutions ([docs/problem-of-practice/explore-solutions.md](docs/problem-of-practice/explore-solutions.md)):** Vet candidate tools against a consistent instructional, accessibility, privacy, and compliance due diligence checklist.
 7. **Pilot and learn forward ([docs/problem-of-practice/learn-forward.md](docs/problem-of-practice/learn-forward.md)):** Run structured, time-bound pilots using the [Structured Pilot Plan Template](docs/problem-of-practice/template-pilot-plan.md) and make explicit scale, pause, or sunset decisions.
-8. **Guidelines ([docs/index.md](docs/index.md)):** Customize [Staff Guidelines](docs/staff-guidelines.md), [Student Guidelines](docs/student-guidelines.md), [Family FAQ](docs/family-faq.md), one-page quick references, and the [K-12 Scope and Sequence](docs/scope-and-sequence.md).
+8. **Guidelines ([docs/index.md](docs/index.md)):** Customize [Staff Guidelines](docs/staff-guidelines.md), [Student Guidelines](docs/student-guidelines.md), [Family FAQ](docs/family-faq.md), one-page quick references, the [K-12 Scope and Sequence](docs/scope-and-sequence.md), and the interactive [AI Use-Case Triage Helper](docs/ai-triage-helper.html).
 9. **Adopt ([docs/policy-adoption-template.md](docs/policy-adoption-template.md)):** Prepare board action with the [Policy Adoption Template](docs/policy-adoption-template.md) and [Board Memo Template](docs/board-memo-template.md), then follow [CUSTOMIZE.md](CUSTOMIZE.md) for stakeholder review and rollout.
 
 - **Readiness track ([docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md)):** Use the CoSN K-12 Gen AI readiness self-assessment and crosswalk across team setup, inventory, vetting, pilots, and adoption.
@@ -163,6 +163,7 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/scope-and-sequence.md](docs/scope-and-sequence.md) | Required K-12 scope and sequence across grade bands K-2, 3-5, 6-8, and 9-12. |
 | [docs/family-faq.md](docs/family-faq.md) | Plain-language FAQ answering common parent and caregiver questions. |
 | [docs/teacher-classroom-checklist.md](docs/teacher-classroom-checklist.md) | Before, during, and after lesson checklist for classroom technology and AI use. |
+| [docs/ai-triage-helper.html](docs/ai-triage-helper.html) | Interactive, zero-dependency AI Use-Case Triage Helper with traffic-light guidance, privacy checks, print summary, and copy-ready disclosure statements. |
 | [docs/policy-adoption-template.md](docs/policy-adoption-template.md) | Model school board policy template for local adaptation and legal review. |
 | [docs/board-memo-template.md](docs/board-memo-template.md) | Short board memo template to accompany a policy or guidelines adoption item. |
 | [docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md) | Readiness support: summary, crosswalk, self-assessment worksheet, and sources for CoSN/CGCS K-12 Gen AI Readiness. |
