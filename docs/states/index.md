@@ -167,3 +167,4 @@ Every state page maps five alignment categories from Learning Commons ELA and So
 
 - **Sources and attribution:** See [State Alignment Sources and Attribution](sources.md) for full credits covering Learning Commons (CC BY 4.0), K-12 AI Policy Tracker, and the CSTA and IACE K-12 Computer Science Standards Comparison Report.
 - **Refreshing the dataset:** See [How to Refresh State Alignment Data](README-data.md) for instructions on downloading Learning Commons open JSONL exports and regenerating these pages.
+- **Companion reference:** For monthly archive snapshots and side-by-side state comparisons of statewide AI policy, see the [50-state K-12 research dashboard](https://showmerob.com/research/) (AI Policy & Governance topic). The December 2026 archive records 38 states with published statewide guidance.

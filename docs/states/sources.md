@@ -24,11 +24,19 @@ This page lists the public datasets, reports, and official state agency sources 
 - **Official state education agency pages:** Linked individually on each jurisdiction's page in [State Alignment](index.md).
 - **Verification note:** Computer science standards adoption years shown in this section come from public summaries and should be verified directly at each linked state education agency source. Where an adoption year could not be confirmed, the kit displays `"year not confirmed"`.
 
+### 4. 50-State K-12 Research Dashboard (Companion Reference)
+
+- **Dashboard:** [https://showmerob.com/research/](https://showmerob.com/research/)
+- **Topic:** AI Policy & Governance, one of nine tracked K-12 policy topics covering the 50 states, with Washington, D.C. listed separately.
+- **December 2026 archive:** 38 states with published statewide guidance.
+- **Use:** A companion reference for monthly archive snapshots, side-by-side state comparisons, and links to primary state sources. Each snapshot shows what the research recorded at the time, so verify current rules against the linked original sources.
+
 ## Copyright and Independence Notice
 
 - State academic standards statements quoted as short examples (up to three per category per state) are included under the **CC BY 4.0** license provided by Learning Commons Knowledge Graph, with full per-framework attribution reproduced on each state page. Full state standards documents are not copied into this repository; every framework and example links to its official CASE URI or state education agency source.
 - AI guidance data is attributed to the **K-12 AI Policy Tracker (`k12aipolicy.org`)**.
 - Computer science standards entries link to official state education agency publications and are cross-checked against the **CSTA and IACE K-12 Computer Science Standards Comparison Report**.
+- The **50-state K-12 research dashboard** is linked as a companion reference for statewide AI policy.
 - This starter kit is an independent open-source resource and is not affiliated with, sponsored by, or endorsed by Learning Commons, K-12 AI Policy Tracker, CSTA, IACE, or any state education agency.
 
 [Back to State Alignment](index.md) | [How to Refresh State Alignment Data](README-data.md)

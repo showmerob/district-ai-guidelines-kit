@@ -24,6 +24,7 @@ Follow the nine steps in order, using the readiness, literacy, graduate outcomes
 - **Literacy track ([docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md)):** Pair tool vetting, K-12 instruction, and family outreach with Common Sense Media AI literacy lessons, family guides, and independent risk reviews.
 - **Graduate outcomes anchor ([docs/iste-ai-ready-graduate/index.md](docs/iste-ai-ready-graduate/index.md)):** Define what the district is aiming for when writing guidelines and a K-12 scope and sequence, anchored in the six student roles of the ISTE+ASCD Profile of an AI-Ready Graduate.
 - **State alignment ([docs/states/index.md](docs/states/index.md)):** Look up your state (all 50 states and DC) to see current K-12 AI guidance or law, official state computer science standards, and related Learning Commons ELA and Social Studies standards mapped to sections of this kit.
+- **50-state K-12 research dashboard ([showmerob.com/research](https://showmerob.com/research/)):** For a companion view of statewide K-12 AI policy, see the AI Policy & Governance topic on the dashboard, which tracks nine K-12 policy topics across the 50 states, with Washington, D.C. listed separately. The December 2026 archive records 38 states with published statewide guidance.
 - **Using this kit with AI assistants ([docs/using-with-ai-tools.md](docs/using-with-ai-tools.md)):** Step-by-step privacy safeguards, setup instructions for common AI assistants (Google Gemini, ChatGPT, Claude, and Microsoft Copilot), and ready-to-paste starter prompts for drafting, adapting, summarizing, and checking kit documents with human review.
 
 <details>
@@ -166,9 +167,9 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/iste-ai-ready-graduate/index.md](docs/iste-ai-ready-graduate/index.md) | Graduate outcomes anchor: overview, visuals, and district guidance for the ISTE+ASCD Profile of an AI-Ready Graduate. |
 | [docs/iste-ai-ready-graduate/crosswalk.md](docs/iste-ai-ready-graduate/crosswalk.md) | Crosswalk mapping the six graduate roles to student guidelines, K-12 scope and sequence, literacy resources, and learning agenda. |
 | [docs/iste-ai-ready-graduate/sources.md](docs/iste-ai-ready-graduate/sources.md) | Official ISTE+ASCD and Britebound links, copyright notice, and naming note. |
-| [docs/states/index.md](docs/states/index.md) | State alignment index for all 50 states and DC, including tile grid map, summary counts, and sortable jurisdiction table. |
+| [docs/states/index.md](docs/states/index.md) | State alignment index for all 50 states and DC, including tile grid map, summary counts, and sortable jurisdiction table. For a companion view of statewide AI policy, see the [50-state K-12 research dashboard](https://showmerob.com/research/) (AI Policy & Governance topic). |
 | [docs/states/README-data.md](docs/states/README-data.md) | Maintainer guide for refreshing Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker, and CS standards data. |
-| [docs/states/sources.md](docs/states/sources.md) | State alignment sources and attribution for Learning Commons, K-12 AI Policy Tracker, and CSTA/IACE comparison report. |
+| [docs/states/sources.md](docs/states/sources.md) | State alignment sources and attribution for Learning Commons, K-12 AI Policy Tracker, CSTA/IACE comparison report, and the 50-state K-12 research dashboard. |
 
 ## Quick Start for a District
 
