@@ -11,7 +11,7 @@ Use this practical checklist when planning, teaching, and reflecting on any less
 
 ### Learning Purpose
 - [ ] **Purpose first:** I can state in one sentence how this tool supports today's learning objective better than an offline option.
-- [ ] **Student thinking protected:** The tool supports student thinking, practice, or creation rather than doing the core cognitive work for them.
+- [ ] **Student thinking protected:** The tool supports student thinking, practice, or creation rather than doing the core cognitive work for them (avoiding the cognitive-offloading crutch shown in [Bastani et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) and [Fan et al., 2025](https://arxiv.org/abs/2412.09315)).
 - [ ] **Screen balance:** The lesson includes clear off-screen moments (discussion, paper notes, hands-on work, or movement).
 
 ### Privacy and Approval
@@ -47,7 +47,7 @@ Use this practical checklist when planning, teaching, and reflecting on any less
 
 - [ ] **Check real understanding:** Review student work (drafts, exit tickets, discussions, or finished products) to confirm what students actually learned, not just what a tool generated.
 - [ ] **Honor disclosure:** When AI was permitted, confirm students included their brief AI disclosure note.
-- [ ] **Handle integrity concerns fairly:** If work looks inconsistent with a student's usual skill, check revision history and talk with the student about their process. Do not rely on an AI detector score alone.
+- [ ] **Handle integrity concerns fairly:** If work looks inconsistent with a student's usual skill, check revision history and talk with the student about their process. Do not rely on an AI detector score alone ([Liang et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/)).
 - [ ] **Protect student data:** Close or delete temporary prompts/files containing classroom samples if they are no longer needed, and keep student records only in district systems.
 - [ ] **Quick reflection:** Ask two questions for next time:
   1. Did this tool genuinely improve student learning or access?
@@ -59,4 +59,4 @@ Use this practical checklist when planning, teaching, and reflecting on any less
 
 - Need a new tool reviewed before using it? Email {{PRIVACY_CONTACT_EMAIL}}.
 - Need instructional coaching or lesson ideas? Email {{CONTACT_EMAIL}}.
-- Need full guidelines? See [Staff Guidelines](staff-guidelines.md) and [Staff Quick Reference](quick-reference-staff.md).
+- Need full guidelines? See [Staff Guidelines](staff-guidelines.md), [Staff Quick Reference](quick-reference-staff.md), and [Research Basis and Sources](sources.md).

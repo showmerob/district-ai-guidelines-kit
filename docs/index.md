@@ -6,6 +6,8 @@
 
 This guide introduces the {{DISTRICT_SHORT_NAME}} technology and AI guidelines kit, explains the principles behind it, and shows how each document fits together.
 
+> **About this compilation:** This toolkit is a practical compilation of existing research, standards, and K-12 practitioner guidance, translated into repeatable school workflows. It is not original empirical research and is not legal advice. For the studies, advisories, and standards behind these expectations, see [Research Basis and Sources](sources.md).
+
 ## At a Glance: The Five Technology Domains
 
 <img src="../assets/five-domains.svg" alt="Five color-coded technology domains and their core guiding questions: 1 Generative AI (purple), Does this AI tool support learning without replacing student thinking?; 2 Devices and Screen Time (teal), Is screen use intentional, balanced, and healthy?; 3 Data Privacy and Security (blue), Is student and staff information protected?; 4 Digital Citizenship (orange), Are we acting respectfully, safely, and responsibly online?; 5 Assessment Integrity (rose), Does submitted work accurately show what the student knows and can do?">
@@ -74,6 +76,7 @@ These guidelines do not try to predict every future tool. Instead, they set stea
 - **Quick-reference cards:** One-page summaries for [Staff](quick-reference-staff.md), [Students](quick-reference-students.md), and [Families](quick-reference-families.md) make day-to-day expectations easy to print and post.
 - **Instructional tools:** [K-12 Scope and Sequence](scope-and-sequence.md) defines what students learn in each grade band, and the [Teacher Classroom Checklist](teacher-classroom-checklist.md) supports lesson planning.
 - **Family communication:** [Family and Parent FAQ](family-faq.md) answers common questions in plain language.
+- **Research basis and sources:** [Research Basis and Sources](sources.md) documents the peer-reviewed learning science, youth well-being advisories, privacy rules, and education frameworks behind these workflows.
 - **Readiness and literacy supports:** [CoSN and CGCS K-12 Gen AI Readiness Reference](cosn-ai-readiness/index.md) provides a district readiness baseline and crosswalk, and [Common Sense Media AI Guidance Reference](common-sense-media-ai/index.md) connects your kit to K-12 AI literacy lessons, family guides, and independent risk assessments.
 - **Graduate outcomes anchor:** [ISTE+ASCD Profile of an AI-Ready Graduate Reference](iste-ai-ready-graduate/index.md) anchors these guidelines and the K-12 progression in six higher-order student roles, paired with a [Kit Crosswalk](iste-ai-ready-graduate/crosswalk.md) and official sources.
 - **State alignment:** [State Alignment: All 50 States and DC](states/index.md) connects each jurisdiction's K-12 AI guidance or policy, state computer science standards, and Learning Commons ELA and Social Studies standards to the guides in this kit.

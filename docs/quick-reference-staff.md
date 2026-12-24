@@ -35,7 +35,7 @@ Before using any app, extension, or AI tool with students, confirm all four:
 ## If Something Goes Wrong
 
 - **Accidental data exposure or security issue:** Stop using the tool and notify {{PRIVACY_CONTACT_EMAIL}} right away.
-- **Suspected student AI misuse:** Review revision history and talk with the student about their process first. Do not rely on AI detector percentages alone. Follow {{STUDENT_HANDBOOK_POLICY}}.
+- **Suspected student AI misuse:** Review revision history and talk with the student about their process first. Do not rely on AI detector percentages alone ([Liang et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/)). Follow {{STUDENT_HANDBOOK_POLICY}}.
 - **New tool request:** Submit to {{PRIVACY_CONTACT_EMAIL}} before classroom use.
 
-Full guide: `docs/staff-guidelines.md` | Policy: {{BOARD_POLICY_NUMBER}}
+Full guide: [Staff Guidelines](staff-guidelines.md) | Research basis: [Sources](sources.md) (U.S. Dept. of Ed OET, UNESCO, APA, CoSN, ISTE) | Policy: {{BOARD_POLICY_NUMBER}}

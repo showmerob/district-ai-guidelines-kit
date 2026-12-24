@@ -8,7 +8,7 @@
 
 Responsible technology and AI use is a taught skill, not something students pick up automatically. This required K-12 scope and sequence defines what every {{DISTRICT_SHORT_NAME}} student should know and be able to do across four grade bands (K-2, 3-5, 6-8, and 9-12) and all five technology domains.
 
-Schools integrate these outcomes into library media lessons, advisory or homeroom periods, English language arts, social studies, science, mathematics, and computer science so every student receives instruction each year. To see how this K-12 progression supports higher-order student capabilities, review the graduate outcomes anchor in [ISTE+ASCD Profile of an AI-Ready Graduate](iste-ai-ready-graduate/index.md).
+Schools integrate these outcomes into library media lessons, advisory or homeroom periods, English language arts, social studies, science, mathematics, and computer science so every student receives instruction each year. To see how this K-12 progression supports higher-order student capabilities, review the graduate outcomes anchor in [ISTE+ASCD Profile of an AI-Ready Graduate](iste-ai-ready-graduate/index.md) and [ISTE Standards for Students](https://iste.org/standards/students). Developmental guardrails and instructional expectations draw on [UNESCO (2023)](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research), the [APA Health Advisory on AI and Adolescent Well-Being (2025)](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being), [Common Sense Media K-12 AI literacy resources](common-sense-media-ai/index.md), and peer-reviewed learning science on cognitive offloading ([Bastani et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/); [Fan et al., 2025](https://arxiv.org/abs/2412.09315)). See [Research Basis and Sources](sources.md) for full references.
 
 ## At a Glance: K-12 Progression by Grade Band
 
@@ -48,8 +48,8 @@ flowchart LR
 | :--- | :--- | :--- |
 | **K-2** | Computers follow instructions made by people; computers do not have real feelings, minds, or personal experiences. | Identify everyday examples of tools that use automation or voice assistants; explain that people make choices and computers are tools. |
 | **3-5** | Generative AI creates text or images by finding patterns in large collections of data; AI can make mistakes and sound confident even when wrong. | Compare an AI-generated answer shown by a teacher with a trusted book or reference site; spot at least one mistake or missing detail. |
-| **6-8** | How prompts shape AI outputs; why AI reflects gaps or biases in training data; how AI-generated images, audio, and video can look real even when fabricated. | Follow teacher AI permission rules; verify AI claims against two reliable sources; identify common signs of bias, hallucination, or synthetic media. |
-| **9-12** | Core capabilities and limits of generative AI across disciplines; environmental, copyright, labor, and civic impacts of AI; why human accountability matters. | Write clear prompts when permitted; critically audit AI outputs for factual errors, fabricated citations, and bias; explain when NOT to use AI for a task. |
+| **6-8** | How prompts shape AI outputs; why AI reflects gaps or biases in training data; why AI chatbots simulate conversation rather than real human friendship or counseling; how AI-generated images, audio, and video can look real even when fabricated. | Follow teacher AI permission rules; verify AI claims against two reliable sources; identify common signs of bias, hallucination, persuasive design, or synthetic media. |
+| **9-12** | Core capabilities and limits of generative AI across disciplines; how unconstrained AI shortcuts ("cognitive offloading") weaken unassisted skill retention; environmental, copyright, labor, and civic impacts of AI; why human accountability matters. | Write clear prompts when permitted; critically audit AI outputs for factual errors, fabricated citations, and bias; explain when NOT to use AI for a task. |
 
 ---
 
@@ -92,8 +92,8 @@ flowchart LR
 | :--- | :--- | :--- |
 | **K-2** | Honest work means trying yourself so your brain can grow; asking for help is good, copying someone else's work is not. | Produce original drawings, sentences, and math attempts; tell the teacher honestly when they need help. |
 | **3-5** | Copying text from a website or computer without putting it in your own words is plagiarism; teachers need to see your real thinking to help you. | Paraphrase short research notes in their own words; name the book, website, or tool that helped with a project. |
-| **6-8** | How to read assignment-level AI permission labels; why keeping drafts matters; what honest AI disclosure looks like. | Check AI rules before starting work; keep revision history in school documents; write a brief, accurate disclosure note when AI use is permitted. |
-| **9-12** | Academic integrity standards for high school, college, and workplace settings; how to document process and defend reasoning. | Follow course-specific citation and AI disclosure formats; explain and defend written or coded work orally; choose learning over shortcuts even on unmonitored tasks. |
+| **6-8** | How to read assignment-level AI permission labels; why keeping drafts and monitoring one's own thinking matter; what honest AI disclosure looks like. | Check AI rules before starting work; keep revision history in school documents; write a brief, accurate disclosure note when AI use is permitted. |
+| **9-12** | Academic integrity standards for high school, college, and workplace settings; how cognitive offloading affects independent mastery; how to document process and defend reasoning. | Follow course-specific citation and AI disclosure formats; explain and defend written or coded work orally; choose learning over shortcuts even on unmonitored tasks. |
 
 ---
 

@@ -47,6 +47,7 @@ const JOURNEY_MAP = {
   "docs/quick-reference-staff.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/quick-reference-students.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/quick-reference-families.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
+  "docs/sources.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/policy-adoption-template.md": { steps: [9], pill: "Step 9 of 9", tone: "guidelines" },
   "docs/board-memo-template.md": { steps: [9], pill: "Step 9 of 9", tone: "guidelines" },
   "CUSTOMIZE.md": { steps: [9], pill: "Step 9 of 9", tone: "guidelines" }
@@ -259,7 +260,8 @@ function buildNavGroups(printableLinks) {
             { label: "Student quick reference", href: "docs/quick-reference-students.html" },
             { label: "Family quick reference", href: "docs/quick-reference-families.html" }
           ]
-        }
+        },
+        { label: "Research basis and sources", href: "docs/sources.html" }
       ]
     },
     {
@@ -353,6 +355,7 @@ const PAGER_ORDER = [
   { href: "docs/quick-reference-staff.html", label: "Staff quick reference" },
   { href: "docs/quick-reference-students.html", label: "Student quick reference" },
   { href: "docs/quick-reference-families.html", label: "Family quick reference" },
+  { href: "docs/sources.html", label: "Research basis and sources" },
   { href: "docs/policy-adoption-template.html", label: "Policy adoption template" },
   { href: "docs/board-memo-template.html", label: "Board memo template" },
   { href: "CUSTOMIZE.html", label: "Customize this starter kit" },

@@ -2107,11 +2107,13 @@ th[aria-sort="descending"] .table-sort-icon {
     margin: 0.6in;
   }
 
+  html,
   body {
     background: #FFFFFF !important;
     color: #000000 !important;
-    font-size: 11pt;
+    font-size: 10.5pt;
     line-height: 1.45;
+    overflow: visible !important;
   }
 
   .skip-link,
@@ -2125,31 +2127,66 @@ th[aria-sort="descending"] .table-sort-icon {
   .printable-card-panel,
   .pager,
   .site-footer,
-  .heading-anchor {
+  .heading-anchor,
+  .state-table-controls,
+  .state-filter-input,
+  .table-sort-icon,
+  .hero-actions,
+  .printable-links,
+  .btn,
+  .copy-btn,
+  .no-print,
+  [data-print],
+  input[type="search"],
+  button:not(.table-sort-btn) {
     display: none !important;
   }
 
-  .site-shell {
+  .table-sort-btn {
+    color: #000000 !important;
+    font-weight: 700 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+
+  .site-shell,
+  .home-main {
     display: block !important;
     padding: 0 !important;
+    margin: 0 !important;
     max-width: none !important;
   }
 
-  .doc-card {
+  .doc-card,
+  .hero {
     border: 0 !important;
     box-shadow: none !important;
     padding: 0 !important;
     background: #FFFFFF !important;
   }
 
-  .doc-content {
+  .doc-content,
+  .doc-content--states,
+  .doc-content--states > p,
+  .doc-content--states > ul,
+  .doc-content--states > ol,
+  .doc-content--states > blockquote,
+  .doc-content--states > .callout,
+  .doc-content--states > h2,
+  .doc-content--states > h3,
+  .doc-content--states > h4,
+  .hero-promise,
+  .section-intro {
     max-width: none !important;
   }
 
   h1,
   h2,
   h3,
-  h4 {
+  h4,
+  h5,
+  h6 {
     color: #000000 !important;
     break-after: avoid;
     page-break-after: avoid;
@@ -2158,8 +2195,22 @@ th[aria-sort="descending"] .table-sort-icon {
   p,
   li,
   td,
-  th {
+  th,
+  figcaption,
+  .hero-promise,
+  .section-intro,
+  .step-card p,
+  .track-card p,
+  .domain-chip p,
+  .printable-item p,
+  .adapt-step p {
     color: #000000 !important;
+  }
+
+  p,
+  li {
+    orphans: 3;
+    widows: 3;
   }
 
   a {
@@ -2175,7 +2226,10 @@ th[aria-sort="descending"] .table-sort-icon {
     display: none !important;
   }
 
-  .step-pill {
+  .step-pill,
+  .hero-eyebrow,
+  .track-badge,
+  .state-badge {
     background: #FFFFFF !important;
     color: #000000 !important;
     border: 1px solid #000000 !important;
@@ -2187,36 +2241,114 @@ th[aria-sort="descending"] .table-sort-icon {
     border: 1px dashed #333333 !important;
   }
 
+  .card,
   .callout,
-  .doc-content blockquote {
+  .note,
+  .role-card,
+  .checklist,
+  .step-card,
+  .track-card,
+  .domain-chip,
+  .printable-item,
+  .adapt-step,
+  .credits-card,
+  .visual-card,
+  .independence-note,
+  .task-list-item,
+  blockquote,
+  pre,
+  figure,
+  .mermaid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .callout,
+  .doc-content blockquote,
+  .independence-note {
     background: #FFFFFF !important;
     border: 1px solid #333333 !important;
     border-left: 4px solid #000000 !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .step-card,
+  .track-card,
+  .domain-chip,
+  .printable-item,
+  .adapt-step,
+  .credits-card,
+  .visual-card {
+    background: #FFFFFF !important;
+    border: 1px solid #333333 !important;
+    box-shadow: none !important;
   }
 
   .callout-icon {
     color: #000000 !important;
   }
 
-  .table-wrap {
+  pre {
+    background: #FFFFFF !important;
+    border: 1px solid #333333 !important;
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+    overflow: visible !important;
+  }
+
+  code {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border-color: #666666 !important;
+  }
+
+  .table-wrap,
+  .state-map-wrap,
+  .diagram-canvas {
     overflow: visible !important;
     border: 0 !important;
     box-shadow: none !important;
+    background: #FFFFFF !important;
   }
 
+  table,
   .table-wrap table {
     min-width: 0 !important;
     width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9.5pt !important;
+    line-height: 1.35 !important;
     border: 1px solid #000000 !important;
   }
 
+  thead {
+    display: table-header-group;
+  }
+
+  tfoot {
+    display: table-footer-group;
+  }
+
+  tr,
+  td,
+  th {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
   .table-wrap thead th,
-  .table-wrap tbody td {
+  .table-wrap tbody td,
+  table th,
+  table td {
     background: #FFFFFF !important;
     border: 1px solid #333333 !important;
-    padding: 0.4rem 0.5rem !important;
+    padding: 0.38rem 0.5rem !important;
+  }
+
+  .table-wrap thead th,
+  table th {
+    font-weight: 700 !important;
+    border-bottom: 2px solid #000000 !important;
   }
 
   body.worksheet td.fill-cell,
@@ -2232,7 +2364,5 @@ th[aria-sort="descending"] .table-sort-icon {
   figure.diagram {
     border: 1px solid #333333 !important;
     box-shadow: none !important;
-    break-inside: avoid;
-    page-break-inside: avoid;
   }
 }

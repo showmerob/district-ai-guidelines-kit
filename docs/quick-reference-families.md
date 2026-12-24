@@ -9,9 +9,9 @@ In {{DISTRICT_SHORT_NAME}}, **learning purpose comes before technology**. Teache
 
 ## What You Can Expect from Our Schools
 
-- **Age-appropriate AI rules:** Elementary students (K to 5) do not create personal AI accounts; any classroom AI exposure is teacher-led. Middle and high school students (6 to 12) use only district-approved AI tools when a teacher specifically permits them.
-- **Privacy protection:** Every required digital or AI tool is reviewed for student data privacy (FERPA, COPPA, CIPA) before classroom use. Student personal information is never entered into unapproved AI chatbots.
-- **Human educators stay in charge:** Teachers, not AI tools, remain responsible for teaching, grading, student support, and official communications.
+- **Age-appropriate AI rules:** Elementary students (K to 5) do not create personal AI accounts; any classroom AI exposure is teacher-led. Middle and high school students (6 to 12) use only district-approved AI tools when a teacher specifically permits them, and AI is never used as a human friend or counselor ([APA, 2025](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being); [Common Sense Media](https://www.commonsensemedia.org/articles/ai-chatbots-and-your-child-age-and-stage-guidance)).
+- **Privacy protection:** Every required digital or AI tool is reviewed for student data privacy ([FERPA](https://studentprivacy.ed.gov/), [COPPA](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312), CIPA) before classroom use. Student personal information is never entered into unapproved AI chatbots.
+- **Human educators stay in charge:** Teachers, not AI tools, remain responsible for teaching, grading, student support, and official communications ([U.S. Dept. of Education OET, 2023](https://eric.ed.gov/?id=ED631097)).
 - **Clear classroom expectations:** Teachers tell students upfront whether AI is allowed on an assignment and teach students how to check facts and credit sources.
 - **Balanced screen time:** Schools pair purposeful device use with regular off-screen learning and clear phone rules.
 
@@ -27,4 +27,4 @@ In {{DISTRICT_SHORT_NAME}}, **learning purpose comes before technology**. Teache
 
 - **Classroom assignments or screen use:** Contact your child's teacher or school principal.
 - **Approved tools or student data privacy:** Check {{APPROVED_TOOLS_URL}} or email {{PRIVACY_CONTACT_EMAIL}}.
-- **General guideline questions:** Email {{CONTACT_EMAIL}} or read the full Family FAQ (`docs/family-faq.md`).
+- **General guideline questions:** Email {{CONTACT_EMAIL}}, read the full [Family FAQ](family-faq.md), or review the [Research Basis and Sources](sources.md).

@@ -7,7 +7,7 @@ This page lists the source material that informed the problem-of-practice front-
 - **Education First:** [https://www.education-first.com/](https://www.education-first.com/)  
   Education strategy and policy consulting firm supporting school systems and education leaders.
 - **A Leader's Guide to AI Integration: Exploring AI in Teaching and Learning (2025, AIxCoherence Framework):** [https://www.education-first.com/wp-content/uploads/2025/10/A-Leaders-Guide-To-AI-Integration.-Exploring-AI-in-Teaching-and-Learning.pdf](https://www.education-first.com/wp-content/uploads/2025/10/A-Leaders-Guide-To-AI-Integration.-Exploring-AI-in-Teaching-and-Learning.pdf)  
-  Leadership guide presenting the three-phase AIxCoherence approach (Frame the Problem, Explore AI Solutions, Learn Forward), cross-functional team practices, AI tool inventory and use case prioritization protocols, learning agenda design, vendor due diligence, structured pilot models, and district examples (including United Charter High Schools, Wichita Public Schools, DSST Public Schools in Denver, and Boston Public Schools).
+  Leadership guide presenting the three-phase AIxCoherence approach (Frame the Problem, Explore AI Solutions, Learn Forward), cross-functional team practices, AI tool inventory and use case prioritization protocols, learning agenda design, vendor due diligence, structured pilot models, and district examples from K-12 public school districts and charter networks.
 
 ## Copyright and Independence Notice
 

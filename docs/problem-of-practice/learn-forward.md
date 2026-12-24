@@ -45,7 +45,7 @@ Districts can use one approach or combine approaches across the school year.
 A small, representative set of schools across grade bands serves as a structured incubator for the district's priority use cases. Participating schools receive dedicated coaching, technical support, and clear documentation expectations, then share practical findings with the rest of the district.
 
 - **Best fit when:** You want to test how an AI practice plays out across whole school schedules, departments, and leadership routines before expanding district-wide.
-- **Cited example:** As described in Education First's guide, Wichita Public Schools designated a middle school as part of its innovation zone for AI exploration so the district could study implementation closely in a real school setting and apply those lessons more broadly.
+- **Cited example:** As described in Education First's guide, several participating districts have designated a single middle or high school as an innovation zone for AI exploration so the district can study implementation closely in a real school setting and apply those lessons more broadly.
 
 ### 2. District-Led Design Sprints
 Instead of only testing off-the-shelf vendor software, districts bring educators, instructional leaders, and partners together for a focused sprint to map a priority problem and build lightweight prototype tools or workflows tailored to local needs.

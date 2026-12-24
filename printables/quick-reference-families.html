@@ -79,15 +79,32 @@
     }
 
     @media print {
+      html,
       body {
-        background: #FFFFFF;
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        overflow: visible !important;
       }
       .page {
         width: 100%;
-        min-height: 10.2in;
+        min-height: 10.1in;
         padding: 0;
+        box-shadow: none;
+        border-radius: 0;
         display: flex;
         flex-direction: column;
+      }
+      .no-print,
+      button {
+        display: none !important;
+      }
+      h1, h2, h3, h4, .section-title {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .card-header, .approach-box, .band-card, .expect-card, .home-item, .contact-strip, .card-footer {
+        break-inside: avoid;
+        page-break-inside: avoid;
       }
     }
 

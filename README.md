@@ -4,6 +4,8 @@ An open-source, district-neutral set of K-12 technology and AI guidelines, quick
 
 Any K-12 school district can copy, adapt, and publish these files without starting from a blank page. All documents are plain Markdown with no build step and no external dependencies.
 
+> **About this compilation:** This toolkit is a practical compilation of existing research, standards, and K-12 practitioner guidance, translated into repeatable school workflows. It is not original empirical research and is not legal advice. See [Research Basis and Sources](docs/sources.md) for the peer-reviewed studies, health advisories, and national/international frameworks that ground the guidelines.
+
 ## How to Use This Kit
 
 <img src="assets/roadmap.svg" alt="Nine-step roadmap for using the District AI Guidelines Starter Kit. Phase 1, Frame the problem, covers steps 1 through 5: Problem of practice (Should we? Could we? Then how.), Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2, Explore, covers step 6: Explore solutions with consistent vendor due diligence. Phase 3, Learn forward, covers step 7: Pilot and learn forward to decide whether to scale, pause, or sunset. Phase 4, Guardrails and adoption, covers steps 8 and 9: Guidelines (staff, students, families, and scope and sequence) and Adopt (board policy, board memo, training, and rollout). Two supporting tracks run beneath the steps: a Readiness track using CoSN K-12 Gen AI readiness tools tied to steps 2, 3, and 6 through 9, and a Literacy track using Common Sense Media AI literacy lessons, family guides, and risk reviews tied to steps 6, 8, and 9.">
@@ -151,6 +153,7 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/problem-of-practice/template-pilot-plan.md](docs/problem-of-practice/template-pilot-plan.md) | Fillable structured pilot plan template ending in a scale, pause, or sunset decision. |
 | [docs/problem-of-practice/sources.md](docs/problem-of-practice/sources.md) | Education First attribution, guide links, and copyright notice. |
 | [docs/index.md](docs/index.md) | Kit overview, design principles, and how the documents fit together. |
+| [docs/sources.md](docs/sources.md) | Research basis and verified sources grounding the student, staff, and family guidelines. |
 | [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) | Guide to using this kit with AI assistants (Gemini, ChatGPT, Claude, Copilot): privacy cautions, setup steps, and starter prompts. |
 | [docs/staff-guidelines.md](docs/staff-guidelines.md) | Full staff guidelines organized by the five technology domains. |
 | [docs/student-guidelines.md](docs/student-guidelines.md) | Full student guidelines in plain language with grade-band notes. |

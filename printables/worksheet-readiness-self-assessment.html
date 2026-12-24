@@ -74,14 +74,19 @@
     }
 
     @media print {
+      html,
       body {
-        background: #FFFFFF;
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        overflow: visible !important;
       }
       .sheet-page {
         width: 100%;
-        min-height: 10.2in;
+        min-height: 10.1in;
         height: auto;
         padding: 0;
+        box-shadow: none;
+        border-radius: 0;
         display: flex;
         flex-direction: column;
         page-break-after: always;
@@ -90,6 +95,29 @@
       .sheet-page:last-child {
         page-break-after: auto;
         break-after: auto;
+      }
+      .no-print,
+      button {
+        display: none !important;
+      }
+      h1, h2, h3, h4, .section-head, .section-title {
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .ws-section, .card-header, .cont-header, .meta-bar, .intro-note, .ruled-box, .sub-prompt-card, .decision-box, .card-footer {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      thead {
+        display: table-header-group;
+      }
+      tr, td, th {
+        break-inside: avoid;
+        page-break-inside: avoid;
       }
     }
 

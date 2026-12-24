@@ -10,7 +10,7 @@
 
 Technology in {{DISTRICT_SHORT_NAME}} exists to support student learning, equity, and effective school operations. Every technology choice starts with a clear instructional or operational purpose. Purpose comes first; the tool comes second.
 
-Staff remain accountable for every instructional decision, student grade, evaluation, and family communication, regardless of what digital tools assist in the process.
+Staff remain accountable for every instructional decision, student grade, evaluation, and family communication, regardless of what digital tools assist in the process. This human-in-the-loop commitment reflects guidance from the [U.S. Department of Education Office of Educational Technology (2023)](https://eric.ed.gov/?id=ED631097) and [UNESCO (2023)](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research). For the full research grounding behind these workflows, see [Research Basis and Sources](sources.md).
 
 ## Quick Overview by Domain
 
@@ -26,13 +26,13 @@ Staff remain accountable for every instructional decision, student grade, evalua
 
 ## Domain 1: Generative AI
 
-Generative AI tools create text, images, audio, code, or summaries based on prompts. They can help teachers plan, differentiate, and draft routine materials, but they also make factual mistakes ("hallucinations"), reflect bias in training data, and can shortcut student learning if used without clear guardrails.
+Generative AI tools create text, images, audio, code, or summaries based on prompts. They can help teachers plan, differentiate, and draft routine materials, but they also make factual mistakes ("hallucinations"), reflect bias in training data, and can shortcut student learning if used without clear guardrails. In a randomized high school field study, [Bastani et al. (2025, PNAS)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) found that students who used unconstrained generative AI during practice performed 17% worse on subsequent unassisted exams than peers without AI, whereas pedagogically guarded support preserved learning.
 
 ### Expectations
-- Use only generative AI platforms listed on {{APPROVED_TOOLS_URL}} for district work or student activities.
-- Respect age and grade-band rules. Do not ask students to create personal accounts on external AI platforms or bypass age restrictions.
+- Use only generative AI platforms listed on {{APPROVED_TOOLS_URL}} for district work or student activities, vetted against operational, privacy, and academic criteria (see [CoSN K-12 GenAI Readiness](cosn-ai-readiness/index.md)).
+- Respect age and grade-band rules grounded in [UNESCO (2023)](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research), the [APA Health Advisory on AI and Adolescent Well-Being (2025)](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being), and [Common Sense Media age guidance](https://www.commonsensemedia.org/articles/ai-chatbots-and-your-child-age-and-stage-guidance). Do not ask students to create personal accounts on external AI platforms or bypass age restrictions, and never use AI chatbots as substitutes for human counseling or mental health support.
 - Treat AI output as a rough first draft. Read, fact-check, and adapt every output before sharing it with students, families, or colleagues.
-- Keep human judgment at the center of grading, IEP and 504 decisions, behavior documentation, and personnel evaluations.
+- Keep human judgment at the center of grading, IEP and 504 decisions, behavior documentation, and personnel evaluations, consistent with [U.S. Department of Education OET (2023)](https://eric.ed.gov/?id=ED631097) human-in-the-loop recommendations.
 - Be transparent with students and families when AI assisted in creating instructional materials or translations, and verify translations for accuracy before sending sensitive family notices.
 
 ### Examples of Good Practice
@@ -51,7 +51,7 @@ Generative AI tools create text, images, audio, code, or summaries based on prom
 
 ## Domain 2: Devices and Screen Time
 
-School devices expand access to resources, collaboration, and assistive technology, but unfocused screen time can reduce attention, physical movement, and face-to-face communication.
+School devices expand access to resources, collaboration, and assistive technology, but unfocused screen time can reduce attention, physical movement, sleep quality, and face-to-face communication ([APA Health Advisory on Social Media Use in Adolescence, 2023](https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use)).
 
 ### Expectations
 - Plan device use around specific instructional tasks rather than default screen time.
@@ -74,7 +74,7 @@ School devices expand access to resources, collaboration, and assistive technolo
 
 ## Domain 3: Data Privacy and Security
 
-Protecting student and staff privacy is a legal obligation (under FERPA, COPPA, CIPA, and applicable state privacy laws) and a foundation of family trust.
+Protecting student and staff privacy is a legal obligation (under [FERPA](https://studentprivacy.ed.gov/), [COPPA](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312), CIPA, and applicable state privacy laws) and a foundation of family trust. Youth AI risk reviews ([Common Sense Media Youth AI Safety Institute](https://institute.commonsensemedia.org/risk-assessments)) and [APA (2025)](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being) emphasize strict data protection, age-appropriate defaults, and preventing misuse of student likenesses or personal data.
 
 ### Expectations
 - Check {{APPROVED_TOOLS_URL}} before adopting any website, app, browser extension, or AI platform. Submit new tool requests to {{PRIVACY_CONTACT_EMAIL}} before classroom use.
@@ -97,14 +97,14 @@ Protecting student and staff privacy is a legal obligation (under FERPA, COPPA, 
 
 ## Domain 4: Digital Citizenship
 
-Staff teach digital citizenship both directly (through the [K-12 Scope and Sequence](scope-and-sequence.md)) and indirectly through everyday classroom habits.
+Staff teach digital citizenship both directly (through the [K-12 Scope and Sequence](scope-and-sequence.md), aligned with [ISTE Standards for Students](https://iste.org/standards/students) and [Common Sense Media AI Literacy](common-sense-media-ai/index.md)) and indirectly through everyday classroom habits.
 
 ### Expectations
 - Model honest attribution by crediting authors, photographers, curriculum sources, and AI assistance when creating classroom materials.
 - Respect copyright and fair use rules when sharing texts, videos, images, and music.
-- Teach students how to evaluate information online: checking who created a source, what evidence supports it, and whether media may be altered or synthetic.
+- Teach students how to evaluate information online: checking who created a source, what evidence supports it, and whether media may be persuasive, altered, or synthetic ([APA, 2025](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being)).
 - Ensure digital materials are accessible to all learners (clear headings, readable contrast, captions on videos, and alt text on images).
-- Address cyberbullying, harassment, impersonation, and synthetic media misuse (such as non-consensual manipulated images) promptly through school reporting procedures.
+- Address cyberbullying, harassment, impersonation, and synthetic media misuse (such as non-consensual manipulated images or deepfakes) promptly through school reporting procedures.
 
 ### Examples of Good Practice
 - Pointing out the source and license of images or charts used in slides so students see attribution as normal practice.
@@ -120,13 +120,13 @@ Staff teach digital citizenship both directly (through the [K-12 Scope and Seque
 
 ## Domain 5: Assessment Integrity
 
-Assessment works when it gives teachers, students, and families an accurate picture of what a student actually knows and can do. Generative AI makes it essential to communicate rules clearly before work begins.
+Assessment works when it gives teachers, students, and families an accurate picture of what a student actually knows and can do. Research on cognitive offloading and metacognition shows that learners who lean on unconstrained AI can produce polished drafts while offloading self-monitoring, planning, and evaluation without gaining durable skill transfer ([Fan et al., 2025](https://arxiv.org/abs/2412.09315); [Bastani et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)). Clear assignment rules and process-focused checks protect authentic learning ([UNESCO, 2023](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research)).
 
 ### Expectations
 - State clearly on every major assignment whether AI is **not permitted**, **permitted for specific steps with disclosure**, or **required as part of the task**. Never leave students guessing.
 - Design assessments that value student thinking and process: in-class drafts, version history, oral explanations, hands-on demonstrations, and personal or local connections.
 - Teach students how to disclose AI assistance honestly when it is allowed (for example, noting the tool used, how it helped, and what the student wrote or revised).
-- **Do not rely on AI detection software as standalone proof of academic dishonesty.** Automated AI detectors produce false positives, especially for multilingual learners and structured writers.
+- **Do not rely on AI detection software as standalone proof of academic dishonesty.** Peer-reviewed research ([Liang et al., 2023, Patterns](https://pmc.ncbi.nlm.nih.gov/articles/PMC10382961/)) demonstrates that automated AI detectors produce high false-positive rates for non-native English writers and structured writing while being easily bypassed.
 - Follow {{STUDENT_HANDBOOK_POLICY}} when concerns arise. Start with a conversation with the student about their process and understanding, and prioritize re-teaching alongside fair, consistent consequences.
 
 ### Sample Classroom AI Permission Levels
@@ -154,4 +154,4 @@ Teachers may use simple labels on assignment directions so students see consiste
 
 ## Support and Accountability
 
-Staff who have questions about a tool, lesson idea, or student situation should reach out early to their principal, instructional technology coach, or {{CONTACT_EMAIL}}. Violations of district technology, privacy, or conduct policies are addressed under {{EMPLOYEE_HANDBOOK_POLICY}}.
+Staff who have questions about a tool, lesson idea, or student situation should reach out early to their principal, instructional technology coach, or {{CONTACT_EMAIL}}. Violations of district technology, privacy, or conduct policies are addressed under {{EMPLOYEE_HANDBOOK_POLICY}}. See [Research Basis and Sources](sources.md) for the studies and national guidance supporting these expectations.

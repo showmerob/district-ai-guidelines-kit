@@ -30,10 +30,12 @@ Generative AI is software that can write text, make pictures, answer questions, 
 ### What Is Expected
 - Only use AI tools that are approved by {{DISTRICT_SHORT_NAME}} and allowed by your teacher for that class or assignment.
 - Remember that AI makes mistakes. Always double-check facts, math, quotes, and citations using trusted books, class notes, or reliable websites.
-- Do not use AI to replace your own thinking, writing, or problem-solving. Learning happens when your brain does the work.
+- Do not use AI to replace your own thinking, writing, or problem-solving. Learning happens when your brain does the work: high school learning research ([Bastani et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)) shows that relying on AI as a shortcut during practice hurts performance when you have to solve problems on your own.
+- Remember that AI chatbots are software, not real friends, counselors, or doctors ([APA Health Advisory on AI and Adolescent Well-Being, 2025](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being)). If you are stressed, upset, or need advice about health or relationships, talk to a parent, school counselor, or trusted adult.
 - Do not use AI to create mean, inappropriate, deceptive, or fake images, audio, or videos of other students or staff.
 
 ### Grade-Band Notes
+Age-appropriate expectations follow [UNESCO (2023)](https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research) and [Common Sense Media age guidance](https://www.commonsensemedia.org/articles/ai-chatbots-and-your-child-age-and-stage-guidance):
 - **Grades K to 2:** You do not use AI tools on your own. Your teacher may show you examples together as a class so you can learn the difference between people and computers.
 - **Grades 3 to 5:** You only use AI when a teacher leads or directly supervises the activity with a school-approved tool. You never create your own AI accounts.
 - **Grades 6 to 8:** You may use district-approved AI tools only when your teacher gives permission for a specific task. You practice checking AI answers for mistakes and saying clearly when you used AI.
@@ -49,7 +51,7 @@ School laptops, tablets, and personal devices are tools. Good habits help you st
 - Bring your school device charged and ready (if your grade takes devices home), and handle all school equipment carefully.
 - Keep screens closed or put away when your teacher asks for attention during lessons and discussions.
 - Follow your school's rules for cell phones, earbuds, and smartwatches during the school day.
-- Take breaks from screens when you can, and avoid staying up late on screens before school days.
+- Take breaks from screens when you can, and avoid staying up late on screens before school days so your sleep and focus stay strong ([APA, 2023](https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use)).
 - Never try to bypass school web filters, install unapproved apps, or change settings on another student's device.
 
 ### Grade-Band Notes
@@ -62,7 +64,7 @@ School laptops, tablets, and personal devices are tools. Good habits help you st
 
 ## 3. Data Privacy and Security
 
-Your personal information belongs to you. Once you type private details into an unapproved website or chatbot, you may not be able to get them back.
+Your personal information belongs to you. Once you type private details into an unapproved website or chatbot, you may not be able to get them back. School privacy rules protect your information under federal laws such as [FERPA](https://studentprivacy.ed.gov/) and [COPPA](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312) and youth safety guidance ([APA, 2025](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being)).
 
 ### What Is Expected
 - Keep your passwords private. Never share your login with friends or use someone else's school account.
@@ -85,7 +87,7 @@ Being a good digital citizen means treating others online with the same respect 
 
 ### What Is Expected
 - Be respectful in class chats, shared documents, emails, and online comments. Never bully, tease, exclude, or impersonate anyone.
-- Pause and check before believing or reposting a claim, video, or image. Ask: Who made this? What is their evidence? Could this be edited or AI-generated?
+- Pause and check before believing or reposting a claim, video, or image. Ask: Who made this? What is their evidence? Could this be edited, persuasive, or AI-generated ([ISTE Standards for Students](https://iste.org/standards/students); [APA, 2025](https://www.apa.org/topics/artificial-intelligence-machine-learning/health-advisory-ai-adolescent-well-being))?
 - Give credit when you use someone else's words, artwork, music, photos, or ideas.
 - Speak up and report cyberbullying, threats, or fake/manipulated images of anyone to a teacher, counselor, principal, or parent.
 
@@ -99,7 +101,7 @@ Being a good digital citizen means treating others online with the same respect 
 
 ## 5. Assessment Integrity
 
-Your grades and feedback only help you grow when your work truly reflects what you know and can do.
+Your grades and feedback only help you grow when your work truly reflects what you know and can do. Studies of student writing and problem-solving ([Fan et al., 2025](https://arxiv.org/abs/2412.09315); [Bastani et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/)) show that letting AI take over planning, drafting, or checking leaves learners with weaker independent skills even when an assignment looks polished.
 
 ### What Is Expected
 - Check your teacher's AI rule before starting every assignment. If you are unsure whether AI is allowed, **ask first**.
@@ -121,4 +123,4 @@ If your teacher permits AI on an assignment, add a short note at the end of your
 
 ## When Mistakes Happen
 
-If you make a mistake with technology or are not sure you followed a rule, talk with your teacher right away. Being honest early makes it easier to fix the problem and learn from it. Serious or repeated violations are handled under {{STUDENT_HANDBOOK_POLICY}}.
+If you make a mistake with technology or are not sure you followed a rule, talk with your teacher right away. Being honest early makes it easier to fix the problem and learn from it. Serious or repeated violations are handled under {{STUDENT_HANDBOOK_POLICY}}. For the research and standards behind these guidelines, see [Research Basis and Sources](sources.md).
