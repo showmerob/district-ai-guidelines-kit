@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--developing">AI Guidance: Resources only (no formal guidance)</span>
   <span class="state-badge state-badge--cs-yes">CS Standards: State published (2020)</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 81 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 155 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
@@ -12,7 +12,7 @@
 > **Document:** [AI resources (not formal guidance)](https://www.nj.gov/education/innovation/ai/)  
 > **Issuing agency:** NJ Dept. of Education  
 > **Publication date:** date not listed | **Last verified:** 2026-12-01  
-> **Explicit AI standards in ELA and Social Studies:** 1 matched standard found in Learning Commons frameworks (see the [Kit-to-Standards Crosswalk](#kit-to-standards-crosswalk) below).
+> **Explicit AI standards in ELA and Social Studies:** 0 matched standards in Learning Commons ELA and Social Studies frameworks. Anchor local AI expectations in New Jersey's AI guidance above, state CS standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), and [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy).
 
 ## Your State's Standards
 
@@ -34,7 +34,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on New Jersey's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on New Jersey's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -49,52 +49,51 @@ This crosswalk connects the five alignment categories from New Jersey's Learning
 
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 1 | 0 | 0 | 0 | **1** | [L.WF.2.1.B.ii](https://www.nj.gov/education/standards/ela/2023/) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 1 | 0 | 1 | **2** | [6.2.12.HistoryCC.4.h](https://opensalt.net/ims/case/v1p0/CFItems/ac652316-acab-40cc-92dc-36f31b3717b2), [6.3.5.GeoGI.1](https://opensalt.net/ims/case/v1p0/CFItems/6f84f0d7-aaff-4241-ae6f-464193e86049) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 3 | 10 | 6 | 6 | **26** | [L.VL.8.3.D](https://www.nj.gov/education/standards/ela/2023/), [W.WP.5.4.D](https://www.nj.gov/education/standards/ela/2023/), [L.VL.2.2.E](https://www.nj.gov/education/standards/ela/2023/) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 4 | 6 | 11 | **24** | [6.1.12.HistoryCA.7.a](https://opensalt.net/ims/case/v1p0/CFItems/4684a8f1-460f-45df-bc86-eb10fd0ff431), [6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e), [6.1.12.CivicsDP.14.a](https://opensalt.net/ims/case/v1p0/CFItems/1aaeaacd-fbb5-4885-9c28-5866607a5dd3) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 1 | 1 | 5 | 8 | 13 | **28** | [6.1.12.CivicsPR.16.a](https://opensalt.net/ims/case/v1p0/CFItems/9d1a6e90-d6f7-45ff-b45d-33d3f17a6fcf), [6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e), [6.2.8.GeoPP.4.c](https://opensalt.net/ims/case/v1p0/CFItems/99166cc6-eb10-4846-b927-cd46db84b1bb) |
+| **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 0 | 0 | 0 | 0 | **0** | None matched |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 4 | 4 | 5 | 6 | 9 | **28** | [AA](https://www.nj.gov/education/standards/ela/2023/), [SL.II.9-10.2](https://www.nj.gov/education/standards/ela/2023/), [W.SE.4.6](https://www.nj.gov/education/standards/ela/2023/) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 3 | 4 | 11 | 14 | 12 | **44** | [SL.UM.8.5](https://www.nj.gov/education/standards/ela/2023/), [SL.UM.5.5](https://www.nj.gov/education/standards/ela/2023/), [SL.II.9-10.2](https://www.nj.gov/education/standards/ela/2023/) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 2 | 2 | 8 | 24 | 47 | **83** | [6.1.8.HistoryCC.5.d](https://opensalt.net/ims/case/v1p0/CFItems/4176cc76-4db5-4b1c-97bc-ac216092490d), [6.1.12.EconET.2.a](https://opensalt.net/ims/case/v1p0/CFItems/00e1ddac-1299-4aa9-b081-33047ad196b3), [6.1.2.Geo.GI.2](https://opensalt.net/ims/case/v1p0/CFItems/478467a5-367b-4dfe-888e-477f3b4cc49c) |
 
 ### Example Related Standards by Category
 
 Up to three example standards per category are shown below under the CC BY 4.0 license from Learning Commons Knowledge Graph. Select any standard code to inspect the full item at its official CASE URI.
 
-#### Explicit artificial intelligence references (1 matched standard)
+#### Explicit artificial intelligence references (0 matched standards)
 
 **Kit focus:** Generative AI expectations, classroom permission levels, transparent student disclosure, staff review, academic integrity, tool vetting, and district AI readiness.
 
-- **[L.WF.2.1.B.ii](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 1 to 2): *Write the most common graphemes (letters or letter groups) for each phoneme, for example* vowels: /ō/ = o, oe, oa, ow; /ā/ = a, a_e, ai, ay, eigh.
+No explicit artificial intelligence references were matched in New Jersey's current Learning Commons ELA and Social Studies frameworks. Use New Jersey's [AI guidance](https://www.nj.gov/education/innovation/ai/), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (2 matched standards)
+#### Using technology to produce, publish, and collaborate (ELA) (0 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
-- **[6.2.12.HistoryCC.4.h](https://opensalt.net/ims/case/v1p0/CFItems/ac652316-acab-40cc-92dc-36f31b3717b2)** (Social Studies, grades 9 to 12): Compare and contrast World Wars I and II in terms of technological innovations (i.e., industrial production, scientific research, war tactics) and social impact (i.e., national mobilization, loss of life, and destruction of property).
-- **[6.3.5.GeoGI.1](https://opensalt.net/ims/case/v1p0/CFItems/6f84f0d7-aaff-4241-ae6f-464193e86049)** (Social Studies, grades 3 to 5): Use technology to collaborate with others who have different perspectives to examine global issues, including climate change and propose possible solutions.
+No standards were matched in this category within New Jersey's Learning Commons ELA and Social Studies frameworks.
 
-#### Research and evaluation of digital and online sources (ELA) (26 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (28 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[L.VL.8.3.D](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 6 to 8): Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech.
-- **[W.WP.5.4.D](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 3 to 5): With adult and peer feedback, and digital or print tools such as a dictionary, thesaurus, and/or spell checker, evaluate whether the writing achieved its goal and make changes in content or form as necessary.
-- **[L.VL.2.2.E](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 1 to 2): Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases.
+- **[AA](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades K, 1 to 2, 3 to 5, 6 to 8, 9 to 12): **Analysis of an Argument:** By the end of grade 12, evaluate the argument and specific claims in a text, including the validity of the reasoning, the credibility and accuracy of each source as well as the relevance and sufficiency of the evidence.
+- **[SL.II.9-10.2](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 9 to 12): Integrate multiple sources of information presented in diverse media or formats (e.g., visually, quantitatively, qualitatively, orally) evaluating the credibility and accuracy of each source.
+- **[W.SE.4.6](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 3 to 5): Gather relevant information from multiple print and digital sources; take notes, prioritize and categorize information; provide a list of sources.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (24 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (44 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[6.1.12.HistoryCA.7.a](https://opensalt.net/ims/case/v1p0/CFItems/4684a8f1-460f-45df-bc86-eb10fd0ff431)** (Social Studies, grades 9 to 12): Determine the extent to which propaganda, the media, and special interest groups shaped American public opinion and American foreign policy during World War I and compare those factors to contemporary American involvement in another country.
-- **[6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e)** (Social Studies, grades 9 to 12): Construct a claim to describe how media and technology has impacted civic participation and deliberation.
-- **[6.1.12.CivicsDP.14.a](https://opensalt.net/ims/case/v1p0/CFItems/1aaeaacd-fbb5-4885-9c28-5866607a5dd3)** (Social Studies, grades 9 to 12): Draw from multiple perspectives and cite evidence to determine the extent to which nongovernmental organizations, special interest groups, third party political groups, and the media affect public policy.
+- **[SL.UM.8.5](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 6 to 8): Integrate multimedia and visual displays into presentations to clarify information, strengthen claims and evidence, and add interest.
+- **[SL.UM.5.5](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 3 to 5): Include multimedia components (e.g., graphics, sound) and visual displays in presentations when appropriate to enhance the development of main ideas or themes.
+- **[SL.II.9-10.2](https://www.nj.gov/education/standards/ela/2023/)** (English Language Arts, grades 9 to 12): Integrate multiple sources of information presented in diverse media or formats (e.g., visually, quantitatively, qualitatively, orally) evaluating the credibility and accuracy of each source.
 
-#### Technology and its impact on society (Social Studies) (28 matched standards)
+#### Technology and its impact on society (Social Studies) (83 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-- **[6.1.12.CivicsPR.16.a](https://opensalt.net/ims/case/v1p0/CFItems/9d1a6e90-d6f7-45ff-b45d-33d3f17a6fcf)** (Social Studies, grades 9 to 12): Analyze government efforts to address intellectual property rights, personal privacy, and other ethical issues in science, medicine, and business that arise from the global use of new technologies.
-- **[6.1.12.CivicsPD.16.a](https://opensalt.net/ims/case/v1p0/CFItems/21b2ffe6-b78b-4248-a7f3-617d764e730e)** (Social Studies, grades 9 to 12): Construct a claim to describe how media and technology has impacted civic participation and deliberation.
-- **[6.2.8.GeoPP.4.c](https://opensalt.net/ims/case/v1p0/CFItems/99166cc6-eb10-4846-b927-cd46db84b1bb)** (Social Studies, grades 6 to 8): Use maps to show how the interaction between the Islamic world and medieval Europe increased trade, enhanced technology innovation and impacted science, thought, and the arts.
+- **[6.1.8.HistoryCC.5.d](https://opensalt.net/ims/case/v1p0/CFItems/4176cc76-4db5-4b1c-97bc-ac216092490d)** (Social Studies, grades 6 to 8): Assess the role of various factors that affected the course and outcome of the Civil War (i.e., geography, natural resources, demographics, transportation, leadership, and technology).
+- **[6.1.12.EconET.2.a](https://opensalt.net/ims/case/v1p0/CFItems/00e1ddac-1299-4aa9-b081-33047ad196b3)** (Social Studies, grades 9 to 12): Analyze how technological developments transformed the economy, created international markets, and affected the environment in New Jersey and the nation.
+- **[6.1.2.Geo.GI.2](https://opensalt.net/ims/case/v1p0/CFItems/478467a5-367b-4dfe-888e-477f3b4cc49c)** (Social Studies, grades K, 1 to 2): Use technology to understand the culture and physical characteristics of regions.
 
 ## How to Use This in Your District
 
@@ -115,7 +114,7 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)

@@ -6,6 +6,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### December 28, 2026
+
+#### Added
+- **How current is this data?:** Added a plain-language data currency section to `docs/states/index.md` (via `tools/build-states.mjs`) and `docs/states/README-data.md` documenting quarterly full refreshes, immediate rechecks when state bills or rules change, and per-state last-verified dates.
+- **Nebraska LB 937 (2026):** Added a data-driven "Related state law" subsection to `docs/states/ne.md` summarizing LB 937 (2026) and the LB 599 K-12 Education Cybersecurity Act provisions from the Nebraska Legislature Unicameral Update (April 13, 2026), keeping Nebraska's AI guidance status as "none found".
+- **Florida Rule 6A-1.0957 rule development notice:** Added a data-driven note on `docs/states/fl.md` for the December 18, 2026 Florida Administrative Register Notice of Rule Development (notice 31734634), noting that the October 29, 2026 adopted rule and July 1, 2027 adoption deadline still stand.
+- **Google Search without AI notes (PR #1):** Added notes in `CUSTOMIZE.md`, `docs/staff-guidelines.md`, and `docs/scope-and-sequence.md` about upcoming Google Admin controls for Google Search without AI Overviews, AI Mode, or Lens following the December 16, 2026 FTC settlement.
+
+#### Changed
+- **Learning Commons v1.18.0 and Florida 18 requirements (PR #1):** Refreshed Learning Commons Knowledge Graph data to v1.18.0 (data updated 2026-12-17), updated K-12 AI Policy Tracker metadata to 2026-12-17, and expanded Florida Rule 6A-1.0957 details (final rule ID 31488060, 18 minimum policy requirements, and summary).
+- **Minnesota AI guidance date:** Updated Minnesota Department of Education AI guidance publication date to June 2026 (`2026-06`) and `last_verified` to `2026-12-22`.
+
+#### Fixed
+- **Maryland AI guidance link:** Replaced the broken MSDE PDF link (404) with the verified working MSDE PDF URL `https://msde.maryland.gov/media/17968`.
+
 ## [1.3.0] - 2026-12-16
 
 ### Added

@@ -58,7 +58,8 @@ These federal references ground tool vetting, prohibiting student PII in unappro
 - **ISTE Standards for Students.** [iste.org/standards/students](https://iste.org/standards/students)  
   Widely adopted K-12 standards covering Empowered Learner, Digital Citizen, Knowledge Constructor, Innovative Designer, Computational Thinker, Creative Communicator, and Global Collaborator.
 - **ISTE+ASCD Profile of an AI-Ready Graduate.** See [Official ISTE+ASCD Sources](iste-ai-ready-graduate/sources.md) and [Graduate Outcomes Overview](iste-ai-ready-graduate/index.md).
-- **State Alignment and 50-State Research Dashboard.** See [State Alignment Sources](states/sources.md) for Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker, CSTA/IACE computer science standards references, and the companion [50-state K-12 research dashboard](https://showmerob.com/research/).
+- **State Alignment and 50-State Research Dashboard.** See [State Alignment Sources](states/sources.md) for Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker, CSTA/IACE computer science standards references, and the companion [50-state K-12 research dashboard](https://showmerob.com/research/). For refresh cadence and verification timing, see [How current is this data?](states/index.md#how-current-is-this-data).
+- **State Legislation Reference (Nebraska LB 937, 2026).** Nebraska Legislature Unicameral Update, ["Omnibus education package approved" (April 13, 2026)](https://update.legislature.ne.gov/?p=41022), documenting LB 937 (2026) and the LB 599 K-12 Education Cybersecurity Act provisions noted on the [Nebraska State Alignment](states/ne.md) page.
 
 ## Independence and Non-Legal-Advice Notice
 

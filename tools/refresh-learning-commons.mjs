@@ -11,9 +11,9 @@
  * CDN JSONL exports above are open static downloads under CC BY 4.0.
  *
  * Usage:
- *   node tools/refresh-learning-commons.mjs --version v1.17.0
- *   node tools/refresh-learning-commons.mjs --version v1.18.0 --data-date 2026-12-01
- *   node tools/refresh-learning-commons.mjs --dir /path/to/local/exports --version v1.17.0
+ *   node tools/refresh-learning-commons.mjs --version v1.18.0
+ *   node tools/refresh-learning-commons.mjs --version v1.18.0 --data-date 2026-12-17
+ *   node tools/refresh-learning-commons.mjs --dir /path/to/local/exports --version v1.18.0
  *
  * Preserves existing cs_standards and ai_guidance entries in data/states.json.
  */
@@ -162,8 +162,26 @@ function mapGradeToBucket(rawGrade) {
   return null;
 }
 
+function sanitizeDashes(str) {
+  if (str == null) return "";
+  return String(str)
+    .replace(/\s+[\u2013\u2014]\s+/g, ": ")
+    .replace(/[\u2013\u2014]/g, "-");
+}
+
 function normalizeLevels(rawLevels) {
-  const arr = Array.isArray(rawLevels) ? rawLevels : rawLevels ? [rawLevels] : [];
+  let parsed = rawLevels;
+  if (typeof rawLevels === "string") {
+    const trimmed = rawLevels.trim();
+    if (trimmed.startsWith("[")) {
+      try {
+        parsed = JSON.parse(trimmed);
+      } catch {
+        parsed = [rawLevels];
+      }
+    }
+  }
+  const arr = Array.isArray(parsed) ? parsed : parsed ? [parsed] : [];
   const buckets = new Set();
   for (const val of arr) {
     const b = mapGradeToBucket(val);
@@ -228,6 +246,9 @@ async function openJsonlLines(fileName, { version, dir }) {
 }
 
 function isCurrentFramework(props) {
+  if (props.isCurrent !== undefined && props.isCurrent !== null && props.isCurrent !== "") {
+    return String(props.isCurrent).toLowerCase() === "true";
+  }
   const status = String(props.adoptionStatus || props.status || "").toLowerCase();
   if (!status) return true;
   if (status === "adopted" || status === "current" || status === "active") return true;
@@ -281,7 +302,7 @@ async function main() {
   const defaultVersionMatch = String(existing.sources?.learning_commons?.version || "").match(
     /v\d+\.\d+\.\d+/
   );
-  const version = opts.version || (defaultVersionMatch ? defaultVersionMatch[0] : "v1.17.0");
+  const version = opts.version || (defaultVersionMatch ? defaultVersionMatch[0] : "v1.18.0");
   const jurisdictionLookup = buildJurisdictionLookup(existing.states);
 
   // Pass 1: stream nodes.jsonl to collect current frameworks and candidate items
@@ -317,15 +338,15 @@ async function main() {
 
       const fw = {
         stateCode,
-        name: props.name || "",
+        name: sanitizeDashes(props.name || ""),
         academicSubject: subject,
         caseIdentifierURI: resolveCaseUrl(props.caseIdentifierURI || ""),
         caseIdentifierUUID: props.caseIdentifierUUID || "",
         identifier: id,
         adoptionStatus: props.adoptionStatus || "Adopted",
         license: props.license || "https://creativecommons.org/licenses/by/4.0/",
-        attributionStatement: props.attributionStatement || "",
-        author: props.author || ""
+        attributionStatement: sanitizeDashes(props.attributionStatement || ""),
+        author: sanitizeDashes(props.author || "")
       };
       frameworksById.set(id, fw);
       if (!frameworksByState.has(stateCode)) frameworksByState.set(stateCode, []);
@@ -352,14 +373,15 @@ async function main() {
       }
       if (potentialMatches.length === 0) continue;
 
+      const rawCode = props.statementCode || props.humanCodingScheme || null;
       itemsById.set(id, {
         identifier: id,
-        code: props.statementCode || props.humanCodingScheme || null,
+        code: rawCode ? sanitizeDashes(rawCode) : null,
         levels,
         subject: subject || null,
         case_uri: resolveCaseUrl(props.caseIdentifierURI || ""),
         license: props.license || "https://creativecommons.org/licenses/by/4.0/",
-        text: text.slice(0, 320),
+        text: sanitizeDashes(text).slice(0, 320),
         frameworkId: props.frameworkIdentifier || props.standardsFrameworkIdentifier || null
       });
     }

@@ -356,6 +356,14 @@ function buildIndexMarkdown(statesData, crosswalk) {
     "| :--- | :--- | :--- |",
     ...categoryRows,
     "",
+    "## How current is this data?",
+    "",
+    "- Rob Dickson runs a full refresh of the state alignment data every quarter.",
+    "- Sources are rechecked right away when a state bill is signed or a rule changes.",
+    "- Each state's page shows its last-verified date (look for the **Last verified** date on every jurisdiction page).",
+    "",
+    "For monthly archive snapshots and side-by-side state comparisons, see the [50-state K-12 research dashboard](https://showmerob.com/research/).",
+    "",
     "## Data Sources and Refresh",
     "",
     "- **Sources and attribution:** See [State Alignment Sources and Attribution](sources.md) for full credits covering Learning Commons (CC BY 4.0), K-12 AI Policy Tracker, and the CSTA and IACE K-12 Computer Science Standards Comparison Report.",
@@ -535,6 +543,60 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     ? `- [ ] Review ${cleanText(state.name)}'s [computer science standards](${cs.source_url}) and confirm the adoption year (${csYearDisplay}) and grade-band requirements at the official state agency page.`
     : `- [ ] Confirm local computer science or educational technology standards used in your district (see the [${cleanText(state.name)} state agency page](${cs.source_url}) for current statewide context).`;
 
+  // Optional AI guidance detail bullets (only rendered when present on a state's ai_guidance object)
+  const aiDetailLines = [
+    `- **Status:** ${aiStatusLabel}`,
+    `- **Document:** [${cleanText(ag.title)}](${ag.source_url})`,
+    `- **Issuing agency:** ${cleanText(ag.issuing_agency)}`,
+    `- **Publication date:** ${aiPubDate}`,
+    `- **Last verified:** ${cleanText(ag.last_verified)} (via K-12 AI Policy Tracker)`
+  ];
+  if (ag.rule_id) {
+    aiDetailLines.push(`- **Final rule ID:** ${cleanText(ag.rule_id)}`);
+  }
+  if (ag.effective_date) {
+    aiDetailLines.push(`- **Effective date:** ${cleanText(ag.effective_date)}`);
+  }
+  if (ag.adoption_deadline) {
+    aiDetailLines.push(`- **Local adoption deadline:** ${cleanText(ag.adoption_deadline)}`);
+  }
+  if (ag.minimum_requirements != null) {
+    aiDetailLines.push(`- **Minimum policy requirements:** ${cleanText(ag.minimum_requirements)}`);
+  }
+  if (ag.summary) {
+    aiDetailLines.push(`- **Key requirements summary:** ${cleanText(ag.summary)}`);
+  }
+  if (ag.rule_development_note) {
+    const noteText = cleanText(ag.rule_development_note);
+    const linkSuffix = ag.rule_development_notice_url
+      ? ` ([Florida Administrative Register notice](${ag.rule_development_notice_url}))`
+      : "";
+    aiDetailLines.push(`- **Rule development notice:** ${noteText}${linkSuffix}`);
+  }
+
+  // Optional related state law subsection (rendered only when present on the state entry)
+  const relatedLawSection = [];
+  const relatedLawSourceLines = [];
+  if (Array.isArray(state.related_state_laws) && state.related_state_laws.length > 0) {
+    relatedLawSection.push("### Related state law", "");
+    for (const law of state.related_state_laws) {
+      const topicPart = law.topic ? ` (${cleanText(law.topic)})` : "";
+      relatedLawSection.push(`- **${cleanText(law.bill)}${topicPart}:** ${cleanText(law.summary)}`);
+      if (law.scope_note) {
+        relatedLawSection.push(`- **Scope note:** ${cleanText(law.scope_note)}`);
+      }
+      if (law.source_url) {
+        relatedLawSection.push(
+          `- **Source:** [${cleanText(law.source_title || law.source_url)}](${law.source_url})`
+        );
+        relatedLawSourceLines.push(
+          `- Related state law (${cleanText(law.bill)}): [${cleanText(law.source_title || law.source_url)}](${law.source_url}).`
+        );
+      }
+    }
+    relatedLawSection.push("");
+  }
+
   return [
     `# ${cleanText(state.name)} (${state.code}) State Alignment`,
     "",
@@ -548,12 +610,9 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     "",
     "### State K-12 AI Guidance and Policy",
     "",
-    `- **Status:** ${aiStatusLabel}`,
-    `- **Document:** [${cleanText(ag.title)}](${ag.source_url})`,
-    `- **Issuing agency:** ${cleanText(ag.issuing_agency)}`,
-    `- **Publication date:** ${aiPubDate}`,
-    `- **Last verified:** ${cleanText(ag.last_verified)} (via K-12 AI Policy Tracker)`,
+    ...aiDetailLines,
     "",
+    ...relatedLawSection,
     "### State Computer Science Standards",
     "",
     ...csLines,
@@ -599,6 +658,7 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     "",
     `- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of ${cleanText(sources.ai_guidance.as_of)}. Verify against official state sources.`,
     `- Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](${sources.cs_standards.report}). Adoption years come from public summaries and should be verified at the linked official source.`,
+    ...relatedLawSourceLines,
     "",
     "[Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)",
     ""

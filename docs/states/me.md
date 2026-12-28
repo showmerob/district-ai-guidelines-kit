@@ -3,7 +3,7 @@
 <div class="state-badges" aria-label="Jurisdiction alignment status badges">
   <span class="state-badge state-badge--guidance">AI Guidance: Official guidance issued (2025-02-20)</span>
   <span class="state-badge state-badge--cs-no">CS Standards: No statewide standard found</span>
-  <span class="state-badge state-badge--lc">Learning Commons: 23 related ELA and SS standards</span>
+  <span class="state-badge state-badge--lc">Learning Commons: 46 related ELA and SS standards</span>
 </div>
 
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). No statewide CS standard found.
@@ -35,7 +35,7 @@
 
 ### Learning Commons Knowledge Graph Frameworks
 
-Learning Commons Knowledge Graph (v1.17.0 (data updated 2026-11-10)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Maine's current English Language Arts and Social Studies frameworks.
+Learning Commons Knowledge Graph (v1.18.0 (data updated 2026-12-17)) covers Math, English Language Arts, Science, and Social Studies frameworks only. It does not include computer science, technology, digital literacy, or AI standards. The crosswalk below draws on Maine's current English Language Arts and Social Studies frameworks.
 
 | Subject | Framework | Adoption Status | License |
 | :--- | :--- | :--- | :--- |
@@ -51,10 +51,10 @@ This crosswalk connects the five alignment categories from Maine's Learning Comm
 | Category | Kit Sections | K | 1 to 2 | 3 to 5 | 6 to 8 | 9 to 12 | Total | Example Standards |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
 | **Explicit artificial intelligence references** | [Student Guidelines (Generative AI)](../student-guidelines.md#1-generative-ai), [Staff Guidelines (Generative AI)](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Student Quick Reference Card](../quick-reference-students.md), [Staff Quick Reference Card](../quick-reference-staff.md), [Family and Parent FAQ](../family-faq.md), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), [Policy Adoption Template](../policy-adoption-template.md) | 0 | 0 | 0 | 0 | 0 | **0** | None in ELA/SS (see state AI guidance above) |
-| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 3 | 1 | 1 | **8** | [W.2.9-D.b](https://opensalt.net/ims/case/v1p0/CFItems/eaede4da-2e9c-11eb-a55f-0242c0a85003), [W.2.5.b](https://opensalt.net/ims/case/v1p0/CFItems/8335077a-2c3e-11eb-8330-0242c0a85003), [W.2.2.b](https://opensalt.net/ims/case/v1p0/CFItems/d26b07be-25a3-11eb-9e26-0242c0a85003) |
-| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 4 | 3 | 0 | 0 | **8** | [L.4.3.d](https://opensalt.net/ims/case/v1p0/CFItems/d1ac533e-2a56-11eb-9079-0242c0a85003), [L.4.2.e](https://opensalt.net/ims/case/v1p0/CFItems/fe9b8600-25a4-11eb-af53-0242c0a85003), [L.4.5.c](https://opensalt.net/ims/case/v1p0/CFItems/831d1bce-2c3e-11eb-a317-0242c0a85003) |
-| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 2 | 3 | 0 | 1 | **7** | [SL.2.4.a](https://opensalt.net/ims/case/v1p0/CFItems/18d4a1e6-2c0d-11eb-a709-0242c0a85003), [SL.2.3.a](https://opensalt.net/ims/case/v1p0/CFItems/d1b0331e-2a56-11eb-9f6c-0242c0a85003), [SL.2.1.a](https://opensalt.net/ims/case/v1p0/CFItems/963cfaf0-24df-11eb-9fa3-0242c0a85003) |
-| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 0 | 0 | 0 | 0 | 0 | **0** | None matched |
+| Using technology to produce, publish, and collaborate (ELA) | [Student Guidelines (Assessment Integrity)](../student-guidelines.md#5-assessment-integrity), [Staff Guidelines (Assessment Integrity)](../staff-guidelines.md#domain-5-assessment-integrity), [K-12 Scope and Sequence (Assessment Integrity)](../scope-and-sequence.md#domain-5-assessment-integrity), [Student Quick Reference Card](../quick-reference-students.md), [Teacher Classroom-Use Checklist](../teacher-classroom-checklist.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 0 | 2 | 3 | 1 | 1 | **7** | [W.2.1.b](https://opensalt.net/ims/case/v1p0/CFItems/9635f4da-24df-11eb-a7af-0242c0a85003), [W.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/18e3673a-2c0d-11eb-814e-0242c0a85003), [W.2.6-8.b](https://opensalt.net/ims/case/v1p0/CFItems/8bca247c-2db7-11eb-8361-0242c0a85003) |
+| Research and evaluation of digital and online sources (ELA) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Staff Guidelines (Digital Citizenship)](../staff-guidelines.md#domain-4-digital-citizenship), [Staff Quick Reference Card](../quick-reference-staff.md), [Common Sense Media Kit Crosswalk](../common-sense-media-ai/crosswalk.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 1 | 3 | 0 | 1 | 1 | **6** | [W.2.1.b](https://opensalt.net/ims/case/v1p0/CFItems/9635f4da-24df-11eb-a7af-0242c0a85003), [W.2.K.b](https://opensalt.net/ims/case/v1p0/CFItems/a4d9cd58-2350-11eb-b6f9-0242c0a85003), [W.1.6-8.b](https://opensalt.net/ims/case/v1p0/CFItems/8bc89076-2db7-11eb-8052-0242c0a85003) |
+| Media literacy: analyzing and creating media (ELA and Social Studies) | [Student Guidelines (Digital Citizenship)](../student-guidelines.md#4-digital-citizenship), [K-12 Scope and Sequence (Digital Citizenship)](../scope-and-sequence.md#domain-4-digital-citizenship), [Common Sense Media AI Literacy](../common-sense-media-ai/index.md), [Family and Parent FAQ](../family-faq.md), [Family Quick Reference Card](../quick-reference-families.md), [ISTE+ASCD Graduate Outcomes Crosswalk](../iste-ai-ready-graduate/crosswalk.md) | 2 | 4 | 11 | 3 | 3 | **23** | [SL.2.K](https://opensalt.net/ims/case/v1p0/CFItems/c8f48d16-1844-11eb-a740-0242c0a85003), [SL.3.9-D.d](https://opensalt.net/ims/case/v1p0/CFItems/9a9cbe22-2e9f-11eb-a0db-0242c0a85003), [SL.3.5.b](https://opensalt.net/ims/case/v1p0/CFItems/832529a4-2c3e-11eb-91ef-0242c0a85003) |
+| Technology and its impact on society (Social Studies) | [Student Guidelines (Data Privacy and Security)](../student-guidelines.md#3-data-privacy-and-security), [Staff Guidelines (Data Privacy and Security)](../staff-guidelines.md#domain-3-data-privacy-and-security), [K-12 Scope and Sequence (Generative AI Literacy)](../scope-and-sequence.md#domain-1-generative-ai-literacy), [CoSN K-12 AI Readiness Domains](../cosn-ai-readiness/readiness-domains.md), [Family and Parent FAQ](../family-faq.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md) | 2 | 2 | 2 | 2 | 2 | **10** | [Era WH.1](https://opensalt.net/ims/case/v1p0/CFItems/624f4dcb-fd6e-4247-994d-4c0099b9c58a), [Era US.9](https://opensalt.net/ims/case/v1p0/CFItems/67039fd3-2c39-4226-a314-b61c2c0bd8c9) |
 
 ### Example Related Standards by Category
 
@@ -66,35 +66,36 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 No explicit artificial intelligence references were matched in Maine's current Learning Commons ELA and Social Studies frameworks. Use Maine's [AI guidance](https://www.maine.gov/doe/learning/technology/guidance), local computer science or educational technology standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
-#### Using technology to produce, publish, and collaborate (ELA) (8 matched standards)
+#### Using technology to produce, publish, and collaborate (ELA) (7 matched standards)
 
 **Kit focus:** Purposeful tool selection, classroom AI permission labels, honest attribution and disclosure, and responsible digital publishing and collaboration.
 
-- **[W.2.9-D.b](https://opensalt.net/ims/case/v1p0/CFItems/eaede4da-2e9c-11eb-a55f-0242c0a85003)** (English Language Arts, grades 9 to 12): Use technology and ongoing feedback, including new arguments and information, to produce increasingly dynamic writing products.
-- **[W.2.5.b](https://opensalt.net/ims/case/v1p0/CFItems/8335077a-2c3e-11eb-8330-0242c0a85003)** (English Language Arts, grades 3 to 5): With some guidance and support from adults, use technology to produce writing, as well as to interact and collaborate with others.
-- **[W.2.2.b](https://opensalt.net/ims/case/v1p0/CFItems/d26b07be-25a3-11eb-9e26-0242c0a85003)** (English Language Arts, grades 1 to 2): With guidance and support from adults, use a variety of digital tools to produce and publish writing, including peer collaboration
+- **[W.2.1.b](https://opensalt.net/ims/case/v1p0/CFItems/9635f4da-24df-11eb-a7af-0242c0a85003)** (English Language Arts, grades 1 to 2): With guidance and support from adults, use a variety of digital tools to produce and publish writing, including peer collaboration.
+- **[W.2.4.b](https://opensalt.net/ims/case/v1p0/CFItems/18e3673a-2c0d-11eb-814e-0242c0a85003)** (English Language Arts, grades 3 to 5): With some guidance and support from adults, use technology to produce writing, as well as to interact and collaborate with others.
+- **[W.2.6-8.b](https://opensalt.net/ims/case/v1p0/CFItems/8bca247c-2db7-11eb-8361-0242c0a85003)** (English Language Arts, grades 6 to 8): Use technology to produce writing, as well as to interact and collaborate with others.
 
-#### Research and evaluation of digital and online sources (ELA) (8 matched standards)
+#### Research and evaluation of digital and online sources (ELA) (6 matched standards)
 
 **Kit focus:** Verifying sources and AI outputs for accuracy and bias, citing digital and AI-assisted sources transparently, and protecting personal information during online research.
 
-- **[L.4.3.d](https://opensalt.net/ims/case/v1p0/CFItems/d1ac533e-2a56-11eb-9079-0242c0a85003)** (English Language Arts, grades 3 to 5): Use glossaries or beginning dictionaries, both print and digital, to determine or clarify the precise meaning of key words and phrases.
-- **[L.4.2.e](https://opensalt.net/ims/case/v1p0/CFItems/fe9b8600-25a4-11eb-af53-0242c0a85003)** (English Language Arts, grades 1 to 2): Use glossaries and beginning dictionaries, both print and digital, to determine or clarify the meaning of words and phrases.
-- **[L.4.5.c](https://opensalt.net/ims/case/v1p0/CFItems/831d1bce-2c3e-11eb-a317-0242c0a85003)** (English Language Arts, grades 3 to 5): Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases.
+- **[W.2.1.b](https://opensalt.net/ims/case/v1p0/CFItems/9635f4da-24df-11eb-a7af-0242c0a85003)** (English Language Arts, grades 1 to 2): With guidance and support from adults, use a variety of digital tools to produce and publish writing, including peer collaboration.
+- **[W.2.K.b](https://opensalt.net/ims/case/v1p0/CFItems/a4d9cd58-2350-11eb-b6f9-0242c0a85003)** (English Language Arts, grades K): With guidance and support from adults, explore a variety of digital tools to produce and publish writing, including peer collaboration.
+- **[W.1.6-8.b](https://opensalt.net/ims/case/v1p0/CFItems/8bc89076-2db7-11eb-8052-0242c0a85003)** (English Language Arts, grades 6 to 8): Assess the credibility and accuracy of a variety of sources in order to gather relevant information that leads to conclusions.
 
-#### Media literacy: analyzing and creating media (ELA and Social Studies) (7 matched standards)
+#### Media literacy: analyzing and creating media (ELA and Social Studies) (23 matched standards)
 
 **Kit focus:** Evaluating synthetic media and misinformation, practicing respectful digital communication, and partnering with families on healthy media habits.
 
-- **[SL.2.4.a](https://opensalt.net/ims/case/v1p0/CFItems/18d4a1e6-2c0d-11eb-a709-0242c0a85003)** (English Language Arts, grades 3 to 5): Paraphrase portions of a text read aloud or information presented in diverse media and formats.
-- **[SL.2.3.a](https://opensalt.net/ims/case/v1p0/CFItems/d1b0331e-2a56-11eb-9f6c-0242c0a85003)** (English Language Arts, grades 3 to 5): Determine the main ideas and supporting details of a text read aloud or information presented in diverse media and formats.
-- **[SL.2.1.a](https://opensalt.net/ims/case/v1p0/CFItems/963cfaf0-24df-11eb-9fa3-0242c0a85003)** (English Language Arts, grades 1 to 2): Ask and answer questions about key details in a text read aloud or information presented orally or through other media.
+- **[SL.2.K](https://opensalt.net/ims/case/v1p0/CFItems/c8f48d16-1844-11eb-a740-0242c0a85003)** (English Language Arts, grades K): Integrate and evaluate information presented in diverse media and formats, including point of view, reasoning, and use of evidence and rhetoric.
+- **[SL.3.9-D.d](https://opensalt.net/ims/case/v1p0/CFItems/9a9cbe22-2e9f-11eb-a0db-0242c0a85003)** (English Language Arts, grades 9 to 12): Make strategic use of multimedia (e.g., textual, graphical, audio, visual, and interactive elements) in presentations to enhance understanding of findings, reasoning, and evidence.
+- **[SL.3.5.b](https://opensalt.net/ims/case/v1p0/CFItems/832529a4-2c3e-11eb-91ef-0242c0a85003)** (English Language Arts, grades 3 to 5): Include multimedia components (e.g., graphics, sound) and visual displays in presentations when appropriate to enhance the development of main ideas or themes.
 
-#### Technology and its impact on society (Social Studies) (0 matched standards)
+#### Technology and its impact on society (Social Studies) (10 matched standards)
 
 **Kit focus:** Ethical, privacy, security, equity, and civic impacts of technology and artificial intelligence in classrooms, districts, and communities.
 
-No standards were matched in this category within Maine's Learning Commons ELA and Social Studies frameworks.
+- **[Era WH.1](https://opensalt.net/ims/case/v1p0/CFItems/624f4dcb-fd6e-4247-994d-4c0099b9c58a)** (Social Studies, grades K, 1 to 2, 3 to 5, 6 to 8, 9 to 12): Beginnings to 600 BCE: Technological and environmental transformations.
+- **[Era US.9](https://opensalt.net/ims/case/v1p0/CFItems/67039fd3-2c39-4226-a314-b61c2c0bd8c9)** (Social Studies, grades K, 1 to 2, 3 to 5, 6 to 8, 9 to 12): 1980 to present: Cultural debates, adaptation to economic globalization and revolutionary changes in science and technology.
 
 ## How to Use This in Your District
 
@@ -115,7 +116,7 @@ No standards were matched in this category within Maine's Learning Commons ELA a
 
 ### AI Guidance and Computer Science Standards Sources
 
-- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-01. Verify against official state sources.
+- AI guidance data: K-12 AI Policy Tracker ([k12aipolicy.org](https://k12aipolicy.org/)), data as of 2026-12-17. Verify against official state sources.
 - Computer science standards links: Official state education agency pages, cross-checked against the [CSTA and IACE K-12 Computer Science Standards Comparison Report](https://csteachers.org/wp-content/uploads/2026/03/State-K-12-Computer-Science-Standards-Comparison-Report.pdf). Adoption years come from public summaries and should be verified at the linked official source.
 
 [Back to all 50 states and DC](index.md) | [State alignment sources](sources.md) | [How to refresh this data](README-data.md)
