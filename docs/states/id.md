@@ -9,7 +9,7 @@
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
 
 > **Note: Idaho K-12 AI Guidance (Policy or law)**  
-> **Document:** [Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf)  
+> **Document:** [Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/)  
 > **Issuing agency:** Idaho Legislature; Idaho Dept. of Education  
 > **Publication date:** 2026-08 | **Last verified:** 2026-10-28  
 > **Explicit AI standards in ELA and Social Studies:** 0 matched standards in Learning Commons ELA and Social Studies frameworks. Anchor local AI expectations in Idaho's AI guidance above, state CS standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), and [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy).
@@ -19,7 +19,7 @@
 ### State K-12 AI Guidance and Policy
 
 - **Status:** Policy or law
-- **Document:** [Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf)
+- **Document:** [Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/)
 - **Issuing agency:** Idaho Legislature; Idaho Dept. of Education
 - **Publication date:** 2026-08
 - **Last verified:** 2026-10-28 (via K-12 AI Policy Tracker)
@@ -64,7 +64,7 @@ Up to three example standards per category are shown below under the CC BY 4.0 l
 
 **Kit focus:** Generative AI expectations, classroom permission levels, transparent student disclosure, staff review, academic integrity, tool vetting, and district AI readiness.
 
-No explicit artificial intelligence references were matched in Idaho's current Learning Commons ELA and Social Studies frameworks. Use Idaho's [AI guidance](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
+No explicit artificial intelligence references were matched in Idaho's current Learning Commons ELA and Social Studies frameworks. Use Idaho's [AI guidance](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/), state computer science standards, and this kit's [Student Guidelines](../student-guidelines.md#1-generative-ai), [Staff Guidelines](../staff-guidelines.md#domain-1-generative-ai), [K-12 Scope and Sequence](../scope-and-sequence.md#domain-1-generative-ai-literacy), [Common Sense Media AI Guidance](../common-sense-media-ai/index.md), [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), [ISTE+ASCD AI-Ready Graduate](../iste-ai-ready-graduate/index.md), and [Family and Parent FAQ](../family-faq.md) to establish explicit AI expectations.
 
 #### Using technology to produce, publish, and collaborate (ELA) (2 matched standards)
 
@@ -99,7 +99,7 @@ No explicit artificial intelligence references were matched in Idaho's current L
 
 ## How to Use This in Your District
 
-- [ ] Review Idaho's current AI guidance ([Idaho Code Title 33 Ch. 70 + Generative AI in Education Framework](https://legislature.idaho.gov/wp-content/uploads/statutesrules/idstat/Title33/T33CH70.pdf)) and check for state updates published after 2026-10-28.
+- [ ] Review Idaho's current AI guidance ([Idaho Code Title 33 Ch. 69 (33-6901 and 33-6902) + Generative AI in Education Framework](https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH69/SECT33-6901/)) and check for state updates published after 2026-10-28.
 - [ ] Review Idaho's [computer science standards](https://www.sde.idaho.gov/wp-content/uploads/2025/08/ICS-Computer-Science-Standards.pdf) and confirm the adoption year (2024) and grade-band requirements at the official state agency page.
 - [ ] Map the related Idaho ELA and Social Studies standards above into your district's [K-12 Scope and Sequence](../scope-and-sequence.md), [Student Guidelines](../student-guidelines.md), and [Student Quick Reference Card](../quick-reference-students.md).
 - [ ] Start with a clear instructional need using the [Problem-of-Practice Front Door](../problem-of-practice/index.md), check operational readiness with [CoSN K-12 AI Readiness](../cosn-ai-readiness/index.md), and pair classroom lessons with [Common Sense Media AI Literacy](../common-sense-media-ai/index.md) and [ISTE+ASCD AI-Ready Graduate Outcomes](../iste-ai-ready-graduate/index.md).
@@ -109,10 +109,10 @@ No explicit artificial intelligence references were matched in Idaho's current L
 
 ### Learning Commons Knowledge Graph (CC BY 4.0)
 
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-ELA-Literacy.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://sde.idaho.gov/academic/shared/social-studies/ICS-Social-Studies.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/topics/admin-rules/files/negotiated-rulemaking/Idaho-K-12-State-Standards-for-Mathematics.pdf.
-- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/shared/science/ics-science-legislative.pdf.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho English Language Arts standards provided by Idaho State Department of Education, available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Social Studies standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Mathematics standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
+- Knowledge Graph is provided by Learning Commons under the CC BY-4.0 license. Idaho Science standards provided by Idaho State Department of Education available at https://www.sde.idaho.gov/academic/standards/.
 
 ### AI Guidance and Computer Science Standards Sources
 

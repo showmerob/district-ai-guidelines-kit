@@ -6,6 +6,8 @@ Any K-12 school district can copy, adapt, and publish these files without starti
 
 > **About this compilation:** This toolkit is a practical compilation of existing research, standards, and K-12 practitioner guidance, translated into repeatable school workflows. It is not original empirical research and is not legal advice. See [Research Basis and Sources](docs/sources.md) for the peer-reviewed studies, health advisories, and national/international frameworks that ground the guidelines.
 
+This kit compiles existing research and practitioner guidance into repeatable school processes.
+
 ## How to Use This Kit
 
 <img src="assets/roadmap.svg" alt="Nine-step roadmap for using the District AI Guidelines Starter Kit. Phase 1, Frame the problem, covers steps 1 through 5: Problem of practice (Should we? Could we? Then how.), Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2, Explore, covers step 6: Explore solutions with consistent vendor due diligence. Phase 3, Learn forward, covers step 7: Pilot and learn forward to decide whether to scale, pause, or sunset. Phase 4, Guardrails and adoption, covers steps 8 and 9: Guidelines (staff, students, families, and scope and sequence) and Adopt (board policy, board memo, training, and rollout). Two supporting tracks run beneath the steps: a Readiness track using CoSN K-12 Gen AI readiness tools tied to steps 2, 3, and 6 through 9, and a Literacy track using Common Sense Media AI literacy lessons, family guides, and risk reviews tied to steps 6, 8, and 9.">
