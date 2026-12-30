@@ -257,7 +257,7 @@
         "Keep student PII, IEP/504 records, gradebooks, and confidential personnel or district files strictly inside district-managed systems (SIS, LMS, or official special education platforms)."
       );
       guardrails.push(
-        "Verify whether an alternative tool is listed on {{APPROVED_TOOLS_URL}} with a signed Data Privacy Agreement (DPA) explicitly permitting this data category before any use."
+        "Verify whether an alternative tool is listed on [Approved tools web address] with a signed Data Privacy Agreement (DPA) explicitly permitting this data category before any use."
       );
       if (isIep) {
         guardrails.push(
@@ -269,7 +269,7 @@
         );
       }
       guardrails.push(
-        "Report any accidental upload of student PII or confidential records to {{PRIVACY_CONTACT_EMAIL}} right away."
+        "Report any accidental upload of student PII or confidential records to [Privacy contact email] right away."
       );
     }
 
@@ -281,9 +281,9 @@
         ]
       : [
           "Cancel or clear the prompt before submitting any protected student or staff records.",
-          "Check {{APPROVED_TOOLS_URL}} or email {{PRIVACY_CONTACT_EMAIL}} to confirm whether a district-vetted workflow exists.",
+          "Check [Approved tools web address] or email [Privacy contact email] to confirm whether a district-vetted workflow exists.",
           "Complete sensitive record work directly in district-secured systems with full educator and team oversight.",
-          "If student PII was already entered into an unapproved platform, stop using it and notify {{PRIVACY_CONTACT_EMAIL}} immediately."
+          "If student PII was already entered into an unapproved platform, stop using it and notify [Privacy contact email] immediately."
         ];
 
     var disclosureHeading = isStudent
@@ -294,13 +294,13 @@
       : "Disclosure cannot authorize entering PII into an unapproved tool. Use this template to request a privacy review or report an accidental upload.";
     var disclosureText = isStudent
       ? "Hi [Teacher Name], I want to make sure I protect my privacy while working on [Assignment Name]. Which district-approved tool or offline resource should I use without entering personal information?"
-      : "To: {{PRIVACY_CONTACT_EMAIL}}\nSubject: AI Tool Privacy Review / Guidance Request (" +
+      : "To: [Privacy contact email]\nSubject: AI Tool Privacy Review / Guidance Request (" +
         TASKS[task].label +
         ")\n\nHello Privacy Team, I am reviewing a " +
         TASKS[task].label.toLowerCase() +
         " workflow as a " +
         ROLES[role].label.toLowerCase() +
-        " that involves protected student records. Before entering any student information into an AI tool, please confirm whether a district-approved platform on {{APPROVED_TOOLS_URL}} is authorized for this data type or advise on the approved district workflow.";
+        " that involves protected student records. Before entering any student information into an AI tool, please confirm whether a district-approved platform on [Approved tools web address] is authorized for this data type or advise on the approved district workflow.";
 
     return {
       tier: "red",
@@ -520,7 +520,7 @@
           rolePrefix +
           "you must keep all legally binding special education and Section 504 decisions grounded in individualized student data and multidisciplinary team judgment under IDEA, Section 504, and FERPA. Even without student PII, AI-generated goal stems or accommodation lists can omit legally required components, introduce non-measurable criteria, or fail to reflect individual student needs.",
         guardrails: [
-          "Use only a district-vetted tool listed on {{APPROVED_TOOLS_URL}} with a signed Data Privacy Agreement.",
+          "Use only a district-vetted tool listed on [Approved tools web address] with a signed Data Privacy Agreement.",
           isDeid
             ? "Verify complete de-identification before prompting: strip student names, initials, birthdates, unique disability combinations, specific evaluation scores, school name, and dates."
             : "Keep prompts strictly generic (for example, measurable SMART goal structures or universal accessibility checklists) with zero student-specific information.",
@@ -552,7 +552,7 @@
         rationale:
           "Family communications shape school-home trust and equity. District Staff Guidelines (Domains 1 and 4) permit using a district-approved AI tool to draft outlines or simplify reading levels for general notices, but require human review for factual accuracy, tone, cultural responsiveness, and verified human review for any sensitive translations.",
         guardrails: [
-          "Use only a district-approved tool on {{APPROVED_TOOLS_URL}}.",
+          "Use only a district-approved tool on [Approved tools web address].",
           isDeid
             ? "Keep all student names, grades, attendance figures, disciplinary incidents, and family contact details out of the AI prompt; add personalized details only inside your district messaging system after drafting."
             : "Keep the prompt focused on general school or classroom announcements with zero student-specific details.",
@@ -584,7 +584,7 @@
             rolePrefix +
             "you can safely use a district-approved AI tool with zero student data to draft rubric descriptors, check clarity of scoring criteria, or generate generic formative feedback stems for common misconceptions. Educator judgment remains central whenever applying those criteria to real student work.",
           guardrails: [
-            "Use a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+            "Use a district-approved AI tool listed on [Approved tools web address].",
             "Keep prompts limited to standards, assignment directions, and generic rubric language - include no student writing or records.",
             "Never rely on automated AI detection tools as standalone proof of academic dishonesty (Liang et al., 2023)."
           ],
@@ -609,7 +609,7 @@
         rationale:
           "District Staff Guidelines (Domains 1, 3, and 5) and U.S. Department of Education OET guidance require keeping a qualified human educator at the center of assessment. AI may assist with rough formative feedback ideas on anonymized samples in a district-approved tool, but AI must never automatically assign final grades, evaluate personnel, or serve as standalone proof of cheating.",
         guardrails: [
-          "Use only a district-approved AI tool on {{APPROVED_TOOLS_URL}} whose Data Privacy Agreement forbids training on school inputs.",
+          "Use only a district-approved AI tool on [Approved tools web address] whose Data Privacy Agreement forbids training on school inputs.",
           "Strip all names, student IDs, headers, file metadata, and uniquely identifying personal stories before prompting.",
           "Never allow an AI tool to generate or post final grades automatically, and never use AI for staff personnel evaluations.",
           "Do not use AI detector percentages as standalone evidence of academic misconduct; review revision history and talk with the student first."
@@ -639,7 +639,7 @@
             rolePrefix +
             "using a district-approved AI tool with zero student data for instructional planning saves preparation time while keeping student privacy fully protected. Treat every output as a rough first draft and verify content accuracy, grade-level fit, accessibility, and cultural relevance before classroom use.",
           guardrails: [
-            "Use a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+            "Use a district-approved AI tool listed on [Approved tools web address].",
             "Keep prompts focused on standards, topics, and general instructional goals without entering student details.",
             "Ensure planned lessons preserve student thinking, include off-screen balance, and state the classroom AI permission level (Level 0 to 3) clearly."
           ],
@@ -663,7 +663,7 @@
         rationale:
           "Using anonymized class-level patterns (such as common math errors or general reading-band distributions) in a district-approved tool can help design targeted small-group scaffolds, provided no individual student can be re-identified and the educator verifies every resulting task.",
         guardrails: [
-          "Use only a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+          "Use only a district-approved AI tool listed on [Approved tools web address].",
           "Remove all student names, initials, group sizes small enough to identify an individual, and specific IEP/504 profiles before prompting.",
           "Check that differentiated tasks maintain high expectations and align with documented learning plans."
         ],
@@ -691,7 +691,7 @@
           rationale:
             "Modeling how to brainstorm with a district-approved AI tool - and showing students how to spot errors and keep their own thinking central - directly builds K-12 AI literacy (Domains 1, 4, and 5). Follow grade-band access rules: whole-class teacher demonstration in K-2, teacher-supervised approved tools in 3-5, and explicit assignment rules in 6-12.",
           guardrails: [
-            "Use only a district-approved AI tool vetted for your students' grade band on {{APPROVED_TOOLS_URL}}.",
+            "Use only a district-approved AI tool vetted for your students' grade band on [Approved tools web address].",
             "State the assignment AI permission label upfront (Level 1: Planning Only or Level 3: Guided Collaboration) and never require students to create personal accounts on external AI platforms.",
             "Require an offline or non-AI option whenever a student lacks approved access or learns better offline.",
             "Remind students before opening screens never to type personal details into any prompt."
@@ -716,7 +716,7 @@
         rationale:
           "Building classroom brainstorming prompts from anonymized student questions or misconceptions can make activities more relevant, provided all student identifiers are removed, only district-approved tools are used, and classroom rules are clearly disclosed.",
         guardrails: [
-          "Use only a district-approved tool vetted for the grade band on {{APPROVED_TOOLS_URL}}.",
+          "Use only a district-approved tool vetted for the grade band on [Approved tools web address].",
           "Strip names, unique personal anecdotes, and identifiable phrasing from any class samples before entering them.",
           "Set an explicit assignment AI permission level (Level 1 to 3) and provide an accessible offline option."
         ],
@@ -744,7 +744,7 @@
             rolePrefix +
             "using a district-approved AI tool with public, non-sensitive topics is an effective way to explore background concepts or organize research questions. Because generative AI can fabricate citations and misstate policy or scientific findings, every fact and reference must be verified against authoritative primary sources.",
           guardrails: [
-            "Use a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+            "Use a district-approved AI tool listed on [Approved tools web address].",
             "Enter only public or non-confidential information - never paste unreleased district budgets, security plans, legal advice, or personnel matters.",
             "Never rely on AI-generated citations, legal interpretations, or statistics without reading the original source."
           ],
@@ -768,7 +768,7 @@
         rationale:
           "Summarizing de-identified survey themes or aggregate program trends in a district-approved AI tool can speed up analysis, but carries re-identification risk for small subgroups and risk of mathematical or interpretive errors. Human verification and transparent disclosure are required.",
         guardrails: [
-          "Use only a district-approved tool on {{APPROVED_TOOLS_URL}} with a signed Data Privacy Agreement prohibiting model training on inputs.",
+          "Use only a district-approved tool on [Approved tools web address] with a signed Data Privacy Agreement prohibiting model training on inputs.",
           "Suppress small-cell counts and remove open-ended comments that could identify individual students, families, or staff members.",
           "Never use AI to calculate official accountability metrics, legal compliance reports, or personnel evaluations without independent spreadsheet/statistical verification."
         ],
@@ -796,7 +796,7 @@
           rolePrefix +
           "using a district-approved AI tool with zero student or confidential data to draft routine outlines, meeting agendas, or plain-language copy is an approved productivity practice. Treat AI text as a rough first draft: review, fact-check, and edit every word so you remain fully accountable for the final document.",
         guardrails: [
-          "Use a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+          "Use a district-approved AI tool listed on [Approved tools web address].",
           "Keep prompts free of student PII, confidential personnel files, unreleased assessments, or district security details.",
           "Ensure final documents follow district accessibility practices (clear headings, plain language, and readable formatting)."
         ],
@@ -821,7 +821,7 @@
       rationale:
         "Drafting memos, grant narratives, or instructional case examples from de-identified context requires careful checking to prevent accidental re-identification, preserve factual accuracy, and keep human authorship and accountability transparent.",
       guardrails: [
-        "Use only a district-approved AI tool listed on {{APPROVED_TOOLS_URL}}.",
+        "Use only a district-approved AI tool listed on [Approved tools web address].",
         "Strip all student names, staff names, unique incidents, and identifying details before prompting.",
         "Never use AI to write confidential personnel evaluations, legal determinations, or student discipline narratives."
       ],

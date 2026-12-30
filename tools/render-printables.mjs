@@ -47,6 +47,7 @@ function renderOne(browser, htmlName) {
       "--headless=new",
       "--disable-gpu",
       "--no-sandbox",
+      "--no-pdf-header-footer",
       "--print-to-pdf-no-header",
       `--print-to-pdf=${pdfPath}`,
       fileUrl

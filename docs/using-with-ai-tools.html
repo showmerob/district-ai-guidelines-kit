@@ -510,7 +510,7 @@ Rules:
 <ol>
 <li>Sign in with your district-approved Google account and open Gemini.</li>
 <li>Look for the option to create a new <strong>Gem</strong> (a custom assistant with saved instructions and reference files).</li>
-<li>Give the Gem a clear name (for example, &quot;District AI Guidelines Drafting Helper&quot;) and add short instructions telling it to rely only on the uploaded kit files, keep <code>{{PLACEHOLDER}}</code> tokens intact, flag uncertainties, and avoid inventing laws or citations.</li>
+<li>Give the Gem a clear name (for example, &quot;District AI Guidelines Drafting Helper&quot;) and add short instructions telling it to rely only on the uploaded kit files, keep bracketed fill-in blanks intact, flag uncertainties, and avoid inventing laws or citations.</li>
 <li>Look for the option to attach or upload reference files and add the kit <code>.md</code> files needed for your task.</li>
 <li>Save the Gem and start a conversation using one of the starter prompts below.</li>
 </ol>
@@ -529,13 +529,13 @@ Rules:
 <li>Sign in with your district-approved account and look for the option to create a new <strong>Project</strong>.</li>
 <li>Name the project for your district&#39;s guidelines work and open the project&#39;s files or knowledge area.</li>
 <li>Upload the kit <code>.md</code> files relevant to the documents you are drafting or checking.</li>
-<li>If the project supports custom instructions, add a short rule to use only the uploaded kit files, keep <code>{{PLACEHOLDER}}</code> tokens intact, flag uncertainties, and never invent laws, citations, or statistics.</li>
+<li>If the project supports custom instructions, add a short rule to use only the uploaded kit files, keep bracketed fill-in blanks intact, flag uncertainties, and never invent laws, citations, or statistics.</li>
 <li>Start separate chats inside the project for each document or task.</li>
 </ol>
 <p><strong>Option 2: Create a Custom GPT</strong></p>
 <ol>
 <li>In your district-approved account, look for the option to create or configure a <strong>Custom GPT</strong> (availability depends on your district&#39;s workspace settings).</li>
-<li>Add clear instructions describing your drafting rules (use only uploaded kit files, preserve <code>{{PLACEHOLDER}}</code> tokens, list open questions, and do not invent legal citations).</li>
+<li>Add clear instructions describing your drafting rules (use only uploaded kit files, preserve bracketed fill-in blanks, list open questions, and do not invent legal citations).</li>
 <li>Look for the option to upload knowledge files and attach the kit <code>.md</code> files.</li>
 <li>Keep sharing settings restricted to your district team as directed by your administrator, then test the GPT with one starter prompt at a time.</li>
 </ol>
@@ -545,7 +545,7 @@ Rules:
 <li>Sign in with your district-approved Claude account and look for the option to create a new <strong>Project</strong>.</li>
 <li>Give the project a descriptive title (for example, &quot;District AI Guidelines Kit&quot;) and open the project knowledge section.</li>
 <li>Upload the kit <code>.md</code> files needed for your current phase of work.</li>
-<li>Add brief project instructions telling Claude to rely only on the uploaded project files, keep all <code>{{PLACEHOLDER}}</code> tokens intact, flag anything uncertain or needing a local policy decision, and never invent laws, citations, or statistics.</li>
+<li>Add brief project instructions telling Claude to rely only on the uploaded project files, keep all bracketed fill-in blanks intact, flag anything uncertain or needing a local policy decision, and never invent laws, citations, or statistics.</li>
 <li>Open a new chat inside the project for each document you want to draft, adapt, or check.</li>
 </ol>
 <h3 id="microsoft-copilot">Microsoft Copilot<a class="heading-anchor" href="#microsoft-copilot" aria-label="Link to section: Microsoft Copilot">#</a></h3>
@@ -554,7 +554,7 @@ Rules:
 <li>Upload the kit <code>.md</code> files (or only the files for your current task) into a controlled folder in your district&#39;s Microsoft 365 environment, such as SharePoint or OneDrive, with permissions limited to your planning team.</li>
 <li>Sign in to <strong>Microsoft 365 Copilot</strong> with your district work account.</li>
 <li>Where available in your district&#39;s Microsoft 365 setup, look for the option to create a Copilot <strong>agent</strong> or <strong>notebook</strong> grounded on that SharePoint or OneDrive folder (or reference the specific kit files directly in your Copilot prompt).</li>
-<li>Add instructions telling Copilot to use only the grounded kit files, keep <code>{{PLACEHOLDER}}</code> tokens intact, flag gaps or uncertainties, and avoid inventing laws, citations, or statistics.</li>
+<li>Add instructions telling Copilot to use only the grounded kit files, keep bracketed fill-in blanks intact, flag gaps or uncertainties, and avoid inventing laws, citations, or statistics.</li>
 <li>Review all generated drafts inside your district documents and verify every section against the original kit files.</li>
 </ol>
 <h2 id="starter-prompts">Starter Prompts<a class="heading-anchor" href="#starter-prompts" aria-label="Link to section: Starter Prompts">#</a></h2>
@@ -572,7 +572,7 @@ Local context (no PII):
 
 Rules:
 1. Base all structure, five-domain categories, and core guardrails strictly on the uploaded kit files.
-2. Keep all {{PLACEHOLDER}} tokens intact exactly as written in the kit. Do not invent district names, emails, URLs, or dates.
+2. Keep all bracketed fill-in blanks intact exactly as written in the kit. Do not invent district names, emails, URLs, or dates.
 3. Flag any section where our team needs to make a local policy decision or where you are unsure how to adapt the template.
 4. Do not invent laws, regulations, citations, or statistics.
 5. End with a short bulleted list of open questions for our district planning team and legal counsel.
@@ -587,7 +587,7 @@ Rules:
 Rules:
 1. Match the reading level, tone, and developmental expectations shown for that grade band in docs/scope-and-sequence.md and docs/student-guidelines.md.
 2. Keep the adapted quick reference short enough to fit on a single printed page.
-3. Keep all {{PLACEHOLDER}} tokens intact exactly as written in the kit.
+3. Keep all bracketed fill-in blanks intact exactly as written in the kit.
 4. Flag anything you are unsure about, including any age-based account rule or consent requirement that the district must confirm locally.
 5. Do not invent laws, citations, or statistics, and do not add rules that contradict the uploaded kit files.
 </code></pre>
@@ -605,7 +605,7 @@ Local context (no PII):
 
 Rules:
 1. Rely only on the uploaded kit files for policy principles, safeguards, and answers.
-2. Keep all {{PLACEHOLDER}} tokens intact exactly as written in the kit.
+2. Keep all bracketed fill-in blanks intact exactly as written in the kit.
 3. Avoid technical jargon and legalistic phrasing while keeping every privacy and safety commitment accurate.
 4. Flag any family question that cannot be answered from the uploaded kit files and needs a local district decision.
 5. Do not invent laws, citations, vendor names, or statistics.
@@ -619,7 +619,7 @@ Rules:
 
 Rules:
 1. Follow every section and table in the uploaded template in order, including the &quot;should we&quot; and &quot;could we&quot; checks.
-2. Keep all {{PLACEHOLDER}} tokens intact and leave any blank line or field marked &quot;[Needs team input]&quot; if the notes do not provide that information.
+2. Keep all bracketed fill-in blanks intact and leave any blank line or field marked &quot;[Needs team input]&quot; if the notes do not provide that information.
 3. Do not recommend specific AI vendors or jump to a software solution in the problem statement.
 4. Flag anything you are unsure about, any missing evidence, and any assumptions that the team should verify.
 5. Do not invent laws, citations, data points, or statistics.
@@ -642,7 +642,7 @@ Please organize the summary into:
 
 Rules:
 1. Use only the uploaded kit files and the ratings I provide below.
-2. Keep any {{PLACEHOLDER}} tokens intact.
+2. Keep any bracketed fill-in blanks intact.
 3. Flag any rating, domain, or dependency you are unsure about rather than guessing.
 4. Do not invent CoSN checklist items, benchmark scores, laws, citations, or statistics.
 
@@ -663,7 +663,7 @@ Local context (no PII):
 
 Rules:
 1. Follow the structure and neutral, governance-focused tone of docs/board-memo-template.md.
-2. Keep all {{PLACEHOLDER}} tokens (such as {{BOARD_NAME}}, {{BOARD_POLICY_NUMBER}}, {{DISTRICT_NAME}}, {{EFFECTIVE_DATE}}, and {{REVIEW_DATE}}) intact.
+2. Keep all bracketed fill-in blanks (such as [Board name], [Policy number], [Your district name], [Effective date], and [Annual review date]) intact.
 3. Note clearly where legal counsel or superintendent review is still required before board submission.
 4. Flag anything you are unsure about or any attachment that still needs to be finalized.
 5. Do not invent laws, statutory citations, board policy numbers, or statistics.
@@ -683,7 +683,7 @@ Include columns for:
 
 Rules:
 1. Check only against the uploaded kit files and our state's uploaded page in docs/states/.
-2. Keep all {{PLACEHOLDER}} tokens intact if you suggest sample edits.
+2. Keep all bracketed fill-in blanks intact if you suggest sample edits.
 3. Flag any state guidance, law, or standard that needs direct verification against the state education agency's official website and legal counsel.
 4. Explicitly state when you are unsure whether a requirement applies or whether the draft satisfies it.
 5. Do not invent laws, statutory references, citations, or statistics that are not in the uploaded files.
