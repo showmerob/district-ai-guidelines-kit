@@ -26,6 +26,14 @@ Follow these rules in every file:
 5. **Static Markdown only.** Do not add build tools, JavaScript frameworks, or external dependencies.
 6. **Keep one-page references to one page.** If you add a line to a quick-reference file, trim or tighten elsewhere so it still fits on one printed page.
 
+## Google Docs and Google Sheets Copies
+
+Template pages include a "Make a Google Docs copy" button. Each button opens the matching native Google Doc in the shared Google Drive folder [K-12 Toolkits Editable Templates](https://drive.google.com/drive/folders/1jZ1i-xzju28hl9Fc5HghKKdTjDM1gt_P), where a visitor can save a personal copy.
+
+The mapping from each template to its Drive file ID lives in `data/google-drive-copies.json`, and `tools/build-site.mjs` reads it when it builds the pages.
+
+Keep the Drive copies in sync: whenever a template changes, update the matching Google Doc or Google Sheet in that folder (for example, upload the rebuilt Word or Excel file and replace the contents, keeping the same file so its ID and link stay the same). If a Drive file is replaced with a new ID, update `data/google-drive-copies.json` and rebuild the site with `node tools/build-site.mjs`.
+
 ## License Agreement
 
 By submitting a contribution to this repository, you agree that your written content is licensed under CC BY 4.0 (see [LICENSE-CONTENT.md](LICENSE-CONTENT.md)) and any code or HTML is licensed under the MIT License (see [LICENSE](LICENSE)).

@@ -145,6 +145,22 @@ function escapeHtml(str) {
     .replace(/"/g, "&quot;");
 }
 
+// Google Drive copies of the editable templates (data/google-drive-copies.json).
+// Each entry maps a template slug to the native Google Doc or Sheet that backs its
+// "Make a Google Docs copy" or "Make a Google Sheets copy" link.
+const GOOGLE_DRIVE_COPIES = (() => {
+  const file = path.join(ROOT, "data", "google-drive-copies.json");
+  if (!fs.existsSync(file)) return { docs: {}, sheets: {} };
+  return JSON.parse(fs.readFileSync(file, "utf8"));
+})();
+
+function googleDocsCopyButton(slug) {
+  const entry = GOOGLE_DRIVE_COPIES.docs && GOOGLE_DRIVE_COPIES.docs[slug];
+  if (!entry || !entry.id) return "";
+  const href = "https://docs.google.com/document/d/" + entry.id + "/copy";
+  return '<a class="btn btn-secondary" href="' + escapeAttr(href) + '" target="_blank" rel="noopener">Make a Google Docs copy</a>';
+}
+
 function escapeAttr(str) {
   return escapeHtml(str).replace(/'/g, "&#39;");
 }
@@ -642,6 +658,7 @@ function renderDownloadActionBar(mdRelPath, currentHtmlPath, rawMd) {
     );
   }
   actions.push(
+    googleDocsCopyButton(slug),
     '<button type="button" class="btn btn-secondary" data-copy-template>Copy text</button>'
   );
 
@@ -653,7 +670,7 @@ function renderDownloadActionBar(mdRelPath, currentHtmlPath, rawMd) {
     <p class="download-bar-sub">Includes plain-language <strong>[Your ...]</strong> blanks ready to replace with your district's details.</p>
   </div>
   <div class="download-bar-actions">
-    ${actions.join("\n    ")}
+    ${actions.filter(Boolean).join("\n    ")}
   </div>
   <details class="gdocs-disclosure">
     <summary>Open in Google Docs</summary>
