@@ -308,6 +308,8 @@ function buildIndexMarkdown(statesData, crosswalk) {
   return [
     "# State Alignment: All 50 States and DC",
     "",
+    "> **Reference page for your state:** These state pages show how this kit connects to each state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-ai-guidelines-kit-starter-word-kit.zip), then use your state's page to add local requirements.",
+    "",
     "This section connects the District AI Guidelines Starter Kit to public standards and AI policy references across all 50 U.S. states and the District of Columbia. Select your state below to see its current K-12 AI guidance or law, computer science standards, and related English Language Arts (ELA) and Social Studies standards mapped directly to sections of this kit.",
     "",
     "> **Note: How this alignment works**  ",
@@ -597,10 +599,15 @@ function buildStateMarkdown(state, statesData, crosswalk) {
     relatedLawSection.push("");
   }
 
+  const stateReferenceBanner =
+    "> **Reference page for your state:** This page shows how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-ai-guidelines-kit-starter-word-kit.zip), then use this page to add your state's specific requirements.";
+
   return [
     `# ${cleanText(state.name)} (${state.code}) State Alignment`,
     "",
     badgesHtml,
+    "",
+    stateReferenceBanner,
     "",
     `**Alignment status:** ${honestStatusLine}`,
     "",

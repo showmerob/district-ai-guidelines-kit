@@ -42,6 +42,82 @@ Before you load any kit files or local notes into an AI assistant, follow these 
 >
 > AI assistants can misread templates, drop important guardrails, or state outdated rules with confidence. Every AI-generated draft, summary, or gap list must be reviewed and edited by district staff, checked against this kit's source files and your state's current requirements, and reviewed by the appropriate district leaders (and legal counsel where board policies, legal compliance, or contracts are involved) before adoption or sharing.
 
+## Quick-Start Prompt Pack (5 Minutes)
+
+> **Note: Prefer not to use AI?** You do not need an AI assistant to use this kit. Go to [Start Here in 15 Minutes](../start-here.md) to download ready-to-edit Word templates and fill in the blanks directly.
+
+If you want to draft your first district document quickly with a district-approved AI assistant:
+
+1. **Download the one-click [AI Prompt Bundle (.zip)](../downloads/district-ai-guidelines-kit-ai-prompt-bundle.zip)** (includes all 11 core Markdown templates, `CUSTOMIZE.md`, and `README-AI-PROMPTS.txt`).
+2. **Upload only the 1 or 2 files you need** into your district-approved AI account (never include student or staff PII).
+3. **Copy and paste one quick prompt below**, fill in the bracketed details, and review every line of the output with your team.
+
+### Quick Prompt 1: Tailor Staff Guidelines for Your District
+
+```text
+Using ONLY the uploaded staff-guidelines.md file, create a tailored first draft of Staff Technology and AI Guidelines for our K-12 school district.
+
+Local context (no student or staff PII):
+- Grade levels served: [e.g., K-12]
+- Device model: [e.g., shared carts in K-2, 1:1 Chromebooks in 3-12]
+- Key local rules to include: [e.g., no direct student AI accounts under age 13, bell-to-bell phone policy, 15-day tool privacy review]
+
+Rules:
+1. Keep the five technology domains and all core privacy and assessment integrity guardrails intact.
+2. Replace technical placeholders with friendly blanks like [Your district name] where local details are not provided.
+3. Do not invent laws, policy numbers, citations, or vendor names.
+4. End with a short list of 3 to 5 decisions our leadership team should confirm before sharing this draft.
+```
+
+### Quick Prompt 2: Create a Plain-Language Family FAQ
+
+```text
+Using ONLY the uploaded family-faq.md file, draft a clear, welcoming Family FAQ at an 8th-grade reading level that is easy to translate into multiple home languages.
+
+Local context (no PII):
+- Grade levels served: [e.g., PreK-12]
+- Top family questions we are hearing: [e.g., student data privacy, homework AI rules, elementary screen time]
+
+Rules:
+1. Rely only on the uploaded file for privacy commitments, age rules, and classroom expectations.
+2. Keep blanks like [Your district name] and [Contact email] intact so our team can fill them in.
+3. Avoid jargon and legal fine print while keeping every safeguard accurate.
+4. List any local questions that still need a district decision.
+```
+
+### Quick Prompt 3: Turn Team Notes into a Problem-of-Practice Draft
+
+```text
+Using ONLY the uploaded template-problem-of-practice.md file and the de-identified meeting notes below, draft a completed Problem-of-Practice Statement.
+
+Rules:
+1. Follow every section in order, including the "Should We" and "Could We" checks.
+2. Mark missing details as [Needs team input] instead of guessing.
+3. Do not recommend any AI vendor or software product.
+4. Flag any assumptions or equity/privacy risks our team should verify.
+
+De-identified team notes (no student or staff names):
+[Paste cleaned notes here]
+```
+
+### Quick Prompt 4: Draft a Short Board Memo
+
+```text
+Using ONLY the uploaded board-memo-template.md and policy-adoption-template.md files, draft a one-page school board memo for [first reading / final adoption].
+
+Local context (no PII):
+- Groups consulted so far: [e.g., teachers, principals, students, families, legal counsel]
+- Rollout highlights: [e.g., back-to-school staff training, one-page quick-reference cards, annual review]
+
+Rules:
+1. Keep the governance-focused tone and structure of board-memo-template.md.
+2. Keep placeholders like [Board name], [Policy number], and [Effective date] clearly marked.
+3. Flag where legal counsel or superintendent review is still needed.
+4. Do not invent statutes, policy codes, or statistics.
+```
+
+Want assistant-specific setup steps (Google Gemini, ChatGPT, Claude, or Microsoft Copilot) and more specialized prompts? Continue reading below.
+
 ## Which Files to Load
 
 Because every file in this kit is plain Markdown (`.md`), you can give an assistant clean source text without reformatting. You have three general options for providing files:

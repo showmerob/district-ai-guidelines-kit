@@ -40,6 +40,7 @@ const JOURNEY_MAP = {
   "docs/problem-of-practice/template-pilot-plan.md": { steps: [7], pill: "Step 7 of 9", tone: "primary" },
   "docs/index.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/staff-guidelines.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
+  "docs/sample-staff-guidelines.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/student-guidelines.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/scope-and-sequence.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
   "docs/teacher-classroom-checklist.md": { steps: [8], pill: "Step 8 of 9", tone: "guidelines" },
@@ -79,7 +80,47 @@ const QUICK_REF_MAP = {
   }
 };
 
+const CORE_DOWNLOAD_MAP = {
+  "docs/staff-guidelines.md": "staff-guidelines",
+  "docs/student-guidelines.md": "student-guidelines",
+  "docs/family-faq.md": "family-faq",
+  "docs/policy-adoption-template.md": "policy-adoption-template",
+  "docs/board-memo-template.md": "board-memo-template",
+  "docs/scope-and-sequence.md": "scope-and-sequence",
+  "docs/teacher-classroom-checklist.md": "teacher-classroom-checklist",
+  "docs/problem-of-practice/template-problem-of-practice.md": "template-problem-of-practice",
+  "docs/problem-of-practice/template-use-case-prioritization.md": "template-use-case-prioritization",
+  "docs/problem-of-practice/template-learning-agenda.md": "template-learning-agenda",
+  "docs/problem-of-practice/template-pilot-plan.md": "template-pilot-plan"
+};
+
+const FRIENDLY_PLACEHOLDER_MAP = {
+  "{{DISTRICT_NAME}}": "[Your district name]",
+  "{{DISTRICT_SHORT_NAME}}": "[Short district name]",
+  "{{SCHOOL_YEAR}}": "[School year]",
+  "{{EFFECTIVE_DATE}}": "[Effective date]",
+  "{{REVIEW_DATE}}": "[Annual review date]",
+  "{{CONTACT_EMAIL}}": "[Contact email]",
+  "{{PRIVACY_CONTACT_EMAIL}}": "[Privacy contact email]",
+  "{{APPROVED_TOOLS_URL}}": "[Approved tools web address]",
+  "{{BOARD_NAME}}": "[Board name]",
+  "{{BOARD_POLICY_NUMBER}}": "[Policy number]",
+  "{{BOARD_MEETING_DATE}}": "[Board meeting date]",
+  "{{SUPERINTENDENT_NAME}}": "[Superintendent name]",
+  "{{MEMO_AUTHOR_NAME}}": "[Memo author name and title]",
+  "{{STUDENT_HANDBOOK_POLICY}}": "[Student handbook policy reference]",
+  "{{EMPLOYEE_HANDBOOK_POLICY}}": "[Employee handbook policy reference]",
+  "{{PROCUREMENT_CONTACT_EMAIL}}": "[Procurement contact email]",
+  "{{BOARD_APPROVAL_THRESHOLD}}": "[Board approval dollar threshold]",
+  "{{STATE_NAME}}": "[State name]",
+  "[Tool Name]": "[Name of approved AI tool]",
+  "[target user]": "[Role, such as 5th grade teacher]",
+  "[goal]": "[What you want AI to help with]",
+  "[rationale tied to district learning goals]": "[How this supports district learning goals]"
+};
+
 const PRINTABLE_LABELS = {
+  "getting-started-checklist.html": "Getting started checklist",
   "quick-reference-staff.html": "Staff quick reference card",
   "quick-reference-students.html": "Student quick reference card",
   "quick-reference-families.html": "Family quick reference card",
@@ -143,7 +184,7 @@ function relHref(fromHtmlPath, targetPath) {
 }
 
 function listMarkdownFiles() {
-  const topLevel = ["README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md"];
+  const topLevel = ["start-here.md", "README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md"];
   const found = [];
 
   for (const name of topLevel) {
@@ -207,6 +248,8 @@ function buildNavGroups(printableLinks) {
       tone: "primary",
       items: [
         { label: "Home", href: "index.html" },
+        { label: "Start here in 15 minutes", href: "start-here.html" },
+        { label: "Completed sample (Staff)", href: "docs/sample-staff-guidelines.html" },
         { label: "About this kit", href: "README.html" },
         { label: "Customize", href: "CUSTOMIZE.html" },
         { label: "Use with AI assistants", href: "docs/using-with-ai-tools.html" }
@@ -336,6 +379,7 @@ function buildNavGroups(printableLinks) {
 }
 
 const PAGER_ORDER = [
+  { href: "start-here.html", label: "Start here in 15 minutes" },
   { href: "README.html", label: "About this kit" },
   { href: "docs/problem-of-practice/index.html", label: "Problem-of-practice front door" },
   { href: "docs/problem-of-practice/frame-the-problem.html", label: "Frame the problem" },
@@ -349,6 +393,7 @@ const PAGER_ORDER = [
   { href: "docs/problem-of-practice/sources.html", label: "Problem-of-practice sources" },
   { href: "docs/index.html", label: "Kit overview" },
   { href: "docs/staff-guidelines.html", label: "Staff guidelines" },
+  { href: "docs/sample-staff-guidelines.html", label: "Completed sample: Staff guidelines" },
   { href: "docs/student-guidelines.html", label: "Student guidelines" },
   { href: "docs/scope-and-sequence.html", label: "K-12 scope and sequence" },
   { href: "docs/teacher-classroom-checklist.html", label: "Teacher classroom checklist" },
@@ -561,6 +606,67 @@ function renderPager(currentHtmlPath, statePagerOrder) {
   return `<nav class="pager" aria-label="Page pagination">\n${prevHtml}\n${nextHtml}\n</nav>`;
 }
 
+function toFriendlyPlainText(rawMd) {
+  let out = String(rawMd)
+    .replace(/\r\n/g, "\n")
+    .replace(/\s+[\u2013\u2014]\s+/g, ": ")
+    .replace(/[\u2013\u2014]/g, "-")
+    .replace(/```mermaid[\s\S]*?```/gi, "[Visual diagram: see the online page or the diagram description below.]");
+
+  for (const [token, friendly] of Object.entries(FRIENDLY_PLACEHOLDER_MAP)) {
+    out = out.split(token).join(friendly);
+  }
+  out = out.replace(/\{\{([A-Z0-9_]+)\}\}/g, (_m, key) => `[Your ${key.toLowerCase().replace(/_/g, " ")}]`);
+  out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_m, label, url) =>
+    /^https?:\/\//i.test(url) ? `${label} (${url})` : label
+  );
+  return out.trim() + "\n";
+}
+
+function renderDownloadActionBar(mdRelPath, currentHtmlPath, rawMd) {
+  const slug = CORE_DOWNLOAD_MAP[mdRelPath];
+  if (!slug) return "";
+
+  const wordRel = `downloads/word/${slug}.docx`;
+  const pdfRel = `downloads/pdf/${slug}.pdf`;
+  const actions = [];
+
+  if (fileExists(wordRel)) {
+    actions.push(
+      `<a class="btn btn-primary" href="${escapeAttr(relHref(currentHtmlPath, wordRel))}" download>Download Word (.docx)</a>`
+    );
+  }
+  if (fileExists(pdfRel)) {
+    actions.push(
+      `<a class="btn btn-secondary" href="${escapeAttr(relHref(currentHtmlPath, pdfRel))}" download>Download PDF</a>`
+    );
+  }
+  actions.push(
+    '<button type="button" class="btn btn-secondary" data-copy-template>Copy text</button>'
+  );
+
+  const plainText = toFriendlyPlainText(rawMd);
+
+  return `<section class="download-bar" aria-label="Get an editable copy">
+  <div class="download-bar-header">
+    <h2 class="download-bar-title">Get an editable copy</h2>
+    <p class="download-bar-sub">Includes plain-language <strong>[Your ...]</strong> blanks ready to replace with your district's details.</p>
+  </div>
+  <div class="download-bar-actions">
+    ${actions.join("\n    ")}
+  </div>
+  <details class="gdocs-disclosure">
+    <summary>Open in Google Docs</summary>
+    <ol>
+      <li>Click <strong>Download Word (.docx)</strong> above.</li>
+      <li>Upload the downloaded file to <strong>Google Drive</strong>.</li>
+      <li>Right-click the file in Google Drive and choose <strong>Open with &gt; Google Docs</strong> to get your own editable copy.</li>
+    </ol>
+  </details>
+  <textarea class="sr-only" aria-hidden="true" tabindex="-1" readonly data-template-plain-text>${escapeHtml(plainText)}</textarea>
+</section>`;
+}
+
 function renderWorksheetActions(mdRelPath, currentHtmlPath) {
   const slug = WORKSHEET_PDF_MAP[mdRelPath];
   const links = [];
@@ -652,10 +758,10 @@ function classifyCallout(blockquoteInnerHtml) {
   if (/important|warning|caution|not legal advice|danger|alert/i.test(lead)) {
     return "callout-warning";
   }
-  if (/attribution|copyright|independence|credit/i.test(lead)) {
+  if (/attribution|copyright|independence|credit|completed sample/i.test(lead)) {
     return "callout-attribution";
   }
-  if (/^(?:note|about this|district example|example|tip|ai note|reminder|key takeaway)\b/i.test(lead)) {
+  if (/^(?:note|about this|district example|example|tip|ai note|reminder|key takeaway|reference page|start here)\b/i.test(lead)) {
     return "callout-note";
   }
   return null;
@@ -842,6 +948,9 @@ function convertMarkdownPage(mdRelPath, navGroups, statePagerOrder) {
         }
         const safeCode = escaped ? code : escapeHtml(code.replace(/\n$/, "") + "\n");
         const cls = lang ? ` class="language-${escapeAttr(lang)}"` : "";
+        if (mdRelPath === "docs/using-with-ai-tools.md") {
+          return `<div class="prompt-block">\n<div class="prompt-block-bar"><span class="prompt-block-label">Ready-to-paste prompt</span><button type="button" class="prompt-copy-btn" data-copy-prompt>Copy prompt</button></div>\n<pre><code${cls}>${safeCode}</code></pre>\n</div>\n`;
+        }
         return `<pre><code${cls}>${safeCode}</code></pre>\n`;
       },
 
@@ -923,12 +1032,14 @@ function convertMarkdownPage(mdRelPath, navGroups, statePagerOrder) {
   const jsHref = relHref(outHtmlPath, "assets/js/site.js");
   const iconHref = relHref(outHtmlPath, "assets/kit-icon.svg");
   const homeHref = relHref(outHtmlPath, "index.html");
+  const startHereHref = relHref(outHtmlPath, "start-here.html");
   const licenseHref = relHref(outHtmlPath, "LICENSE");
   const contentLicenseHref = relHref(outHtmlPath, "LICENSE-CONTENT.html");
 
   const navHtml = renderNavHtml(navGroups, outHtmlPath, navCtx.activeNavHref);
   const breadcrumbsHtml = renderBreadcrumbs(outHtmlPath, navCtx, pageTitlePlain);
   const journeyHtml = renderJourneyBlock(mdRelPath, navCtx);
+  const downloadBarHtml = renderDownloadActionBar(mdRelPath, outHtmlPath, rawMd);
   const worksheetActionsHtml = isWorksheet ? renderWorksheetActions(mdRelPath, outHtmlPath) : "";
   const quickRefPanelHtml = renderQuickReferencePanel(mdRelPath, outHtmlPath);
   const pageTocHtml = !isWorksheet ? renderPageToc(tocItems) : "";
@@ -963,6 +1074,7 @@ function convertMarkdownPage(mdRelPath, navGroups, statePagerOrder) {
       </a>
       <div class="header-nav">
         <a class="header-link" href="${escapeAttr(homeHref)}">Home</a>
+        <a class="header-link header-link-primary" href="${escapeAttr(startHereHref)}">Start here in 15 min</a>
       </div>
     </div>
   </header>
@@ -992,6 +1104,7 @@ ${navHtml}
           ${journeyHtml}
           <h1 class="page-title">${pageTitleHtml}</h1>
         </div>
+        ${downloadBarHtml}
         ${worksheetActionsHtml}
         ${quickRefPanelHtml}
         ${pageTocHtml}

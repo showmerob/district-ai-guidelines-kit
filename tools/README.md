@@ -4,21 +4,26 @@ This folder contains the optional maintainer tool that turns the Markdown docume
 
 ## Source of Truth
 
-The Markdown files (`README.md`, `CUSTOMIZE.md`, `CONTRIBUTING.md`, `LICENSE-CONTENT.md`, and all files under `docs/`) are the single source of truth. Edit the Markdown files when updating guidelines, templates, or references.
+The Markdown files (`start-here.md`, `README.md`, `CUSTOMIZE.md`, `CONTRIBUTING.md`, `LICENSE-CONTENT.md`, and all files under `docs/`) are the single source of truth. Edit the Markdown files when updating guidelines, templates, or references.
 
 Generated `.html` files are committed next to each Markdown file (for example, `docs/staff-guidelines.md` produces `docs/staff-guidelines.html`) so GitHub Pages can serve the site directly from the repository root (`main` branch, `/` folder) with no build step during deployment.
 
 The root landing page (`index.html`) and error page (`404.html`) are maintained by hand and are not overwritten by the generator.
 
-## How to Regenerate HTML Pages
+## How to Regenerate Downloads, Printables, and HTML Pages
 
 From the repository root, run:
 
 ```bash
+node tools/build-states.mjs
+uv run --with python-docx --with openpyxl python3 tools/build_downloads.py
+node tools/render-printables.mjs
 node tools/build-site.mjs
 ```
 
-The script first runs `tools/build-states.mjs` to regenerate the State alignment Markdown pages (`docs/states/index.md` and all 51 jurisdiction pages) from `data/states.json` and `data/state-crosswalk.json`. It then reads every top-level Markdown guide and every Markdown file under `docs/`, converts them using `marked`, rewrites relative `.md` links to `.html`, adds shared navigation, breadcrumbs, journey progress indicators, callout styling, placeholder chips, accessible tables, and Mermaid diagram wrappers (loading `assets/vendor/mermaid.min.js` only on pages that include a diagram), and writes the corresponding `.html` file next to each source file.
+- `tools/build_downloads.py`: Converts the 11 core templates into editable Word (`.docx`) files, clean PDFs, `downloads/district-ai-guidelines-kit-starter-word-kit.zip`, and `downloads/district-ai-guidelines-kit-ai-prompt-bundle.zip`, replacing `{{PLACEHOLDER}}` tokens with plain-language `[Your ...]` blanks.
+- `tools/render-printables.mjs`: Renders printable HTML cards under `printables/` (by default `getting-started-checklist.html`, or `--all`) to PDF and PNG via headless Microsoft Edge.
+- `tools/build-site.mjs`: First runs `tools/build-states.mjs` to regenerate the State alignment Markdown pages (`docs/states/index.md` and all 51 jurisdiction pages) from `data/states.json` and `data/state-crosswalk.json`. It then reads every top-level Markdown guide and every Markdown file under `docs/`, converts them using `marked`, rewrites relative `.md` links to `.html`, adds shared navigation, breadcrumbs, journey progress indicators, "Get an editable copy" download bars on core templates, copy buttons on AI prompt blocks, callout styling, placeholder chips, accessible tables, and Mermaid diagram wrappers, and writes the corresponding `.html` file next to each source file.
 
 It also detects files present in `printables/` at build time and automatically links available print-ready cards and worksheet PDFs.
 

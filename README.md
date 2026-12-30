@@ -2,13 +2,15 @@
 
 An open-source, district-neutral set of K-12 technology and AI guidelines, quick-reference cards, scope and sequence tables, checklists, and school board templates.
 
-Any K-12 school district can copy, adapt, and publish these files without starting from a blank page. All documents are plain Markdown with no build step and no external dependencies.
+Any K-12 school district can download a free editable copy in Word or Google Docs, fill in the blanks, and publish local guidelines without starting from a blank page and without using GitHub.
+
+> **Start here in 15 minutes (no GitHub needed):** Open [Start Here in 15 Minutes](start-here.md) to pick your first template, or download the all-in-one [Starter Word Kit (.zip)](downloads/district-ai-guidelines-kit-starter-word-kit.zip) (11 ready-to-edit `.docx` templates). You can also view the [Completed Sample: Oak Valley USD Staff Guidelines](docs/sample-staff-guidelines.md) or print the [One-Page Getting Started Checklist (PDF)](printables/getting-started-checklist.pdf).
 
 > **About this compilation:** This toolkit is a practical compilation of existing research, standards, and K-12 practitioner guidance, translated into repeatable school workflows. It is not original empirical research and is not legal advice. See [Research Basis and Sources](docs/sources.md) for the peer-reviewed studies, health advisories, and national/international frameworks that ground the guidelines.
 
 This kit compiles existing research and practitioner guidance into repeatable school processes.
 
-## How to Use This Kit
+## How to Use This Kit (Full Nine-Step Process)
 
 <img src="assets/roadmap.svg" alt="Nine-step roadmap for using the District AI Guidelines Starter Kit. Phase 1, Frame the problem, covers steps 1 through 5: Problem of practice (Should we? Could we? Then how.), Cross-functional team, AI tool inventory, Prioritize use cases, and Learning agenda. Phase 2, Explore, covers step 6: Explore solutions with consistent vendor due diligence. Phase 3, Learn forward, covers step 7: Pilot and learn forward to decide whether to scale, pause, or sunset. Phase 4, Guardrails and adoption, covers steps 8 and 9: Guidelines (staff, students, families, and scope and sequence) and Adopt (board policy, board memo, training, and rollout). Two supporting tracks run beneath the steps: a Readiness track using CoSN K-12 Gen AI readiness tools tied to steps 2, 3, and 6 through 9, and a Literacy track using Common Sense Media AI literacy lessons, family guides, and risk reviews tied to steps 6, 8, and 9.">
 
@@ -96,10 +98,10 @@ Everything below is a one-file HTML page with a matching PDF and PNG preview in 
 
 | Quick-reference cards (one page each) | Worksheets (fill in by hand or on screen) |
 | :--- | :--- |
-| [Staff card](printables/quick-reference-staff.pdf) | [Problem of practice](printables/worksheet-problem-of-practice.pdf) |
-| [Student card](printables/quick-reference-students.pdf) | [Use case prioritization](printables/worksheet-use-case-prioritization.pdf) |
-| [Family card](printables/quick-reference-families.pdf) | [Learning agenda](printables/worksheet-learning-agenda.pdf) |
-| | [Pilot plan](printables/worksheet-pilot-plan.pdf) |
+| [Getting started checklist](printables/getting-started-checklist.pdf) | [Problem of practice](printables/worksheet-problem-of-practice.pdf) |
+| [Staff card](printables/quick-reference-staff.pdf) | [Use case prioritization](printables/worksheet-use-case-prioritization.pdf) |
+| [Student card](printables/quick-reference-students.pdf) | [Learning agenda](printables/worksheet-learning-agenda.pdf) |
+| [Family card](printables/quick-reference-families.pdf) | [Pilot plan](printables/worksheet-pilot-plan.pdf) |
 | | [Readiness self-assessment](printables/worksheet-readiness-self-assessment.pdf) |
 
 ## Who This Is For
@@ -137,6 +139,7 @@ This kit is designed to move a district from instructional purpose to structured
 
 | File | Description |
 | :--- | :--- |
+| [start-here.md](start-here.md) | 15-minute no-GitHub front door with direct Word/PDF downloads, quick picker table, and 3-step onboarding. |
 | [README.md](README.md) | Overview, recommended order, file guide, quick start, and license summary. |
 | [CUSTOMIZE.md](CUSTOMIZE.md) | Step-by-step guide to placeholders, local policy decisions, review, and rollout. |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Guidelines for suggesting improvements while keeping the kit district-neutral. |
@@ -157,7 +160,8 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/index.md](docs/index.md) | Kit overview, design principles, and how the documents fit together. |
 | [docs/sources.md](docs/sources.md) | Research basis and verified sources grounding the student, staff, and family guidelines. |
 | [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) | Guide to using this kit with AI assistants (Gemini, ChatGPT, Claude, Copilot): privacy cautions, setup steps, and starter prompts. |
-| [docs/staff-guidelines.md](docs/staff-guidelines.md) | Full staff guidelines organized by the five technology domains. |
+| [docs/staff-guidelines.md](docs/staff-guidelines.md) | Full staff guidelines organized by the five technology domains (recommended first template). |
+| [docs/sample-staff-guidelines.md](docs/sample-staff-guidelines.md) | Completed fictional sample (Oak Valley USD) showing what finished staff guidelines look like. |
 | [docs/student-guidelines.md](docs/student-guidelines.md) | Full student guidelines in plain language with grade-band notes. |
 | [docs/quick-reference-staff.md](docs/quick-reference-staff.md) | Printable one-page quick reference for teachers and staff. |
 | [docs/quick-reference-students.md](docs/quick-reference-students.md) | Printable one-page quick reference for students. |
@@ -177,23 +181,13 @@ This kit is designed to move a district from instructional purpose to structured
 | [docs/states/README-data.md](docs/states/README-data.md) | Maintainer guide for refreshing Learning Commons Knowledge Graph (CC BY 4.0), K-12 AI Policy Tracker, and CS standards data. |
 | [docs/states/sources.md](docs/states/sources.md) | State alignment sources and attribution for Learning Commons, K-12 AI Policy Tracker, CSTA/IACE comparison report, and the 50-state K-12 research dashboard. |
 
-## Quick Start for a District
+## Quick Start for a District (No GitHub Required)
 
-1. Start at [docs/problem-of-practice/index.md](docs/problem-of-practice/index.md) to define your problems of practice, assemble a cross-functional team, inventory current AI tools, and build a focused learning agenda before choosing tools.
-2. Read [docs/index.md](docs/index.md) to see how the core guidelines, checklists, and board templates set guardrails around your pilots and rollout.
-3. Follow [CUSTOMIZE.md](CUSTOMIZE.md) to replace placeholders such as `{{DISTRICT_NAME}}` and `{{EFFECTIVE_DATE}}` with your local details and make key policy decisions (approved tools list, age rules, privacy vetting, and integrity expectations). If your team uses a district-approved AI assistant to help draft or adapt documents, see [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) for privacy cautions, setup steps, and starter prompts.
-4. Cross-check operational readiness with [docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md) and pair classroom/family literacy supports from [docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md).
+1. Open [Start Here in 15 Minutes](start-here.md) and download a free editable copy of your first template (most districts start with [Staff Guidelines (.docx)](downloads/word/staff-guidelines.docx) or the complete [Starter Word Kit (.zip)](downloads/district-ai-guidelines-kit-starter-word-kit.zip)).
+2. Open the `.docx` file in Microsoft Word (or upload it to Google Drive and choose **Open with > Google Docs**) and replace the `[Your ...]` blanks with your district's details. See [CUSTOMIZE.md](CUSTOMIZE.md) for local policy decisions, or view the [Completed Sample](docs/sample-staff-guidelines.md) for an example.
+3. Check your state's reference page in [docs/states/index.md](docs/states/index.md) to add state-specific AI guidance, legislation, or standards.
+4. When you are ready for full district planning, follow the nine-step roadmap starting at [docs/problem-of-practice/index.md](docs/problem-of-practice/index.md), check operational readiness with [docs/cosn-ai-readiness/index.md](docs/cosn-ai-readiness/index.md), and pair classroom/family literacy supports from [docs/common-sense-media-ai/index.md](docs/common-sense-media-ai/index.md). If your team uses a district-approved AI assistant, see [docs/using-with-ai-tools.md](docs/using-with-ai-tools.md) for privacy cautions and the Quick-Start Prompt Pack.
 5. Run a stakeholder review cycle with teachers, students, families, school board members, and legal counsel, then publish and schedule an annual review date.
-
-## How to Fork on GitHub
-
-If your district wants to maintain its own version in GitHub and publish it with GitHub Pages:
-
-1. Select **Fork** in the upper-right corner of the GitHub repository page to create a copy under your district or personal GitHub account.
-2. Clone your fork locally, or edit files directly in the GitHub web interface.
-3. Follow [CUSTOMIZE.md](CUSTOMIZE.md) to update all placeholders and tailor local rules.
-4. To publish a simple website from your fork, open **Settings > Pages** in your repository, set the source branch to `main` and the folder to `/ (root)`, and save. The included [index.html](index.html) file acts as a ready-to-use landing page.
-5. Keep your fork updated each school year as tools, laws, and instructional practices change.
 
 ## License Summary
 
@@ -203,3 +197,19 @@ This project uses two open licenses:
 - **Written guidelines, tables, checklists, and templates (`docs/` and Markdown guides):** Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
 
 You are free to copy, edit, translate, print, and publish these materials for your district with attribution.
+
+## Advanced: For Technical Teams and GitHub Users
+
+If your district technology team wants to maintain its own version in GitHub, edit Markdown files directly, or publish a custom GitHub Pages site:
+
+1. Select **Fork** in the upper-right corner of the GitHub repository page to create a copy under your district or personal GitHub account.
+2. Clone your fork locally, or edit files directly in the GitHub web interface.
+3. Follow [CUSTOMIZE.md](CUSTOMIZE.md) to update all `{{PLACEHOLDER}}` tokens and tailor local rules.
+4. Optional local rebuild commands (from the repository root):
+   - Install Node dependencies once: `cd tools && npm install && cd ..`
+   - Regenerate state alignment Markdown pages: `node tools/build-states.mjs`
+   - Regenerate Word, PDF, and ZIP downloads: `uv run --with python-docx --with openpyxl python3 tools/build_downloads.py`
+   - Regenerate static HTML pages: `node tools/build-site.mjs`
+   - Render printable PDF/PNG cards: `node tools/render-printables.mjs`
+5. To publish a simple website from your fork, open **Settings > Pages** in your repository, set the source branch to `main` and the folder to `/ (root)`, and save. The included [index.html](index.html) file acts as a ready-to-use landing page.
+6. Keep your fork updated each school year as tools, laws, and instructional practices change.

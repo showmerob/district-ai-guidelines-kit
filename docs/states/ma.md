@@ -6,6 +6,8 @@
   <span class="state-badge state-badge--lc">Learning Commons: 237 related ELA and SS standards</span>
 </div>
 
+> **Reference page for your state:** This page shows how this kit connects to your state's standards and laws. The editable district templates are the same for every state. Start with [Start here in 15 minutes](../../start-here.md) or download the [Starter Word Kit (.zip)](../../downloads/district-ai-guidelines-kit-starter-word-kit.zip), then use this page to add your state's specific requirements.
+
 **Alignment status:** Aligned via Learning Commons (ELA and Social Studies digital and media literacy standards). Aligned via state published CS standards.
 
 > **Note: Massachusetts K-12 AI Guidance (Official guidance issued)**  

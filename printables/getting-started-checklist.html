@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Getting Started Checklist: District AI Guidelines Starter Kit</title>
+  <style>
+    :root {
+      --c-step1: #4338CA;
+      --c-step1-bg: #EEF2FF;
+      --c-step1-border: #C7D2FE;
+      --c-step2: #0F766E;
+      --c-step2-bg: #F0FDFA;
+      --c-step2-border: #99F6E4;
+      --c-step3: #1D4ED8;
+      --c-step3-bg: #EFF6FF;
+      --c-step3-border: #BFDBFE;
+      --c-step4: #C2410C;
+      --c-step4-bg: #FFF7ED;
+      --c-step4-border: #FED7AA;
+      --c-step5: #166534;
+      --c-step5-bg: #F0FDF4;
+      --c-step5-border: #BBF7D0;
+      --ink: #0F172A;
+      --ink-muted: #334155;
+      --surface: #FFFFFF;
+      --surface-alt: #F8FAFC;
+      --border: #CBD5E1;
+      --header-bg: #0F172A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    @page {
+      size: letter portrait;
+      margin: 0.4in;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.28;
+      color: var(--ink);
+      background: #E2E8F0;
+    }
+
+    @media screen {
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 0;
+      }
+      .page {
+        width: 8.5in;
+        height: 11in;
+        background: var(--surface);
+        padding: 0.4in;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+    }
+
+    @media screen and (min-width: 860px) {
+      body {
+        padding: 24px 16px;
+      }
+      .page {
+        box-shadow: 0 12px 32px rgba(15, 23, 42, 0.16);
+        border-radius: 4px;
+      }
+    }
+
+    @media print {
+      html,
+      body {
+        background: #FFFFFF !important;
+        color: #0F172A !important;
+        overflow: visible !important;
+      }
+      .page {
+        width: 100%;
+        height: 10.2in;
+        padding: 0;
+        box-shadow: none;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      .no-print,
+      button {
+        display: none !important;
+      }
+      .card-header, .step-card, .tip-strip, .card-footer {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+
+    .card-header {
+      background: var(--header-bg);
+      color: #FFFFFF;
+      border-radius: 8px 8px 0 0;
+      padding: 11px 14px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .header-main {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #FFFFFF;
+      color: #0F172A;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+
+    h1 {
+      font-size: 16.5pt;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      color: #FFFFFF;
+    }
+
+    .meta-inline {
+      font-size: 8.6pt;
+      color: #E2E8F0;
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    .tagline-box {
+      background: #1E293B;
+      border: 1.5px solid #475569;
+      border-radius: 6px;
+      padding: 7px 10px;
+      width: 2.3in;
+      flex-shrink: 0;
+    }
+
+    .tagline-lead {
+      font-size: 10.2pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.15;
+    }
+
+    .tagline-sub {
+      font-size: 8.5pt;
+      color: #E2E8F0;
+      line-height: 1.22;
+      margin-top: 2px;
+    }
+
+    .domain-stripe {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: 5px;
+      border-radius: 0 0 4px 4px;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .step-card {
+      display: grid;
+      grid-template-columns: 1.45in 1fr;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1.25px solid var(--s-border);
+      background: var(--surface);
+    }
+
+    .step-rail {
+      background: var(--s-color);
+      color: #FFFFFF;
+      padding: 9px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .step-num {
+      display: inline-block;
+      align-self: flex-start;
+      background: #FFFFFF;
+      color: var(--s-color);
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+
+    .step-title {
+      font-size: 10.5pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .step-time {
+      font-size: 8.2pt;
+      color: rgba(255, 255, 255, 0.9);
+      font-weight: 600;
+    }
+
+    .step-body {
+      padding: 8px 11px;
+      background: var(--s-bg);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .step-desc {
+      font-size: 9.8pt;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+
+    .checks {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--s-border);
+      border-radius: 4px;
+      padding: 5px 8px;
+    }
+
+    .checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 9.2pt;
+      line-height: 1.22;
+      color: var(--ink);
+    }
+
+    .box {
+      width: 13px;
+      height: 13px;
+      border: 1.8px solid var(--s-color);
+      border-radius: 3px;
+      background: #FFFFFF;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .s1 { --s-color: var(--c-step1); --s-bg: var(--c-step1-bg); --s-border: var(--c-step1-border); }
+    .s2 { --s-color: var(--c-step2); --s-bg: var(--c-step2-bg); --s-border: var(--c-step2-border); }
+    .s3 { --s-color: var(--c-step3); --s-bg: var(--c-step3-bg); --s-border: var(--c-step3-border); }
+    .s4 { --s-color: var(--c-step4); --s-bg: var(--c-step4-bg); --s-border: var(--c-step4-border); }
+    .s5 { --s-color: var(--c-step5); --s-bg: var(--c-step5-bg); --s-border: var(--c-step5-border); }
+
+    .tip-strip {
+      background: var(--surface-alt);
+      border: 1.25px solid var(--border);
+      border-left: 5px solid #4338CA;
+      border-radius: 6px;
+      padding: 7px 11px;
+      font-size: 9.2pt;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+
+    .tip-strip strong {
+      color: #1E1B4B;
+    }
+
+    .card-footer {
+      margin-top: auto;
+      padding-top: 7px;
+      border-top: 1.5px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 8.5pt;
+      color: var(--ink-muted);
+    }
+
+    .card-footer a {
+      color: #1D4ED8;
+      font-weight: 700;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="card-header">
+      <div class="header-main">
+        <span class="badge">One-Page Getting Started Checklist</span>
+        <h1>District AI Guidelines: 5 Steps to Launch</h1>
+        <div class="meta-inline">District AI Guidelines Starter Kit | No GitHub Account Required | Editable Word &amp; Google Docs</div>
+      </div>
+      <div class="tagline-box">
+        <div class="tagline-lead">Start in 15 minutes.</div>
+        <div class="tagline-sub">Download one editable template today, then grow into the full 9-step roadmap.</div>
+      </div>
+    </header>
+    <div class="domain-stripe" aria-hidden="true">
+      <div style="background:#4338CA"></div>
+      <div style="background:#0F766E"></div>
+      <div style="background:#1D4ED8"></div>
+      <div style="background:#C2410C"></div>
+      <div style="background:#166534"></div>
+    </div>
+
+    <main>
+      <section class="step-card s1" aria-label="Step 1: Pick your first document">
+        <div class="step-rail">
+          <span class="step-num">Step 1</span>
+          <div class="step-title">Pick Your First Document</div>
+          <div class="step-time">~3 minutes</div>
+        </div>
+        <div class="step-body">
+          <p class="step-desc">
+            Start with the <strong>Staff Technology and AI Guidelines</strong> (recommended first pick), or choose another core template based on your immediate need (Student Guidelines, Family FAQ, Board Policy, Board Memo, Scope &amp; Sequence, Teacher Checklist, or Problem-of-Practice Worksheets).
+          </p>
+          <ul class="checks">
+            <li><span class="box" aria-hidden="true"></span><span>Selected our first template (or Starter Word Kit .zip)</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Skimmed the completed Oak Valley USD sample</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card s2" aria-label="Step 2: Download and edit">
+        <div class="step-rail">
+          <span class="step-num">Step 2</span>
+          <div class="step-title">Download &amp; Edit</div>
+          <div class="step-time">~15 minutes</div>
+        </div>
+        <div class="step-body">
+          <p class="step-desc">
+            Click <strong>Download Word (.docx)</strong> to edit in Microsoft Word. Using Google Docs? Upload the <strong>.docx</strong> file to Google Drive, right-click it, and choose <strong>Open with &gt; Google Docs</strong>. Replace every highlighted <strong>[Your ...]</strong> blank with your district details.
+          </p>
+          <ul class="checks">
+            <li><span class="box" aria-hidden="true"></span><span>Replaced all [Your ...] blanks (name, dates, emails)</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Confirmed local rules (approved tools, age limits, phones)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card s3" aria-label="Step 3: Check your state's reference page">
+        <div class="step-rail">
+          <span class="step-num">Step 3</span>
+          <div class="step-title">Check Your State's Page</div>
+          <div class="step-time">~10 minutes</div>
+        </div>
+        <div class="step-body">
+          <p class="step-desc">
+            The editable templates are identical for every state. Open your jurisdiction's reference page under <strong>State Alignment (All 50 States &amp; DC)</strong> to review state K-12 AI guidance or law, computer science standards, and ELA/Social Studies crosswalks, then fold local mandates into your draft.
+          </p>
+          <ul class="checks">
+            <li><span class="box" aria-hidden="true"></span><span>Reviewed state AI guidance, laws, and deadlines</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Noted state privacy or standards clauses to include</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card s4" aria-label="Step 4: Review with stakeholders and legal counsel">
+        <div class="step-rail">
+          <span class="step-num">Step 4</span>
+          <div class="step-title">Review With Community &amp; Legal</div>
+          <div class="step-time">2 to 6 weeks</div>
+        </div>
+        <div class="step-body">
+          <p class="step-desc">
+            Share drafts with elementary and secondary teachers, special education and multilingual educators, students, families, employee associations, and legal counsel. Keep high-level authority in Board Policy and day-to-day tool lists/checklists in Administrative Guidelines so staff can update them annually.
+          </p>
+          <ul class="checks">
+            <li><span class="box" aria-hidden="true"></span><span>Collected teacher, student, and family feedback</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Completed legal counsel and bargaining review</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Prepared board memo and policy packet</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Translated family materials into home languages</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="step-card s5" aria-label="Step 5: Publish and set annual review">
+        <div class="step-rail">
+          <span class="step-num">Step 5</span>
+          <div class="step-title">Publish &amp; Set Annual Review</div>
+          <div class="step-time">Ongoing</div>
+        </div>
+        <div class="step-body">
+          <p class="step-desc">
+            Publish your district guidelines, hand out the one-page Staff, Student, and Family quick-reference cards, and walk through the five domains during staff training. Put next year's review date on the calendar, and use the full <strong>9-step roadmap</strong> when ready for structured pilots.
+          </p>
+          <ul class="checks">
+            <li><span class="box" aria-hidden="true"></span><span>Published guidelines and quick-reference cards</span></li>
+            <li><span class="box" aria-hidden="true"></span><span>Scheduled staff training &amp; annual review date</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="tip-strip">
+        <strong>Optional AI shortcut (never required):</strong> If your district has an approved AI assistant, download the one-click <strong>AI Prompt Bundle (.zip)</strong> and copy a prompt from <em>Using This Kit with AI Assistants</em>. Never upload student or staff PII, and always have humans review every line of output.
+      </div>
+    </main>
+
+    <footer class="card-footer">
+      <div>District AI Guidelines Starter Kit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>)</div>
+      <div>Start online: <strong>start-here.html</strong> | 9-step roadmap: <strong>index.html</strong></div>
+    </footer>
+  </div>
+</body>
+</html>

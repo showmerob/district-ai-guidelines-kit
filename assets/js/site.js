@@ -192,4 +192,73 @@
       });
     }
   }
+
+  /* 5. Copy buttons for editable template text and AI starter prompts */
+  function copyTextToClipboard(text, onSuccess) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+        fallbackCopyText(text, onSuccess);
+      });
+    } else {
+      fallbackCopyText(text, onSuccess);
+    }
+  }
+
+  function fallbackCopyText(text, onSuccess) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-9999px";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      if (onSuccess) onSuccess();
+    } catch (_err) {
+      /* Ignore clipboard errors */
+    }
+    document.body.removeChild(ta);
+  }
+
+  function flashButtonLabel(btn, copiedText) {
+    var orig = btn.getAttribute("data-orig-label") || btn.textContent;
+    btn.setAttribute("data-orig-label", orig);
+    btn.textContent = copiedText || "Copied!";
+    btn.classList.add("is-copied");
+    if (btn._copyTimer) {
+      clearTimeout(btn._copyTimer);
+    }
+    btn._copyTimer = setTimeout(function () {
+      btn.textContent = orig;
+      btn.classList.remove("is-copied");
+    }, 2200);
+  }
+
+  var copyTemplateBtns = document.querySelectorAll("[data-copy-template]");
+  for (var ct = 0; ct < copyTemplateBtns.length; ct++) {
+    copyTemplateBtns[ct].addEventListener("click", function () {
+      var btn = this;
+      var bar = btn.closest ? btn.closest(".download-bar") : null;
+      var src = bar ? bar.querySelector("[data-template-plain-text]") : null;
+      if (!src) return;
+      copyTextToClipboard(src.value || src.textContent || "", function () {
+        flashButtonLabel(btn, "Copied!");
+      });
+    });
+  }
+
+  var copyPromptBtns = document.querySelectorAll("[data-copy-prompt]");
+  for (var cp = 0; cp < copyPromptBtns.length; cp++) {
+    copyPromptBtns[cp].addEventListener("click", function () {
+      var btn = this;
+      var block = btn.closest ? btn.closest(".prompt-block") : null;
+      var codeEl = block ? block.querySelector("pre code") : null;
+      if (!codeEl) return;
+      copyTextToClipboard((codeEl.textContent || "").trim(), function () {
+        flashButtonLabel(btn, "Copied!");
+      });
+    });
+  }
 })();
