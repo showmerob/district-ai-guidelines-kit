@@ -1026,6 +1026,7 @@ def render_pdf(browser_path: str, html_content: str, out_pdf: Path, tmp_dir: Pat
         "--headless=new",
         "--disable-gpu",
         "--no-sandbox",
+        "--no-pdf-header-footer",
         "--print-to-pdf-no-header",
         f"--print-to-pdf={out_pdf}",
         tmp_html.as_uri(),
