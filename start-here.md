@@ -7,7 +7,7 @@ You do **not** need a GitHub account, coding tools, or special software to use t
 ## The 3-Step No-GitHub Path
 
 1. **Pick what you need today:** Start with one document (most districts begin with Staff Guidelines) or download the complete Starter Word Kit ZIP.
-2. **Download an editable copy:** Click **Download Word (.docx)** to edit in Microsoft Word, or upload the `.docx` file to Google Drive and choose **Open with > Google Docs**.
+2. **Get an editable copy:** Click **Make a Google Docs copy** to save your own copy directly to Google Drive, or click **Download Word (.docx)** to edit in Microsoft Word.
 3. **Fill in the blanks and share:** Replace the friendly `[Your ...]` blanks (such as `[Your district name]` and `[Effective date]`) with your local details, review with stakeholders and legal counsel, and share with your team.
 
 ---
