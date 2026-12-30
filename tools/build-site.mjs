@@ -200,7 +200,7 @@ function relHref(fromHtmlPath, targetPath) {
 }
 
 function listMarkdownFiles() {
-  const topLevel = ["start-here.md", "README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE-CONTENT.md"];
+  const topLevel = ["start-here.md", "README.md", "CUSTOMIZE.md", "CONTRIBUTING.md", "AGENTS.md", "CHANGELOG.md", "LICENSE-CONTENT.md"];
   const found = [];
 
   for (const name of topLevel) {
